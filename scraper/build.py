@@ -16,6 +16,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(__file__))
 from common import key  # noqa: E402
 from sources import SOURCES  # noqa: E402
+from thumbs import attach  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "docs", "data")
@@ -77,6 +78,18 @@ def cross_check(events):
     return out
 
 
+def drop_shared_images(events):
+    """3組以上のアーティストで同じ画像になっているものは、サイト共通の画像とみなして外す。"""
+    who = {}
+    for e in events:
+        if e.get("image"):
+            who.setdefault(e["image"], set()).add(key(e["artist"]))
+    for e in events:
+        if e.get("image") and len(who[e["image"]]) >= 3:
+            e["image"] = None
+    return events
+
+
 def same(a, b):
     """同じ日・同じ都市で、アーティスト名が同じ（片方がもう片方を含む）なら同じ公演。"""
     if a["date"] != b["date"]:
@@ -92,7 +105,7 @@ def merge(events):
     for e in events:
         for m in out:
             if same(m, e):
-                for f in ("venue", "city", "pref", "region", "code", "open", "start", "title", "official"):
+                for f in ("venue", "city", "pref", "region", "code", "open", "start", "title", "official", "image"):
                     if not m.get(f) and e.get(f):
                         m[f] = e[f]
                 if e.get("status") and (not m.get("status") or "中止" in e["status"]):
@@ -125,7 +138,8 @@ def main():
     today = datetime.now(JST).date().isoformat()
     events = [e for e in events if e["date"] >= today and e.get("artist")]
     events = cross_check(events)
-    merged = merge(events)
+    merged = merge(drop_shared_images(events))
+    attach(merged)
     os.makedirs(DATA, exist_ok=True)
     out = {"generated_at": datetime.now(JST).isoformat(timespec="seconds"), "sources": status, "events": merged}
     with open(os.path.join(DATA, "events.json"), "w", encoding="utf-8") as f:

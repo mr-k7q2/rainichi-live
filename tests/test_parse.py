@@ -76,3 +76,19 @@ def test_cross_check_keeps_only_known_overseas_artists():
     out = cross_check([a, b, c])
     assert [e["artist"] for e in out] == ["TOMORROW X TOGETHER", "TOMORROW X TOGETHER"]
     assert "needs_xref" not in out[1]
+
+
+def test_page_image_skips_site_defaults():
+    from sources import page_image, soup
+    s = soup('<meta property="og:image" content="https://x.jp/wp-content/uploads/2020/02/site-logo.jpg">'
+             '<img src="/wp-content/uploads/2026/04/1300-4.jpg">')
+    assert page_image(s, "https://x.jp/event/a/") == "https://x.jp/wp-content/uploads/2026/04/1300-4.jpg"
+    assert page_image(soup('<meta property="og:image" content="/assets/images/common/image_og.jpg">'), "https://x.jp/") is None
+
+
+def test_shared_image_is_dropped():
+    from build import drop_shared_images
+    evs = [dict(ev("A", "2027-01-0%d" % i, n, "東京"), image="https://x/og.jpg") for i, n in enumerate(["AAA", "BBB", "CCC"], 1)]
+    evs.append(dict(ev("A", "2027-01-05", "DDD", "東京"), image="https://x/ddd.jpg"))
+    out = drop_shared_images(evs)
+    assert [e["image"] for e in out] == [None, None, None, "https://x/ddd.jpg"]

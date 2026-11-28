@@ -39,6 +39,26 @@ def fetch(url, data=None, encoding=None, retries=3, timeout=30):
     raise FetchError(f"{url}: {last}")
 
 
+def fetch_bytes(url, retries=2, timeout=30, max_bytes=8_000_000):
+    """画像など、文字にしないで取る。間隔のルールは fetch() と同じ。"""
+    url = urllib.parse.quote(url, safe=":/?&=%#~+,;@!$'()*")  # 日本語のファイル名もそのまま取れるように
+    host = urllib.parse.urlparse(url).netloc
+    last = None
+    for attempt in range(retries):
+        wait = DELAY_SEC - (time.time() - _last_access.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        _last_access[host] = time.time()
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read(max_bytes + 1)[:max_bytes]
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(3 * (attempt + 1))
+    raise FetchError(f"{url}: {last}")
+
+
 def norm(s):
     s = unicodedata.normalize("NFKC", s or "")
     s = html.unescape(s)
@@ -145,7 +165,7 @@ def is_overseas(text, artist="", allow_en=False):
 
 
 def event(source, date_, artist, venue=None, label=None, title=None, open_=None, start=None, status=None,
-          url=None, tickets=None, official=None, kind="単独", text_for_place=None):
+          url=None, tickets=None, official=None, kind="単独", text_for_place=None, image=None):
     """1公演のデータ。label は「東京」「愛知」のような札（あれば）。"""
     from geo import locate
     loc = locate(label, venue, text_for_place)
@@ -161,5 +181,6 @@ def event(source, date_, artist, venue=None, label=None, title=None, open_=None,
         "url": url,
         "tickets": tickets or [],
         "official": official,
+        "image": image,
         "sources": [source],
     }

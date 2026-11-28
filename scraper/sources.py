@@ -46,6 +46,32 @@ def try_page(url, host, **kw):
         return None
 
 
+# サイト共通の画像（ロゴ・SNS用の既定画像・ボタン類）は公演のフライヤーではない
+NOT_FLYER = re.compile(r"logo|icon|/assets/|image_og|og_?image|default|no_?image|noimage|dummy|spacer|banner|"
+                       r"sns|twitter|facebook|insta|youtube|eplus|pia|lawson|ticket|btn|button|arrow|gopagetop", re.I)
+
+
+def page_image(s, base):
+    """公演ページが自分で載せているフライヤー（キービジュアル）の URL。無ければ None。
+    og:image → 本文中の大きめの画像（アップロード・flyer・key と付くもの）の順に探す。"""
+    if s is None:
+        return None
+    cands = []
+    for prop in ("og:image", "twitter:image"):
+        m = s.find("meta", attrs={"property": prop}) or s.find("meta", attrs={"name": prop})
+        if m and m.get("content"):
+            cands.append(m["content"])
+    for img in s.find_all("img"):
+        src = img.get("data-src") or img.get("src") or ""
+        if re.search(r"uploads/|flyer|/key|front|visual|/tour/", src, re.I):
+            cands.append(src)
+    for c in cands:
+        u = urllib.parse.urljoin(base, c.strip())
+        if u.startswith(("https://", "http://")) and not NOT_FLYER.search(urllib.parse.urlparse(u).path):
+            return u
+    return None
+
+
 def text_lines(s):
     for x in s(["script", "style", "noscript"]):
         x.decompose()
@@ -147,6 +173,7 @@ def creativeman():
         if s is None:
             continue
         tickets = ticket_links(s, url)
+        image = page_image(s, url)
         lines = text_lines(s)
         body = " ".join(lines)
         if not is_overseas(body, artist):
@@ -159,7 +186,8 @@ def creativeman():
         title = title or None
         kind = "フェス" if FES_RX.search(artist) else "単独"
         out.append(event("クリエイティブマン", d, artist, venue=venue, label=label, title=title,
-                         open_=o, start=stt, status=status_of(st), url=url, tickets=tickets, kind=kind))
+                         open_=o, start=stt, status=status_of(st), url=url, tickets=tickets, kind=kind,
+                         image=image))
     # 会場が読めなかった日は、同じ公演ページ・同じ都市の別の日の会場で埋める（連日公演の2日目など）
     for e in out:
         if not e["venue"]:
@@ -199,6 +227,7 @@ def smash():
         s = try_page(r["url"], "smash-jpn.com")
         if s is None:
             continue
+        image = page_image(s, r["url"])
         lines = text_lines(s)
         if not is_overseas(" ".join(lines), r["artist"]):
             continue
@@ -211,7 +240,8 @@ def smash():
                 break
         out.append(event("スマッシュ", r["d"], r["artist"], venue=r["venue"], label=label,
                          open_=r["open"], start=r["start"], status=r["status"], url=r["url"],
-                         tickets=ticket_links(s, r["url"]), kind="フェス" if FES_RX.search(r["artist"]) else "単独"))
+                         tickets=ticket_links(s, r["url"]), kind="フェス" if FES_RX.search(r["artist"]) else "単独",
+                         image=image))
     return out
 
 
@@ -233,9 +263,12 @@ def kyodo_tokyo():
             continue  # 期間開催の催し（展示など）は日ごとの公演にできない
         st = {"sold-out": "SOLD OUT"}.get(a.get("statusId")) or status_of(title)
         link = a.get("linkUrl")
+        image = next((urllib.parse.urljoin("https://kyodotokyo.com/", v) for k, v in a.items()
+                      if isinstance(v, str) and re.search(r"image|img|thumb|visual|photo", k, re.I)
+                      and re.search(r"\.(jpe?g|png|webp|gif)(\?|$)", v, re.I) and not NOT_FLYER.search(v)), None)
         out.append(event("キョードー東京", start, artist, venue=a.get("venue"), title=title, status=st,
                          url=link, tickets=[{"label": "キョードー東京", "url": link}] if link else [],
-                         kind="フェス" if FES_RX.search(title) else "単独"))
+                         kind="フェス" if FES_RX.search(title) else "単独", image=image))
     return out
 
 
@@ -259,8 +292,12 @@ def kyodo_west():
             a = dd.select_one("a[href]")
             href = urllib.parse.urljoin(base, a["href"]) if a and "artist_page" in a.get("href", "") else None
             rel = norm(dd.select_one(".release").get_text(" ")) if dd.select_one(".release") else ""
+            im = dd.select_one("img[src]")
+            img = urllib.parse.urljoin(base, im.get("data-src") or im["src"]) if im else None
+            if img and NOT_FLYER.search(urllib.parse.urlparse(img).path):
+                img = None
             rows.append(dict(d=date(yy, m, int(day.group())), artist=norm(title.get_text()),
-                             venue=norm(place.get_text()), open=o, start=st, url=href, status=status_of(rel)))
+                             venue=norm(place.get_text()), open=o, start=st, url=href, status=status_of(rel), image=img))
     out = []
     for r in rows:
         text = r["artist"]
@@ -270,13 +307,14 @@ def kyodo_west():
                 continue
             ps = try_page(r["url"], "www.kyodo-west.co.jp", encoding="cp932")
             if ps is not None:
+                r["image"] = r["image"] or page_image(ps, r["url"])
                 text = " ".join(text_lines(ps))
         xref = not is_overseas(text, r["artist"])
         if xref and re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", r["artist"]):
             continue
         out.append(event("キョードー西日本", r["d"], r["artist"], venue=r["venue"], open_=r["open"], start=r["start"],
                          status=r["status"], url=r["url"] or base + "schedule.php", text_for_place=text,
-                         kind="フェス" if FES_RX.search(r["artist"]) else "単独"))
+                         kind="フェス" if FES_RX.search(r["artist"]) else "単独", image=r["image"]))
         # ページに「来日」などの記述が無いものは、ほかのプロモーターが来日公演として載せている
         # アーティストのときだけ載せる（build.py で照合）
         out[-1]["needs_xref"] = xref
@@ -308,6 +346,7 @@ def plankton():
                 buf.append(sib.get_text("\n") if hasattr(sib, "get_text") else str(sib))
             text = "\n".join(buf)
             perf = re.search(r"出演[:：]\s*(.+)", text)
+            image = None
             for ln in text.split("\n"):
                 if "関連企画" in ln:
                     break
@@ -317,9 +356,11 @@ def plankton():
                 d = date(y, int(m.group(1)), int(m.group(2)))
                 if d < today:
                     continue
+                if image is None:
+                    image = page_image(try_page(url, "www.plankton.co.jp", encoding="utf-8"), url) or ""
                 out.append(event("プランクトン", d, artist, venue=m.group(4).strip(), label=m.group(3),
                                  title=("出演：" + norm(perf.group(1))) if perf else None, url=url,
-                                 kind="フェス" if perf and "、" in perf.group(1) else "単独"))
+                                 kind="フェス" if perf and "、" in perf.group(1) else "単独", image=image or None))
     return out
 
 
