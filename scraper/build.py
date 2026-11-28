@@ -65,6 +65,18 @@ def run_sources(only=None):
     return events, status
 
 
+def cross_check(events):
+    """ページに来日の記述が無い公演（needs_xref）は、ほかの情報源が来日公演として載せている
+    アーティストと名前が一致するときだけ残す。"""
+    known = {key(e["artist"]) for e in events if not e.get("needs_xref")}
+    out = []
+    for e in events:
+        if e.pop("needs_xref", False) and key(e["artist"]) not in known:
+            continue
+        out.append(e)
+    return out
+
+
 def same(a, b):
     """同じ日・同じ都市で、アーティスト名が同じ（片方がもう片方を含む）なら同じ公演。"""
     if a["date"] != b["date"]:
@@ -112,6 +124,7 @@ def main():
     events, status = run_sources(only)
     today = datetime.now(JST).date().isoformat()
     events = [e for e in events if e["date"] >= today and e.get("artist")]
+    events = cross_check(events)
     merged = merge(events)
     os.makedirs(DATA, exist_ok=True)
     out = {"generated_at": datetime.now(JST).isoformat(timespec="seconds"), "sources": status, "events": merged}

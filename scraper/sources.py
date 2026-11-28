@@ -91,8 +91,9 @@ def find_show(lines, d):
     if not best:
         return None, None, None
     _, rest, o, s = best
-    r = re.sub(r"^[\s|]*(" + WEEKDAY + r")?[\s|]*", "", rest)
-    r = re.sub(r"^[\s|]*(" + WEEKDAY + r")?[\s|]*", "", r)
+    r = rest
+    for _ in range(4):  # 曜日や「/12.2(水)」のような続きの日付を前から取り除く
+        r = re.sub(r"^[\s|]*(" + WEEKDAY + r"|[/・,、～~-]\s*\d{1,2}[./月]\d{1,2}日?)?[\s|]*", "", r)
     venue = r.split("|")[0]
     venue = STOP.split(venue)[0].strip(" -–:：|")
     if len(venue) < 2 or len(venue) > 60:
@@ -152,10 +153,19 @@ def creativeman():
             continue
         venue, o, stt = find_show(lines, d)
         h1 = s.select_one(".p-jumbotron__title")
-        title = norm(h1.get_text()) if h1 and norm(h1.get_text()) != artist else None
+        title = norm(h1.get_text(" ")) if h1 else ""
+        if title.lower().startswith(artist.lower()):
+            title = title[len(artist):].strip(" -–:：")  # 見出しの先頭のアーティスト名は繰り返さない
+        title = title or None
         kind = "フェス" if FES_RX.search(artist) else "単独"
         out.append(event("クリエイティブマン", d, artist, venue=venue, label=label, title=title,
                          open_=o, start=stt, status=status_of(st), url=url, tickets=tickets, kind=kind))
+    # 会場が読めなかった日は、同じ公演ページ・同じ都市の別の日の会場で埋める（連日公演の2日目など）
+    for e in out:
+        if not e["venue"]:
+            sib = next((x for x in out if x["url"] == e["url"] and x["city"] == e["city"] and x["venue"]), None)
+            if sib:
+                e["venue"] = sib["venue"]
     return out
 
 
@@ -261,11 +271,15 @@ def kyodo_west():
             ps = try_page(r["url"], "www.kyodo-west.co.jp", encoding="cp932")
             if ps is not None:
                 text = " ".join(text_lines(ps))
-        if not is_overseas(text, r["artist"]):
+        xref = not is_overseas(text, r["artist"])
+        if xref and re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", r["artist"]):
             continue
         out.append(event("キョードー西日本", r["d"], r["artist"], venue=r["venue"], open_=r["open"], start=r["start"],
                          status=r["status"], url=r["url"] or base + "schedule.php", text_for_place=text,
                          kind="フェス" if FES_RX.search(r["artist"]) else "単独"))
+        # ページに「来日」などの記述が無いものは、ほかのプロモーターが来日公演として載せている
+        # アーティストのときだけ載せる（build.py で照合）
+        out[-1]["needs_xref"] = xref
     return out
 
 

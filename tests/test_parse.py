@@ -61,3 +61,18 @@ def test_merge_same_show_from_two_promoters():
                  ev("B", "2027-01-14", "CONVERGE", "名古屋")])
     assert len(out) == 2
     assert out[1]["sources"] == ["A", "B"]
+
+
+def test_find_show_consecutive_days():
+    lines = ["東京 2026/12.1(火)/12.2(水) 有明アリーナ", "OPEN 18:00 / START 19:00"]
+    assert find_show(lines, date(2026, 12, 1))[0] == "有明アリーナ"
+
+
+def test_cross_check_keeps_only_known_overseas_artists():
+    from build import cross_check
+    a = ev("キョードー東京", "2026-12-01", "TOMORROW X TOGETHER", "東京")
+    b = dict(ev("キョードー西日本", "2026-12-19", "TOMORROW X TOGETHER", "福岡"), needs_xref=True)
+    c = dict(ev("キョードー西日本", "2026-12-20", "SUPER BEAVER", "福岡"), needs_xref=True)
+    out = cross_check([a, b, c])
+    assert [e["artist"] for e in out] == ["TOMORROW X TOGETHER", "TOMORROW X TOGETHER"]
+    assert "needs_xref" not in out[1]
