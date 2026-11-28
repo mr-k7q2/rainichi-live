@@ -1,0 +1,126 @@
+{
+"ok": true,
+"fetched_at": "2026-11-28T23:12:12+09:00",
+"events": [
+{
+"date": "2026-12-05",
+"artist": "ケルティック・クリスマス",
+"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
+"venue": "東海市芸術劇場 大ホール",
+"city": "愛知",
+"pref": "愛知",
+"region": "中部",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": "https://www.plankton.co.jp/xmas26/",
+"tickets": [],
+"official": null,
+"sources": [
+"プランクトン"
+]
+},
+{
+"date": "2026-12-06",
+"artist": "ケルティック・クリスマス",
+"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
+"venue": "所沢市民文化センターミューズ アークホール",
+"city": "埼玉",
+"pref": "埼玉",
+"region": "関東",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": "https://www.plankton.co.jp/xmas26/",
+"tickets": [],
+"official": null,
+"sources": [
+"プランクトン"
+]
+},
+{
+"date": "2026-12-10",
+"artist": "ケルティック・クリスマス",
+"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
+"venue": "兵庫県立芸術文化センター 阪急 中ホール",
+"city": "兵庫",
+"pref": "兵庫",
+"region": "近畿",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": "https://www.plankton.co.jp/xmas26/",
+"tickets": [],
+"official": null,
+"sources": [
+"プランクトン"
+]
+},
+{
+"date": "2026-12-12",
+"artist": "ケルティック・クリスマス",
+"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
+"venue": "ハーモニーホールふくい 小ホール",
+"city": "福井",
+"pref": "福井",
+"region": "中部",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": "https://www.plankton.co.jp/xmas26/",
+"tickets": [],
+"official": null,
+"sources": [
+"プランクトン"
+]
+},
+{
+"date": "2026-12-13",
+"artist": "ケルティック・クリスマス",
+"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
+"venue": "すみだトリフォニーホール 大ホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": "https://www.plankton.co.jp/xmas26/",
+"tickets": [],
+"official": null,
+"sources": [
+"プランクトン"
+]
+},
+{
+"date": "2026-12-09",
+"artist": "ケルティック・クリスマス presents",
+"title": null,
+"venue": "すみだトリフォニーホール 大ホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.plankton.co.jp/xmas26/#special",
+"tickets": [],
+"official": null,
+"sources": [
+"プランクトン"
+]
+}
+]
+}

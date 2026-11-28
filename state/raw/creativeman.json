@@ -1,0 +1,3018 @@
+{
+"ok": true,
+"fetched_at": "2026-11-28T23:05:24+09:00",
+"events": [
+{
+"date": "2026-11-06",
+"artist": "MELANIE C",
+"title": "MELANIE CWORLD TOUR",
+"venue": "EXシアター六本木",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/melaniec26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/melaniec/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/melaniec26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/melaniec/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-08",
+"artist": "DEATH CAB FOR CUTIE",
+"title": "DEATH CAB FOR CUTIEI Built You A Tower Tour",
+"venue": "松下IMPホール",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/death-cab-for-cutie_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/dcfc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/deathcabforcutie-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/deathcabforcutie/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-09",
+"artist": "DEATH CAB FOR CUTIE",
+"title": "DEATH CAB FOR CUTIEI Built You A Tower Tour",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/death-cab-for-cutie_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/dcfc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/deathcabforcutie-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/deathcabforcutie/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-17",
+"artist": "ATSUKO OKATSUKA",
+"title": "ATSUKO OKATSUKATHE BIG BOWL TOUR",
+"venue": "ヒューリックホール東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/atsuko-okatsuka26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/atsukookatsuka/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/atsuko-okatsuka/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/atsukookatsuka/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-18",
+"artist": "BLIND CHANNEL",
+"title": "BLIND CHANNELPAINSTREAM TOUR JAPAN 2026",
+"venue": "渋谷クラブクアトロ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/blind-channel26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/blindchannel/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/blind-channel-26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/blindchannel/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-18",
+"artist": "ATSUKO OKATSUKA",
+"title": "ATSUKO OKATSUKATHE BIG BOWL TOUR",
+"venue": "ヒューリックホール東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/atsuko-okatsuka26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/atsukookatsuka/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/atsuko-okatsuka/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/atsukookatsuka/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-19",
+"artist": "BLIND CHANNEL",
+"title": "BLIND CHANNELPAINSTREAM TOUR JAPAN 2026",
+"venue": "梅田クラブクアトロ",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/blind-channel26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/blindchannel/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/blind-channel-26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/blindchannel/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-21",
+"artist": "5 SECONDS OF SUMMER",
+"title": null,
+"venue": "SGC HALL ARIAKE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/5sos/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/5secondsofsummer/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://t.pia.jp/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/5sos/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-22",
+"artist": "5 SECONDS OF SUMMER",
+"title": null,
+"venue": "SGC HALL ARIAKE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/5sos/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/5secondsofsummer/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://t.pia.jp/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/5sos/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-23",
+"artist": "WOLF ALICE",
+"title": null,
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/wolf-alice26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/wolfalice/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/wolfalice2026/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/wolfalice/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-24",
+"artist": "IRON MAIDEN",
+"title": null,
+"venue": null,
+"city": "神奈川",
+"pref": "神奈川",
+"region": "関東",
+"code": null,
+"open": "17:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/11ironmaiden/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/ironmaiden/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/ironmaiden2026/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/ironmaiden/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-25",
+"artist": "WOLF ALICE",
+"title": null,
+"venue": "GORILLA HALL",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/wolf-alice26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/wolfalice/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/wolfalice2026/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/wolfalice/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-25",
+"artist": "QUEENS OF THE STONE AGE",
+"title": "QUEENS OF THE STONE AGEYou’ll see Queens of the Stone Age World Tour",
+"venue": "Zepp Haneda (TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/queens-of-the-stone-age_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/qotsa/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/qotsa/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/qotsa/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-25",
+"artist": "MICHAEL MONROE",
+"title": "MICHAEL MONROEJAPAN TOUR 2026",
+"venue": "梅田CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/michael-monroe26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/michael-monroe/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/michael-monroe-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/michaelmonroe/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-25",
+"artist": "IRON MAIDEN",
+"title": null,
+"venue": null,
+"city": "神奈川",
+"pref": "神奈川",
+"region": "関東",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/11ironmaiden/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/ironmaiden/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/ironmaiden2026/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/ironmaiden/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-26",
+"artist": "QUEENS OF THE STONE AGE",
+"title": "QUEENS OF THE STONE AGEYou’ll see Queens of the Stone Age World Tour",
+"venue": "Zepp Nagoya",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/queens-of-the-stone-age_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/qotsa/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/qotsa/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/qotsa/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-26",
+"artist": "MICHAEL MONROE",
+"title": "MICHAEL MONROEJAPAN TOUR 2026",
+"venue": "広島CLUB QUATTRO",
+"city": "広島",
+"pref": "広島",
+"region": "中国・四国",
+"code": "HIJ",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/michael-monroe26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/michael-monroe/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/michael-monroe-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/michaelmonroe/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-26",
+"artist": "Art Garfunkel",
+"title": null,
+"venue": "ロームシアター京都 メインホール",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "18:00",
+"start": "19:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/11artgarfunkel/",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/artgarfunkel/"
+},
+{
+"label": "e+",
+"url": "https://eplus.jp/artgarfunkel/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/art-garfunkel/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/artgarfunkel/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-26",
+"artist": "GOOD KID",
+"title": null,
+"venue": "代官山 SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/good-kid26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/goodkid/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/good-kid-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/goodkid/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-26",
+"artist": "TAHITI 80",
+"title": "TAHITI 80LIVE IN TOKYO",
+"venue": "Zepp DiverCity (TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "19:00",
+"start": "20:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/tahiti-80-live-in-tokyo_26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/tahiti80/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/tahiti80-26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/tahiti80/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-27",
+"artist": "MICHAEL MONROE",
+"title": "MICHAEL MONROEJAPAN TOUR 2026",
+"venue": "Club METRO",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/michael-monroe26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/michael-monroe/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/michael-monroe-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/michaelmonroe/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-27",
+"artist": "Art Garfunkel",
+"title": null,
+"venue": "三重県文化会館大ホール",
+"city": "三重",
+"pref": "三重",
+"region": "近畿",
+"code": null,
+"open": "18:00",
+"start": "19:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/11artgarfunkel/",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/artgarfunkel/"
+},
+{
+"label": "e+",
+"url": "https://eplus.jp/artgarfunkel/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/art-garfunkel/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/artgarfunkel/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-28",
+"artist": "QUEENS OF THE STONE AGE",
+"title": "QUEENS OF THE STONE AGEYou’ll see Queens of the Stone Age World Tour",
+"venue": "Zepp Namba(OSAKA)",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/queens-of-the-stone-age_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/qotsa/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/qotsa/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/qotsa/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-29",
+"artist": "Art Garfunkel",
+"title": null,
+"venue": "群馬音楽センター",
+"city": "群馬",
+"pref": "群馬",
+"region": "関東",
+"code": null,
+"open": "16:00",
+"start": "17:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/11artgarfunkel/",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/artgarfunkel/"
+},
+{
+"label": "e+",
+"url": "https://eplus.jp/artgarfunkel/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/art-garfunkel/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/artgarfunkel/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-30",
+"artist": "TWO DOOR CINEMA CLUB",
+"title": "TWO DOOR CINEMA CLUB15th ANNIVERSARY TOUR",
+"venue": "SGC HALL 有明",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/two-door-cinema-club_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/tdcc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/twodoorcinemaclub-15th/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/twodoorcinemaclub/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-11-30",
+"artist": "MICHAEL MONROE",
+"title": "MICHAEL MONROEJAPAN TOUR 2026",
+"venue": "名古屋CLUB QUATTRO",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/michael-monroe26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/michael-monroe/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/michael-monroe-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/michaelmonroe/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-01",
+"artist": "TWO DOOR CINEMA CLUB",
+"title": "TWO DOOR CINEMA CLUB15th ANNIVERSARY TOUR",
+"venue": "DIAMOND HALL",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/two-door-cinema-club_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/tdcc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/twodoorcinemaclub-15th/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/twodoorcinemaclub/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-01",
+"artist": "MICHAEL MONROE",
+"title": "MICHAEL MONROEJAPAN TOUR 2026",
+"venue": "EX THEATER ROPPONGI",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": null,
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/michael-monroe26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/michael-monroe/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/michael-monroe-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/michaelmonroe/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-01",
+"artist": "Art Garfunkel",
+"title": null,
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/11artgarfunkel/",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/artgarfunkel/"
+},
+{
+"label": "e+",
+"url": "https://eplus.jp/artgarfunkel/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/art-garfunkel/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/artgarfunkel/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-01",
+"artist": "EVANESCENCE",
+"title": null,
+"venue": "/12.2",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/12evanescence/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/evanescence/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/evanescence2026/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/evanescence/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-02",
+"artist": "TWO DOOR CINEMA CLUB",
+"title": "TWO DOOR CINEMA CLUB15th ANNIVERSARY TOUR",
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/two-door-cinema-club_2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/tdcc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/twodoorcinemaclub-15th/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/twodoorcinemaclub/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-02",
+"artist": "MICHAEL MONROE",
+"title": "MICHAEL MONROEJAPAN TOUR 2026",
+"venue": "EX THEATER ROPPONGI",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/michael-monroe26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/michael-monroe/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/michael-monroe-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/michaelmonroe/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-02",
+"artist": "EVANESCENCE",
+"title": null,
+"venue": null,
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/12evanescence/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/evanescence/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/evanescence2026/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/evanescence/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-04",
+"artist": "Art Garfunkel",
+"title": null,
+"venue": "オリックス劇場",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/11artgarfunkel/",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/artgarfunkel/"
+},
+{
+"label": "e+",
+"url": "https://eplus.jp/artgarfunkel/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/art-garfunkel/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/artgarfunkel/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-04",
+"artist": "EVANESCENCE",
+"title": null,
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2026/12evanescence/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/evanescence/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/evanescence2026/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/evanescence/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-14",
+"artist": "CAT POWER",
+"title": "CAT POWER‘THE GREATEST’ TOUR",
+"venue": "EX THEATER ROPPONGI",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/cat-power26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/catpower/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/catpower26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/catpower/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-14",
+"artist": "SIX60",
+"title": "SIX60Right Here Right Now Asia 2026 Tour",
+"venue": "代官山 UNIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/six60-26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/six60/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/six60-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/six60/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-14",
+"artist": "DIE SPITZ",
+"title": "DIE SPITZDie Spitz - 2026 Japan Tour",
+"venue": "代官山 SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/die-spitz26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/diespitz/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/die-spitz-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/diespitz/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-15",
+"artist": "A Perfect Circle",
+"title": "A Perfect Circleplus Special Guests PUSCIFER / DAVE HILL",
+"venue": "Zepp DiverCity Tokyo",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/a-perfect-circle-puscifer/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/aperfectcircle/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/aperfectcircle-puscifer/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/aperfectcircle/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-15",
+"artist": "DOMi & JD BECK",
+"title": "DOMi & JD BECKWHO ASKED? TOUR",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/domi-jd-beck26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/domijdbeck/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/domi-jd-beck26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/domi-and-jd-beck/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-17",
+"artist": "A Perfect Circle",
+"title": "A Perfect Circleplus Special Guests PUSCIFER / DAVE HILL",
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/a-perfect-circle-puscifer/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/aperfectcircle/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/aperfectcircle-puscifer/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/aperfectcircle/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-17",
+"artist": "CAT POWER",
+"title": "CAT POWER‘THE GREATEST’ TOUR",
+"venue": "GORILLA HALL OSAKA",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/cat-power26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/catpower/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/catpower26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/catpower/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-17",
+"artist": "DOMi & JD BECK",
+"title": "DOMi & JD BECKWHO ASKED? TOUR",
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/domi-jd-beck26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/domijdbeck/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/domi-jd-beck26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/domi-and-jd-beck/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-18",
+"artist": "DOMi & JD BECK",
+"title": "DOMi & JD BECKWHO ASKED? TOUR",
+"venue": "名古屋CLUB QUATTRO",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/domi-jd-beck26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/domijdbeck/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/domi-jd-beck26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/domi-and-jd-beck/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2026-12-20",
+"artist": "Spotify On Stage Tokyo 2026",
+"title": "Spotify On Stage Tokyo 2026-10th Anniversary Special-",
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/spotify-on-stage-tokyo-2026/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/sos26/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-04",
+"artist": "SIENNA SPIRO",
+"title": null,
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/sienna-spiro_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/siennaspiro/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/siennaspiro/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/siennaspiro/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-06",
+"artist": "KIM GORDON",
+"title": "KIM GORDONrockinʼon sonic extra",
+"venue": "Yogibo Meta Valley",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/kim-gordon_rosonicextra/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/kimgordon/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/kimgordon/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/kimgordon/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-07",
+"artist": "KIM GORDON",
+"title": "KIM GORDONrockinʼon sonic extra",
+"venue": "神田スクエアホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/kim-gordon_rosonicextra/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/kimgordon/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/kimgordon/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/kimgordon/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-08",
+"artist": "DOVE ELLIS",
+"title": "DOVE ELLISrockinʼon sonic extra",
+"venue": "代官山UNIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/dove-ellis_rosonicextra/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/doveellis/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/doveellis/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/doveellis/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-11",
+"artist": "PALE WAVES",
+"title": "PALE WAVESrockinʼon sonic extra",
+"venue": "梅田 CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/pale-waves_rosonicextra/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/palewaves/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-12",
+"artist": "SUEDE / BLOC PARTY",
+"title": "SUEDE / BLOC PARTYrockinʼon sonic extra",
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/suede-bloc-party_rosonicextra/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/suede-blocparty/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-12",
+"artist": "KULA SHAKER",
+"title": "KULA SHAKERrockinʼon sonic extra",
+"venue": "名古屋 DIAMOND HALL",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/kula-shaker_rosonicextra/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/kulashaker/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-13",
+"artist": "KULA SHAKER",
+"title": "KULA SHAKERrockinʼon sonic extra",
+"venue": "BIGCAT",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/kula-shaker_rosonicextra/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/kulashaker/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-22",
+"artist": "THE LEMON TWIGS",
+"title": "THE LEMON TWIGSJAPAN TOUR 2027",
+"venue": "恵比寿 ザ・ガーデンホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/the-lemon-twigs_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thelemontwigs/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/thelemontwigs-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thelemontwigs/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-23",
+"artist": "THE LEMON TWIGS",
+"title": "THE LEMON TWIGSJAPAN TOUR 2027",
+"venue": "Club METRO",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/the-lemon-twigs_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thelemontwigs/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/thelemontwigs-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thelemontwigs/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-24",
+"artist": "THE LEMON TWIGS",
+"title": "THE LEMON TWIGSJAPAN TOUR 2027",
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/the-lemon-twigs_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thelemontwigs/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/thelemontwigs-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thelemontwigs/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-01-29",
+"artist": "sace6",
+"title": "sace6brutalist initial display 2027",
+"venue": "代官山 SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/sace6_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/sace6/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/sace6-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/sace6/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-01",
+"artist": "THE SNUTS",
+"title": "THE SNUTSJAPAN TOUR 2027",
+"venue": "渋谷 CLUB QUATTRO",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/the_snuts_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thesnuts/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/the-snuts-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thesnuts/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-02",
+"artist": "THE SNUTS",
+"title": "THE SNUTSJAPAN TOUR 2027",
+"venue": "梅田 CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/the_snuts_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thesnuts/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/the-snuts-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thesnuts/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-02",
+"artist": "Ari Hicks",
+"title": null,
+"venue": "代官山 SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/ari-hicks26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/arihicks/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/ari-hicks-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/arihicks/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-03",
+"artist": "PUBLIC IMAGE LTD.",
+"title": "PUBLIC IMAGE LTD.THIS IS NOT THE LAST TOUR",
+"venue": "DIAMOND HALL",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/pil27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/publicimageltd./"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/public-image-ltd-26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/publicimageltd/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-05",
+"artist": "PUBLIC IMAGE LTD.",
+"title": "PUBLIC IMAGE LTD.THIS IS NOT THE LAST TOUR",
+"venue": "なんばHatch",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/pil27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/publicimageltd./"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/public-image-ltd-26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/publicimageltd/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-07",
+"artist": "PUBLIC IMAGE LTD.",
+"title": "PUBLIC IMAGE LTD.THIS IS NOT THE LAST TOUR",
+"venue": "横浜 BAYHALL",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/pil27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/publicimageltd./"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/public-image-ltd-26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/publicimageltd/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-08",
+"artist": "FINN WOLFHARD",
+"title": "FINN WOLFHARDTHE COMMON SIDE EFFECTS JAPAN TOUR",
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/finn-wolfhard_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/finnwolfhard/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/finn-wolfhard-tcse/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/finn-wolfhard/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-08",
+"artist": "PUBLIC IMAGE LTD.",
+"title": "PUBLIC IMAGE LTD.THIS IS NOT THE LAST TOUR",
+"venue": "TOYOSU PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/pil27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/publicimageltd./"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/public-image-ltd-26/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/publicimageltd/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-09",
+"artist": "FINN WOLFHARD",
+"title": "FINN WOLFHARDTHE COMMON SIDE EFFECTS JAPAN TOUR",
+"venue": "Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/finn-wolfhard_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/finnwolfhard/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/finn-wolfhard-tcse/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/finn-wolfhard/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-11",
+"artist": "OLIVIA DEAN",
+"title": null,
+"venue": "Kアリーナ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2027/oliviadean27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/oliviadean/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-12",
+"artist": "WEEZER",
+"title": null,
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2027/02weezer/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/weezer/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/weezer27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/weezer/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/weezer/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-13",
+"artist": "WEEZER",
+"title": null,
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2027/02weezer/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/weezer/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/weezer27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/weezer/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/weezer/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-15",
+"artist": "WEEZER",
+"title": null,
+"venue": "ロームシアター京都 メインホール",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2027/02weezer/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/weezer/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/weezer27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/weezer/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/weezer/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-16",
+"artist": "CHAPTERHOUSE",
+"title": "CHAPTERHOUSE\"WHIRLPOOL 35TH ANNIVERSARY JAPAN TOUR 2027\"Performing their classic debut album in full",
+"venue": "吉祥寺CLUB SEATA",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/chapterhouse27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/chapterhouse/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/chapterhouse-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/chapterhouse/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-16",
+"artist": "FATHER OF PEACE",
+"title": "FATHER OF PEACETHE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR JAPAN 2027",
+"venue": "代官山SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/father-of-peace27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fatherofpeace/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fatherofpeace/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fatherofpeace/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-16",
+"artist": "WEEZER",
+"title": null,
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2027/02weezer/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/weezer/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/weezer27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/weezer/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/weezer/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-17",
+"artist": "CHAPTERHOUSE",
+"title": "CHAPTERHOUSE\"WHIRLPOOL 35TH ANNIVERSARY JAPAN TOUR 2027\"Performing their classic debut album in full",
+"venue": "Shibuya Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/chapterhouse27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/chapterhouse/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/chapterhouse-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/chapterhouse/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-18",
+"artist": "CHAPTERHOUSE",
+"title": "CHAPTERHOUSE\"WHIRLPOOL 35TH ANNIVERSARY JAPAN TOUR 2027\"Performing their classic debut album in full",
+"venue": "246 LIVEHOUSE GABU",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/chapterhouse27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/chapterhouse/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/chapterhouse-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/chapterhouse/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-18",
+"artist": "FATHER OF PEACE",
+"title": "FATHER OF PEACETHE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR JAPAN 2027",
+"venue": "梅田CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/father-of-peace27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fatherofpeace/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fatherofpeace/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fatherofpeace/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-18",
+"artist": "WEEZER",
+"title": null,
+"venue": "COMTEC PORTBASE",
+"city": "愛知",
+"pref": "愛知",
+"region": "中部",
+"code": null,
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/artist/2027/02weezer/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/weezer/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/weezer27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/weezer/"
+},
+{
+"label": "CNプレイガイド",
+"url": "https://www.cnplayguide.com/weezer/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-21",
+"artist": "FATHER OF PEACE",
+"title": "FATHER OF PEACETHE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR JAPAN 2027",
+"venue": "Club METRO",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/father-of-peace27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fatherofpeace/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fatherofpeace/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fatherofpeace/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-22",
+"artist": "FATHER OF PEACE",
+"title": "FATHER OF PEACETHE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR JAPAN 2027",
+"venue": "広島CLUB QUATTRO",
+"city": "広島",
+"pref": "広島",
+"region": "中国・四国",
+"code": "HIJ",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/father-of-peace27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fatherofpeace/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fatherofpeace/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fatherofpeace/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-24",
+"artist": "FATHER OF PEACE",
+"title": "FATHER OF PEACETHE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR JAPAN 2027",
+"venue": "名古屋CLUB QUATTRO",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/father-of-peace27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fatherofpeace/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fatherofpeace/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fatherofpeace/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-24",
+"artist": "SLEEP THEORY",
+"title": "SLEEP THEORYASIA TOUR 2027 JAPAN",
+"venue": "Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/sleep-theory_2027/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/sleeptheory/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/sleep-theory-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/sleeptheory/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-25",
+"artist": "GURRIERS",
+"title": null,
+"venue": "代官山UNIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/gurriers27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/gurriers/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/gurriers-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/gurriers/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-26",
+"artist": "FATHER OF PEACE",
+"title": "FATHER OF PEACETHE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR JAPAN 2027",
+"venue": "渋谷CLUB QUATTRO",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/father-of-peace27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fatherofpeace/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fatherofpeace/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fatherofpeace/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-26",
+"artist": "BLEECH 9:3",
+"title": null,
+"venue": "WWW X",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/bleech93/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/bleech93/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/bleech93/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/bleech93/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-03-03",
+"artist": "ATSUKO OKATSUKA",
+"title": "ATSUKO OKATSUKATHE BIG BOWL TOUR",
+"venue": "東京国際フォーラム ホールA",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/atsuko-okatsuka27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/atsukookatsuka/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/atsuko-okatsuka/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/atsukookatsuka/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-03-05",
+"artist": "AKMU",
+"title": "AKMUASIA TOUR 2027 [AKDONGDEUL] in JAPAN",
+"venue": "GORILLA HALL OSAKA",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/akmu_2027/",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/akmu/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-03-07",
+"artist": "AKMU",
+"title": "AKMUASIA TOUR 2027 [AKDONGDEUL] in JAPAN",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/akmu_2027/",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/akmu/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-03-11",
+"artist": "feeble little horse",
+"title": null,
+"venue": "代官山 SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/feeble-little-horse/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/feeblelittlehorse/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/feeble-little-horse-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/feeblelittlehorse/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-03-12",
+"artist": "feeble little horse",
+"title": null,
+"venue": "代官山 SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/feeble-little-horse/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/feeblelittlehorse/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/feeble-little-horse-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/feeblelittlehorse/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-04-02",
+"artist": "宇宙人Cosmos People",
+"title": "宇宙人Cosmos PeopleDEAR YOU LIVE TOUR",
+"venue": "Zepp Haneda(TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/cosmos-people27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/cosmospeople/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/cosmospeople-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/cosmospeople/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-04-08",
+"artist": "SQUEEZE",
+"title": "SQUEEZETried, Tested and Trixies Tour",
+"venue": "EX THEATER ROPPONGI",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/squeeze26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/squeeze/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/squeeze-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/squeeze/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-04-09",
+"artist": "SQUEEZE",
+"title": "SQUEEZETried, Tested and Trixies Tour",
+"venue": "梅田 CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/squeeze26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/squeeze/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/squeeze-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/squeeze/"
+}
+],
+"official": null,
+"sources": [
+"クリエイティブマン"
+]
+}
+]
+}

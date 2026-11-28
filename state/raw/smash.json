@@ -1,0 +1,1326 @@
+{
+"ok": true,
+"fetched_at": "2026-11-28T23:08:45+09:00",
+"events": [
+{
+"date": "2026-11-10",
+"artist": "Jason Mraz",
+"title": null,
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4690",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/jmraz/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/jasonmraz/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/jasonmraz/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-11-11",
+"artist": "Jason Mraz",
+"title": null,
+"venue": "フェスティバルホール",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4690",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/jmraz/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/jasonmraz/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/jasonmraz/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-11-12",
+"artist": "KIRARA",
+"title": null,
+"venue": "代官山UNIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:30",
+"start": "19:30",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4768",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/kirara/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/kirara/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/kirara/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-11-13",
+"artist": "THE PAINS OF BEING PURE AT HEART",
+"title": null,
+"venue": "WWW X",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4741",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/tpobpah/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/tpobpah/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/tpobpah/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-11-19",
+"artist": "Rival Consoles",
+"title": null,
+"venue": "WWW X",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4777",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/rivalconsoles/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/rivalconsoles/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/rivalconsoles/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-11-20",
+"artist": "Rival Consoles",
+"title": null,
+"venue": "CIRCUS OSAKA",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "19:00",
+"start": "19:30",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4777",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/rivalconsoles/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/rivalconsoles/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/rivalconsoles/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-12-02",
+"artist": "Fcukers",
+"title": null,
+"venue": "Zepp Shinjuku (TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:30",
+"start": "19:30",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4776",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fcukers/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fcukers/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fcukers/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-12-03",
+"artist": "Fcukers",
+"title": null,
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:30",
+"start": "19:30",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4776",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fcukers/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fcukers/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fcukers/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-12-08",
+"artist": "JAMES BLAKE",
+"title": null,
+"venue": "Zepp Haneda (TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4728",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/jamesblake/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/jamesblake/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/jamesblake/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-12-08",
+"artist": "Jane Remover",
+"title": null,
+"venue": "duo MUSIC EXCHANGE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4769",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/janeremover/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/janeremover/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/janeremover/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-12-09",
+"artist": "JAMES BLAKE",
+"title": null,
+"venue": "Zepp Haneda (TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4728",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/jamesblake/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/jamesblake/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/jamesblake/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2026-12-09",
+"artist": "Jane Remover",
+"title": null,
+"venue": "WWW X",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4769",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/janeremover/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/janeremover/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/janeremover/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-06",
+"artist": "DAVE MATTHEWS",
+"title": null,
+"venue": "すみだトリフォニーホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4782",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/davematthews/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/davematthews/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/dave-matthews/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-08",
+"artist": "DAVE MATTHEWS",
+"title": null,
+"venue": "サンケイホールブリーゼ",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4782",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/davematthews/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/davematthews/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/dave-matthews/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-10",
+"artist": "DAVE MATTHEWS",
+"title": null,
+"venue": "京都コンサートホール アンサンブルホールムラタ",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4782",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/davematthews/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/davematthews/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/dave-matthews/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-11",
+"artist": "DAVE MATTHEWS",
+"title": null,
+"venue": "DIAMOND HALL(ダイアモンドホール)",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4782",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/davematthews/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/davematthews/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/dave-matthews/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-13",
+"artist": "CONVERGE",
+"title": null,
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "18:40",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4822",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/converge/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/converge/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/converge/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-14",
+"artist": "CONVERGE",
+"title": null,
+"venue": "NAGOYA CLUB QUATTRO",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "18:40",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4822",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/converge/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/converge/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/converge/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-15",
+"artist": "CONVERGE",
+"title": null,
+"venue": "LIQUIDROOM",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "18:40",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4822",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/converge/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/converge/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/converge/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-23",
+"artist": "INCOGNITO",
+"title": null,
+"venue": "Zepp Namba(OSAKA)",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:15",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4790",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/incognito/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/incognito/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/incognito/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-28",
+"artist": "FONTAINES D.C.",
+"title": null,
+"venue": "SGC HALL ARIAKE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4784",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fontainesdc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fontainesdc/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fontainesdc/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-29",
+"artist": "FONTAINES D.C.",
+"title": null,
+"venue": "DIAMOND HALL(ダイアモンドホール)",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4784",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fontainesdc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fontainesdc/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fontainesdc/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-01-31",
+"artist": "FONTAINES D.C.",
+"title": null,
+"venue": "なんばHatch",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4784",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/fontainesdc/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/fontainesdc/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/fontainesdc/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-03",
+"artist": "KEVIN MORBY",
+"title": null,
+"venue": "磔磔(takutaku)",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4812",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/kevinmorby/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/kevinmorby/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/kevinmorby/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-04",
+"artist": "KEVIN MORBY",
+"title": null,
+"venue": "WWW X",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4812",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/kevinmorby/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/kevinmorby/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/kevinmorby/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-16",
+"artist": "THE INSPECTOR CLUZO",
+"title": null,
+"venue": "WWW",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4775",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/theinspectorcluzo/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/theinspectorcluzo/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/the-inspector-cluzo/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-17",
+"artist": "THE INSPECTOR CLUZO",
+"title": null,
+"venue": "Yogibo HOLY MOUNTAIN",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4775",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/theinspectorcluzo/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/theinspectorcluzo/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/the-inspector-cluzo/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-24",
+"artist": "JON CLEARY",
+"title": null,
+"venue": "UMEDA CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4781",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/joncleary/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/joncleary/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/joncleary/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-25",
+"artist": "NOTD",
+"title": null,
+"venue": "Zepp Shinjuku (TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4778",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/notd/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/notd/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/notd/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-25",
+"artist": "JON CLEARY",
+"title": null,
+"venue": "SHIBUYA PLEASURE PLEASURE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4781",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/joncleary/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/joncleary/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/joncleary/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-26",
+"artist": "NOTD",
+"title": null,
+"venue": "BIGCAT",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4778",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/notd/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/notd/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/notd/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-26",
+"artist": "JON CLEARY",
+"title": null,
+"venue": "SHIBUYA PLEASURE PLEASURE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4781",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/joncleary/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/joncleary/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/joncleary/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-03",
+"artist": "WESTSIDE COWBOY",
+"title": null,
+"venue": "duo MUSIC EXCHANGE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4795",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/westsidecowboy/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/westside-cowboy/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/westside-cowboy/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-04",
+"artist": "WESTSIDE COWBOY",
+"title": null,
+"venue": "WWW X",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4795",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/westsidecowboy/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/westside-cowboy/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/westside-cowboy/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-18",
+"artist": "TINARIWEN",
+"title": null,
+"venue": "duo MUSIC EXCHANGE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4798",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/tinariwen/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/tinariwen/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/tinariwen/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-19",
+"artist": "TINARIWEN",
+"title": null,
+"venue": "Shangri-La",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4798",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/tinariwen/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/tinariwen/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/tinariwen/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-23",
+"artist": "THE HU",
+"title": null,
+"venue": "The Garden Hall",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4813",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thehu/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/thehu/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thehu/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-24",
+"artist": "THE HU",
+"title": null,
+"venue": "UMEDA CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4813",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thehu/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/thehu/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thehu/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-30",
+"artist": "BROKEN SOCIAL SCENE",
+"title": null,
+"venue": "EX THEATER ROPPONGI",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4785",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/bss/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/bss/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/bss/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-03-31",
+"artist": "BROKEN SOCIAL SCENE",
+"title": null,
+"venue": "UMEDA CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4785",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/bss/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/bss/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/bss/"
+}
+],
+"official": null,
+"sources": [
+"スマッシュ"
+]
+}
+]
+}

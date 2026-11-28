@@ -1,0 +1,256 @@
+{
+"ok": true,
+"fetched_at": "2026-11-28T23:08:47+09:00",
+"events": [
+{
+"date": "2026-11-07",
+"artist": "NMIXX",
+"title": "NMIXX JAPAN DEBUT SHOWCASE “N=MIXX”",
+"venue": "国立代々木競技場 第一体育館",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/nmixx26",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/nmixx26"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2026-11-11",
+"artist": "CHANYEOL",
+"title": "CHANYEOL JAPAN TOUR 2026",
+"venue": "Zepp DiverCity(TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/chanyeoj2611",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/chanyeoj2611"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2026-11-22",
+"artist": "Hearts2Hearts",
+"title": "Hearts2Hearts JAPAN 1st Fan Event “READY! S2U”",
+"venue": "有明アリーナ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/hearts2hearts26",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/hearts2hearts26"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2026-12-01",
+"artist": "ENHYPEN",
+"title": "ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/ENHYPEN",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/ENHYPEN"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2026-12-24",
+"artist": "MIYAVI",
+"title": "MIYAVI JAPAN LIVE Circuit 2026 ”SAMURAI45” - Back to BASICS -",
+"venue": "Shibuya LOVEZ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/miyavi26/",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/miyavi26/"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2027-01-07",
+"artist": "TOMORROW X TOGETHER",
+"title": "TOMORROW X TOGETHER WORLD TOUR IN JAPAN",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/txt2701",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/txt2701"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2027-01-31",
+"artist": "NEXZ",
+"title": "NEXZ 1ST ASIA TOUR <SAUCIN’ THE WORLD> IN JAPAN",
+"venue": "京王アリーナ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/nexz2701",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/nexz2701"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2027-02-12",
+"artist": "YESUNG",
+"title": "YESUNG 10TH ANNIVERSARY TOUR 「ABOUT THE THINGS WE CALLED ORDINARY」in JAPAN",
+"venue": "横浜BUNTAI",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/yesung2702",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/yesung2702"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2027-02-13",
+"artist": "Young K",
+"title": "Young K Solo Tour in JAPAN",
+"venue": "東京体育館",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/youngk27",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/youngk27"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2027-04-21",
+"artist": "ザ・グレン・ミラー オーケストラ",
+"title": "ザ・グレン・ミラー オーケストラ ジャパン・ツアー 2027",
+"venue": "すみだトリフォニーホール 大ホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/theglennmillerorchestra27",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/theglennmillerorchestra27"
+}
+],
+"official": null,
+"sources": [
+"キョードー東京"
+]
+}
+]
+}
