@@ -294,7 +294,8 @@ footer { padding: 32px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   }
 
   function countUp(el, n) {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = n; return; }
+    el.textContent = n;  // 動きが止まる環境（背景のタブなど）でも数字は必ず出す
+    if (document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const t0 = performance.now();
     const step = (t) => { const p = Math.min(1, (t - t0) / 700); el.textContent = Math.round(n * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
