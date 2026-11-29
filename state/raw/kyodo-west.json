@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-11-29T21:10:07+09:00",
+"fetched_at": "2026-11-30T01:36:34+09:00",
 "events": [
 {
 "date": "2026-11-01",
@@ -1511,7 +1511,7 @@
 "start": "13:30",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3090",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17802836976a1cf931550b0.jpg",
@@ -1533,7 +1533,7 @@
 "start": "17:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2206",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17860752916a75589b8bb2a.jpg",
@@ -1555,7 +1555,7 @@
 "start": "17:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3074",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_177243006469a522f0caac6.jpg",
@@ -1577,7 +1577,7 @@
 "start": "17:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2650",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17921474706ad2000e903f5.jpg",
@@ -1599,7 +1599,7 @@
 "start": "17:30",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3090",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17802836976a1cf931550b0.jpg",
@@ -2776,6 +2776,28 @@
 },
 {
 "date": "2027-01-23",
+"artist": "ブルーノ・マーズ",
+"title": null,
+"venue": "みずほPayPayドーム福岡",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "15:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3346",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17909906236ac0591f2decf.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-23",
 "artist": "C&K",
 "title": null,
 "venue": "別府ビーコンプラザ フィルハーモニアホール",
@@ -2861,6 +2883,28 @@
 "キョードー西日本"
 ],
 "needs_xref": true
+},
+{
+"date": "2027-01-24",
+"artist": "ブルーノ・マーズ",
+"title": null,
+"venue": "みずほPayPayドーム福岡",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "14:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3346",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17909906236ac0591f2decf.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": false
 },
 {
 "date": "2027-01-24",
