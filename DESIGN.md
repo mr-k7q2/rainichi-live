@@ -51,4 +51,4 @@
 データ（docs/data/events.json）、地域・都市・月・検索・単独/フェスの絞り込み、チケット/公式リンク、毎朝5:43の自動更新、アイコン一式。
 
 ## 軽さ
-画像なし。Noto Sans JP（400/700/900、display=swap）。最初は80件だけ描き、「もっと見る」で追加。`content-visibility: auto`。
+画像はフライヤーのサムネイルだけ（幅240pxまでの WebP、遅延読み込み）。Noto Sans JP（400/700/900、display=swap）。最初は80件だけ描き、「もっと見る」で追加。`content-visibility: auto`。
