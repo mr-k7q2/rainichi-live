@@ -72,6 +72,16 @@ def page_image(s, base):
     return None
 
 
+def head_text(s):
+    """ページの題名（<title>・og:title・h1）。特設ページでは「来日公演公式」などがここにだけ書かれていることがある。"""
+    parts = [s.title.get_text(" ") if s.title else ""]
+    m = s.find("meta", attrs={"property": "og:title"})
+    parts.append(m.get("content", "") if m else "")
+    h1 = s.find("h1")
+    parts.append(h1.get_text(" ") if h1 else "")
+    return norm(" ".join(parts))
+
+
 def text_lines(s):
     for x in s(["script", "style", "noscript"]):
         x.decompose()
@@ -174,8 +184,9 @@ def creativeman():
             continue
         tickets = ticket_links(s, url)
         image = page_image(s, url)
+        head = head_text(s)
         lines = text_lines(s)
-        body = " ".join(lines)
+        body = head + " " + " ".join(lines)
         if not is_overseas(body, artist):
             continue
         venue, o, stt = find_show(lines, d)
@@ -228,8 +239,9 @@ def smash():
         if s is None:
             continue
         image = page_image(s, r["url"])
+        head = head_text(s)
         lines = text_lines(s)
-        if not is_overseas(" ".join(lines), r["artist"]):
+        if not is_overseas(head + " " + " ".join(lines), r["artist"]):
             continue
         # 公演ページの「大阪 / 2027/01/13 (Wed) 会場」から都市の札を取る
         label = None
@@ -302,8 +314,9 @@ def kyodo_west():
     for r in rows:
         text = r["artist"]
         if r["url"]:
-            # 公演名に日本語が無いものだけ公演ページを読んで確かめる（読む回数を減らす）
-            if re.search(r"[぀-ヿ一-鿿]", r["artist"]) and not is_overseas(r["artist"]):
+            # 読む回数を減らすため、ひらがな・漢字の入った公演名（日本のアーティストがほとんど）は読まない。
+            # 「ブルーノ・マーズ」のようにカタカナだけの名前は海外アーティストのことが多いので読む。
+            if re.search(r"[぀-ゟ一-鿿]", r["artist"]) and not is_overseas(r["artist"]):
                 continue
             ps = try_page(r["url"], "www.kyodo-west.co.jp", encoding="cp932")
             if ps is not None:
@@ -311,7 +324,7 @@ def kyodo_west():
                 text = " ".join(text_lines(ps))
         xref = not is_overseas(text, r["artist"])
         if xref and re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", r["artist"]):
-            continue
+            continue  # 日本語の名前で、ページにも来日の記述が無いものは載せない
         out.append(event("キョードー西日本", r["d"], r["artist"], venue=r["venue"], open_=r["open"], start=r["start"],
                          status=r["status"], url=r["url"] or base + "schedule.php", text_for_place=text,
                          kind="フェス" if FES_RX.search(r["artist"]) else "単独", image=r["image"]))

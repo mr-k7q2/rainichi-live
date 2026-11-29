@@ -82,6 +82,9 @@ def hhmm(s):
 def open_start(text):
     """「OPEN 17:00 / START 17:30」「17:00開場 17:30開演」などから (open, start)。"""
     t = norm(text)
+    # 「5:30pm」のような12時間表記は24時間に直す
+    t = re.sub(r"(\d{1,2})[:：](\d{2})\s*([ap])\.?m\b\.?",
+               lambda m: f"{int(m.group(1)) % 12 + (12 if m.group(3).lower() == 'p' else 0)}:{m.group(2)}", t, flags=re.I)
     m = re.search(r"open\s*/\s*start\D{0,4}(\d{1,2}[:：]\d{2})\s*/\s*(\d{1,2}[:：]\d{2})", t, re.I)
     if m:
         return hhmm(m.group(1)), hhmm(m.group(2))

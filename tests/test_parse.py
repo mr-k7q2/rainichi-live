@@ -92,3 +92,10 @@ def test_shared_image_is_dropped():
     evs.append(dict(ev("A", "2027-01-05", "DDD", "東京"), image="https://x/ddd.jpg"))
     out = drop_shared_images(evs)
     assert [e["image"] for e in out] == [None, None, None, "https://x/ddd.jpg"]
+
+
+def test_pm_times_and_title_signal():
+    from sources import head_text, soup
+    assert open_start("OPEN 5:30pm / START 6:30pm") == ("17:30", "18:30")
+    s = soup("<title>Underworld Live in Japan 2027 来日公演公式</title><main><p>2027.03.11 SGC HALL ARIAKE</p></main>")
+    assert is_overseas(head_text(s) + " 2027.03.11", "Underworld × Brutalismus3000")
