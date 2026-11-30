@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-11-30T23:19:24+09:00",
+"fetched_at": "2026-12-01T06:07:16+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -2842,34 +2842,26 @@
 },
 {
 "date": "2027-04-17",
-"artist": "yama",
-"title": "yama the meaning of life TOUR 2027",
-"venue": "秋田Club SWINDLE",
-"city": "秋田",
-"pref": "秋田",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "真駒内セキスイハイムアイスアリーナ",
+"city": "北海道",
+"pref": "北海道",
 "region": "北海道・東北",
 "code": null,
-"open": "17:30",
+"open": "17:00",
 "start": "18:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
 "tickets": [
 {
-"label": "チケットぴあ",
-"url": "https://w.pia.jp/t/yama-tour27/"
-},
-{
-"label": "ローソンチケット",
-"url": "https://l-tike.com/yama-tour27/"
-},
-{
-"label": "イープラス",
-"url": "https://eplus.jp/yama-tour27/"
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
 }
 ],
 "official": null,
-"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -3405,33 +3397,6 @@
 },
 {
 "date": "2027-05-22",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "GLION ARENA KOBE",
-"city": "神戸",
-"pref": "兵庫",
-"region": "近畿",
-"code": "UKB",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-05-22",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "LAZARUS",
@@ -3466,35 +3431,27 @@
 "needs_xref": true
 },
 {
-"date": "2027-05-23",
-"artist": "yama",
-"title": "yama the meaning of life TOUR 2027",
-"venue": "大分DRUM Be-0",
-"city": "大分",
-"pref": "大分",
-"region": "九州・沖縄",
-"code": null,
-"open": "16:30",
-"start": "17:00",
+"date": "2027-05-22",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "17:00",
+"start": "18:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
 "tickets": [
 {
-"label": "チケットぴあ",
-"url": "https://w.pia.jp/t/yama-tour27/"
-},
-{
-"label": "ローソンチケット",
-"url": "https://l-tike.com/yama-tour27/"
-},
-{
-"label": "イープラス",
-"url": "https://eplus.jp/yama-tour27/"
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
 }
 ],
 "official": null,
-"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -3528,16 +3485,16 @@
 "needs_xref": true
 },
 {
-"date": "2027-05-29",
+"date": "2027-05-23",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
-"venue": "青森Quarter",
-"city": null,
-"pref": null,
-"region": null,
+"venue": "大分DRUM Be-0",
+"city": "大分",
+"pref": "大分",
+"region": "九州・沖縄",
 "code": null,
-"open": "17:30",
-"start": "18:00",
+"open": "16:30",
+"start": "17:00",
 "status": null,
 "kind": "単独",
 "url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
@@ -3584,6 +3541,41 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-29",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "青森Quarter",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
