@@ -177,3 +177,27 @@ def test_venue_sources_end_to_end(monkeypatch):
     assert cc[0]["image"].endswith("/reserve/img/event/5767.jpg") and not cc[0]["needs_xref"]
     bb = sources.billboard()
     assert [e["artist"] for e in bb] == ["Charlie Hunter Trio"] and bb[0]["venue"] == "ビルボードライブ東京"
+
+
+def test_livenation_hip(monkeypatch):
+    import json as _json
+    import sources
+    y = date.today().year + 1
+
+    def doc(head, name, desc, d, venue="東京ドーム", addr="東京都文京区後楽1-3-61"):
+        return {"eventDate": f"{y}-{d}T00:00:00Z", "lineup": [{"name": head, "isPrimary": True}],
+                "localizations": [{"name": name, "description": desc, "url": "/all-events/x-ae1"}],
+                "venue": {"name": venue, "address": addr}, "image": "https://example.com/a.jpg",
+                "tickets": [{"isVisible": True, "localizations": [{"type": "公演特設サイト", "url": "https://example.com/t"}]}]}
+    docs = [
+        doc("Maroon 5", "Maroon 5 Asia 2027", f"<p>{y}年1月30日（土）・31日（日） 東京ドーム</p>", "01-30"),
+        doc("Number_i", "Number_i - Number_i LIVE TOUR No.III", f"{y}年1月9日（土） 開場 15:00 / 開演 17:00", "01-09"),
+        doc("coldrain", "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026", "<p>open 18:00 / start 19:00</p><p>(問)キョードー</p>", "02-01"),
+        doc("超特急", "BULLET TRAIN", "(問)xx", "02-02"),
+    ]
+    monkeypatch.setattr(sources, "fetch", lambda url, **kw: _json.dumps({"total": len(docs), "documents": docs}))
+    ev = sources.livenation_hip()
+    m5 = [e for e in ev if e["artist"] == "Maroon 5"]
+    assert [e["date"][5:] for e in m5] == ["01-30", "01-31"] and not m5[0]["needs_xref"] and m5[0]["city"] == "東京"
+    assert all(e["needs_xref"] for e in ev if e["artist"] in ("Number_i", "coldrain"))
+    assert not [e for e in ev if e["artist"] == "超特急"]

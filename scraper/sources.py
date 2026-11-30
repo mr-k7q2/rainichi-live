@@ -10,7 +10,7 @@ from datetime import date
 
 from bs4 import BeautifulSoup
 
-from common import event, fetch, is_overseas, months_ahead, norm, open_start
+from common import JA_CHARS, event, fetch, is_overseas, months_ahead, norm, open_start
 
 MONTHS = 12  # 何か月先まで見るか
 
@@ -562,6 +562,76 @@ def billboard():
     return out
 
 
+# ---------------------------------------------------------------- ライブ・ネイション H.I.P.
+# サイトの一覧は JavaScript で描かれるが、その元の JSON（/__api/search/events）を直接読む。
+# 公演の説明文には「来日」と書かれない。海外アーティストの公演は世界共通の形で登録され、
+# 説明が「日付と会場」だけになっている（日本の公演は開場・開演や問い合わせ先、主催・企画が書かれる）。
+#  載せる：出演者名に漢字・かなが無く、説明に開場/開演・問い合わせ・主催・企画の記述が無い、または来日の記述がある。
+#  英字だけの名前でそれ以外のもの：ほかの情報源に来日公演として載っているときだけ（needs_xref）。
+LN_LOCAL = re.compile(r"問[)）]|問い合わせ|企画|主催|開場|開演|open\s*\d|start\s*\d", re.I)
+
+
+def ln_dates(d, desc):
+    """1件に複数日がまとまっている（「1月30日（土）・31日（日）」）ことがあるので、説明文から日を足す。"""
+    first = date.fromisoformat(d["eventDate"][:10])
+    days = {first}
+    m = re.search(rf"{first.month}月0?{first.day}日[^0-9]{{0,8}}((?:[・、,]\s*\d{{1,2}}日[^0-9・、,]{{0,8}})+)", desc)
+    if m:
+        for x in re.findall(r"(\d{1,2})日", m.group(1)):
+            try:
+                days.add(first.replace(day=int(x)))
+            except ValueError:
+                pass
+    return sorted(days)
+
+
+def livenation_hip():
+    base = "https://www.livenationhip.co.jp"
+    docs, page_no = [], 1
+    while True:
+        j = json.loads(fetch(f"{base}/__api/search/events?IncludePostponed=true&IncludeCancelled=true"
+                             f"&Url=%2Fevent%2Fallevents&PageSize=100&Page={page_no}&culture=ja-JP"))
+        docs += j.get("documents") or []
+        if not j.get("documents") or len(docs) >= (j.get("total") or 0) or page_no >= 10:
+            break
+        page_no += 1
+    today = date.today()
+    out = []
+    for d in docs:
+        loc = (d.get("localizations") or [{}])[0]
+        head = next((x for x in d.get("lineup") or [] if x.get("isPrimary")), (d.get("lineup") or [{}])[0])
+        artist = norm(head.get("name") or loc.get("name") or "")
+        title = norm(loc.get("name") or "")
+        desc = norm(BeautifulSoup(loc.get("description") or "", "lxml").get_text(" "))
+        if not artist or JA_CHARS.search(artist):
+            if not is_overseas(title + " " + desc, artist):
+                continue
+            verdict = "yes"
+        elif is_overseas(title + " " + desc, artist) or not LN_LOCAL.search(desc):
+            verdict = "yes"
+        else:
+            verdict = "xref"
+        v = d.get("venue") or {}
+        venue = norm(re.sub(r"[（(][^（）()]*[)）]\s*$", "", v.get("name") or "")) or None
+        o, st = open_start(desc)
+        tickets = []
+        for t in d.get("tickets") or []:
+            tl = (t.get("localizations") or [{}])[0]
+            u = tl.get("url") or t.get("ticketUrl")
+            if t.get("isVisible", True) and u and u.startswith("http") and len(tickets) < 3:
+                tickets.append({"label": norm(tl.get("type") or t.get("type") or "チケット"), "url": u})
+        url = urllib.parse.urljoin(base, loc.get("url") or "/event/allevents")
+        status = status_of(title + " " + (loc.get("alertText") or ""))
+        for day in ln_dates(d, desc):
+            if day < today:
+                continue
+            out.append(event("ライブ・ネイション H.I.P.", day, artist, venue=venue, label=v.get("address"),
+                             title=title, open_=o, start=st, status=status, url=url, tickets=tickets,
+                             kind="フェス" if FES_RX.search(title) else "単独", image=d.get("image") or None))
+            out[-1]["needs_xref"] = verdict == "xref"
+    return out
+
+
 SOURCES = [
     {"id": "creativeman", "name": "クリエイティブマン", "url": "https://www.creativeman.co.jp/event/", "fn": creativeman},
     {"id": "smash", "name": "スマッシュ", "url": "https://smash-jpn.com/calendar/", "fn": smash},
@@ -571,4 +641,5 @@ SOURCES = [
     {"id": "bluenote-tokyo", "name": "ブルーノート東京", "url": "https://www.bluenote.co.jp/jp/schedule/", "fn": bluenote_tokyo},
     {"id": "cotton-club", "name": "コットンクラブ", "url": "https://www.cottonclubjapan.co.jp/jp/schedule/", "fn": cotton_club},
     {"id": "billboard", "name": "ビルボードライブ", "url": "https://www.billboard-live.com/", "fn": billboard},
+    {"id": "livenation-hip", "name": "ライブ・ネイション H.I.P.", "url": "https://www.livenationhip.co.jp/event/allevents", "fn": livenation_hip},
 ]
