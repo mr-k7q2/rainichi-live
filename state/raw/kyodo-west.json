@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-11-30T05:56:04+09:00",
+"fetched_at": "2026-11-30T23:09:25+09:00",
 "events": [
 {
 "date": "2026-11-01",
@@ -3875,6 +3875,28 @@
 "needs_xref": true
 },
 {
+"date": "2027-02-27",
+"artist": "Laura day romance",
+"title": null,
+"venue": "BEAT STATION",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2882",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_172835126467048c2091b96.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
 "date": "2027-02-28",
 "artist": "yama",
 "title": null,
@@ -4081,8 +4103,8 @@
 "pref": "福岡",
 "region": "九州・沖縄",
 "code": "FUK",
-"open": "18:30",
-"start": "19:00",
+"open": "19:00",
+"start": "19:30",
 "status": null,
 "kind": "単独",
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=333",
@@ -4382,6 +4404,28 @@
 },
 {
 "date": "2027-04-03",
+"artist": "Ms.OOJA",
+"title": null,
+"venue": "Zepp Fukuoka",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1203",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17380316986798425244519.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-03",
 "artist": "SKRYU",
 "title": null,
 "venue": "福岡市民ホール 大ホール",
@@ -4418,7 +4462,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=77",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17955733466b064662a21d3.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17960344816b0d4fb148120.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -4506,7 +4550,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=77",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17955733466b064662a21d3.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17960344816b0d4fb148120.jpg",
 "sources": [
 "キョードー西日本"
 ],

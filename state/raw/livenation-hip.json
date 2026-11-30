@@ -1,0 +1,3865 @@
+{
+"ok": true,
+"fetched_at": "2026-11-30T23:19:24+09:00",
+"events": [
+{
+"date": "2026-12-01",
+"artist": "coldrain",
+"title": "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026",
+"venue": "なんばHatch",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/coldrain-tickets-ae483288",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://coldrain.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/m/r/e/afd4adf6-754e-4d53-b8de-74c697b60500.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-02",
+"artist": "coldrain",
+"title": "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026",
+"venue": "COMTEC PORTBASE",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/coldrain-tickets-ae483288",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://coldrain.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/m/r/e/afd4adf6-754e-4d53-b8de-74c697b60500.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-02",
+"artist": "COSMIC CIRCUS",
+"title": "COSMIC CIRCUS Vol.6",
+"venue": "ヒューリックホール東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/cosmic-circus-tickets-ae1708042",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://event.spaceshower.jp/cosmic/index.html"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/y/c/m/c526844c-4b55-44aa-bd84-058170d66d5a.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-02",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "京セラドーム大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-03",
+"artist": "Khalid",
+"title": "Khalid: It's Always Summer Somewhere Tour",
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/khalid-tickets-ae928417",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/khalid-tickets-ae928417"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/fmuljcsu/khalidhpbanner-large.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-03",
+"artist": "LIVE HOLIC",
+"title": "LIVE HOLIC vol.47 produced by SPACE SHOWER ENTERTAINMENT PRODUCING",
+"venue": "ヒューリックホール東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/live-holic-tickets-ae1711751",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://event.spaceshower.jp/liveholic/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/liveholic/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/l/f/d/48b96d8d-0284-47ea-b91f-eb4d4f4a1d53.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-05",
+"artist": "NOISEMAKER",
+"title": "NOISEMANIA 2026〜THE THROWBACK TOUR〜",
+"venue": "新潟CLUB RIVERST",
+"city": "新潟",
+"pref": "新潟",
+"region": "中部",
+"code": "KIJ",
+"open": "18:00",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/noisemaker-tickets-ae1689604",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://noise-maker.net/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/l/s/t/6aaf943f-bee2-4be7-a358-3580e0b18e1c.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-07",
+"artist": "NOISEMAKER",
+"title": "NOISEMANIA 2026〜THE THROWBACK TOUR〜",
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/noisemaker-tickets-ae1689604",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://noise-maker.net/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/l/s/t/6aaf943f-bee2-4be7-a358-3580e0b18e1c.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-08",
+"artist": "coldrain",
+"title": "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/coldrain-tickets-ae483288",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/coldrain2026/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/m/r/e/afd4adf6-754e-4d53-b8de-74c697b60500.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-09",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-10",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-09",
+"artist": "coldrain",
+"title": "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/coldrain-tickets-ae483288",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://coldrain.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/m/r/e/afd4adf6-754e-4d53-b8de-74c697b60500.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-09",
+"artist": "NOISEMAKER",
+"title": "NOISEMANIA 2026〜THE THROWBACK TOUR〜",
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/noisemaker-tickets-ae1689604",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://noise-maker.net/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/l/s/t/6aaf943f-bee2-4be7-a358-3580e0b18e1c.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-09",
+"artist": "U&pia",
+"title": "U&pia 4th ワンマンライブ-Garden of Eden-",
+"venue": "東京国際フォーラム ホールA",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/uandpia-tickets-ae1692179",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/uandpia-2026/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/g/w/e/a2a098d6-9906-48b4-a4dc-0ba39e0a0dfe.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-10",
+"artist": "FKJ",
+"title": "FKJ: Tyber Tour",
+"venue": "東京国際フォーラム ホールA",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/fkj-tickets-ae1212035",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/fkj-tickets-ae1212035"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/tv4lziu1/fkj_admat_1920x1080_rev4.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-12",
+"artist": "NOISEMAKER",
+"title": "NOISEMANIA 2026〜THE THROWBACK TOUR〜",
+"venue": "RAD HALL",
+"city": "愛知",
+"pref": "愛知",
+"region": "中部",
+"code": null,
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/noisemaker-tickets-ae1689604",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://noise-maker.net/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/l/s/t/6aaf943f-bee2-4be7-a358-3580e0b18e1c.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-13",
+"artist": "ONE N' ONLY",
+"title": "Merry XmaSWAG 2026 〜メガホリ〜",
+"venue": "東京国際フォーラム ホールA",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/one-n-only-tickets-ae1663131",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://one-n-only.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/g/i/2f223a27-9aa1-4650-ae03-9c42f3bb1bc2.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-17",
+"artist": "NOISEMAKER",
+"title": "NOISEMANIA 2026〜THE THROWBACK TOUR〜",
+"venue": "水戸ライトハウス",
+"city": "茨城",
+"pref": "茨城",
+"region": "関東",
+"code": null,
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/noisemaker-tickets-ae1689604",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://noise-maker.net/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/l/s/t/6aaf943f-bee2-4be7-a358-3580e0b18e1c.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-19",
+"artist": "JUBEE",
+"title": "JUBEE 3rd ALBUM TOUR 2026-2027 \"SUPER RAP ROCKERS\"",
+"venue": "club NEO",
+"city": "福島",
+"pref": "福島",
+"region": "北海道・東北",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/jubee-tickets-ae1689568",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/jubee/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/e/h/o/e0def1ba-0e61-4508-a9b3-76cdad3c8e57.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-20",
+"artist": "JUBEE",
+"title": "JUBEE 3rd ALBUM TOUR 2026-2027 \"SUPER RAP ROCKERS\"",
+"venue": "仙台 Club SHAFT",
+"city": "仙台",
+"pref": "宮城",
+"region": "北海道・東北",
+"code": "SDJ",
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/jubee-tickets-ae1689568",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/jubee/"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/assets/images/event-placeholder.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-20",
+"artist": "ICEx",
+"title": null,
+"venue": "森ノ宮ピロティホール / Morinomiya Piloti Hall",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-22",
+"artist": "ONE N' ONLY",
+"title": "Merry XmaSWAG 2026 〜メガホリ〜",
+"venue": "グランキューブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/one-n-only-tickets-ae1663131",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://one-n-only.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/g/i/2f223a27-9aa1-4650-ae03-9c42f3bb1bc2.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-23",
+"artist": "ONE N' ONLY",
+"title": "Merry XmaSWAG 2026 〜メガホリ〜",
+"venue": "グランキューブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "11:30",
+"start": "12:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/one-n-only-tickets-ae1663131",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://one-n-only.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/g/i/2f223a27-9aa1-4650-ae03-9c42f3bb1bc2.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-26",
+"artist": "Survive Said The Prophet",
+"title": "MAGIC HOUR FESTIVAL",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "フェス",
+"url": "https://www.livenationhip.co.jp/all-events/survive-said-the-prophet-tickets-ae1283691",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/sstp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/a/j/f/0e6d091a-c307-42a3-9f9f-7198a2dba0b6.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-28",
+"artist": "Sammy presents NEW HORIZON FEST 2026",
+"title": null,
+"venue": "TOYOTA ARENA TOKYO",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "09:30",
+"start": "11:00",
+"status": null,
+"kind": "フェス",
+"url": "https://www.livenationhip.co.jp/all-events/sammy-presents-new-horizon-fest-2026-tickets-ae1692870",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://newhorizon.sammy.co.jp/2026/nhf/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/i/j/z/de9ba5d8-356e-486d-bf9b-b59904cddb5e.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-28",
+"artist": "LIGHTSUM",
+"title": "Re:idol SHOWCASE(仮)",
+"venue": "Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "13:15",
+"start": "14:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/lightsum-tickets-ae1716278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/lightsum-t/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/k/r/i/a5a44524-5ff0-4b27-b724-9fbbdfda29cd.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-04",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "バンテリンドーム ナゴヤ",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-05",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "バンテリンドーム ナゴヤ",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-05",
+"artist": "ICEx",
+"title": null,
+"venue": "EX THEATER ROPPONGI",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-08",
+"artist": "Not Found",
+"title": "星空航路",
+"venue": "EX THEATER ROPPONGI",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/not-found-tickets-ae1666456",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://ebidan.com/contents/1045035"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/w/x/u/6fe4994a-0756-4372-9ed1-da1a912b780e.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-09",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "バンテリンドーム ナゴヤ",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "15:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-10",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "バンテリンドーム ナゴヤ",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "10:30",
+"start": "12:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-10",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "大和ハウス プレミストドーム",
+"city": "北海道",
+"pref": "北海道",
+"region": "北海道・東北",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-11",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "大和ハウス プレミストドーム",
+"city": "北海道",
+"pref": "北海道",
+"region": "北海道・東北",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-10",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "バンテリンドーム ナゴヤ",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "17:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-11",
+"artist": "JUBEE",
+"title": "JUBEE 3rd ALBUM TOUR 2026-2027 \"SUPER RAP ROCKERS\"",
+"venue": "金沢vanvanV4",
+"city": "金沢",
+"pref": "石川",
+"region": "中部",
+"code": "KMQ",
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/jubee-tickets-ae1689568",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/jubee/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/e/h/o/e0def1ba-0e61-4508-a9b3-76cdad3c8e57.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-11",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "バンテリンドーム ナゴヤ",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "15:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-13",
+"artist": "Against The Current",
+"title": "Against The Current: Till Death & Back Tour",
+"venue": "Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/against-the-current-tickets-ae671869",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/against-the-current-tickets-ae671869"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/gfxf0srm/atc_ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-15",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "ベルーナドーム",
+"city": "埼玉",
+"pref": "埼玉",
+"region": "関東",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-16",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "ベルーナドーム",
+"city": "埼玉",
+"pref": "埼玉",
+"region": "関東",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-16",
+"artist": "CRYAMY",
+"title": "CRYAMY 単独公演「CRYAMYとわたし(彼にとっての)」",
+"venue": "LINE CUBE SHIBUYA",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:15",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/cryamy-tickets-ae1687202",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://www.cryamy.jp/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/kawanoisback/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/q/y/159afa9d-73cb-48a1-a20f-bf7e40c8a3fb.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-16",
+"artist": "JUBEE",
+"title": "JUBEE 3rd ALBUM TOUR 2026-2027 \"SUPER RAP ROCKERS\"",
+"venue": "Kieth Flack",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/jubee-tickets-ae1689568",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/jubee/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/e/h/o/e0def1ba-0e61-4508-a9b3-76cdad3c8e57.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-16",
+"artist": "Number_i",
+"title": "Number_i - Number_i LIVE TOUR No.III",
+"venue": "みずほPayPayドーム福岡",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "15:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-19",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "京セラドーム大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-20",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "京セラドーム大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-19",
+"artist": "Blue",
+"title": "Blue 25th Anniversary Tour",
+"venue": "Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "公演延期",
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/blue-tickets-ae401399",
+"tickets": [],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/q0qejlog/main_pc-_261001143757.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-23",
+"artist": "JUBEE",
+"title": "JUBEE 3rd ALBUM TOUR 2026-2027 \"SUPER RAP ROCKERS\"",
+"venue": "Live House R.A.D",
+"city": "愛知",
+"pref": "愛知",
+"region": "中部",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/jubee-tickets-ae1689568",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/jubee/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/e/h/o/e0def1ba-0e61-4508-a9b3-76cdad3c8e57.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-23",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "みずほPayPayドーム福岡",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-24",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "みずほPayPayドーム福岡",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-24",
+"artist": "JUBEE",
+"title": "JUBEE 3rd ALBUM TOUR 2026-2027 \"SUPER RAP ROCKERS\"",
+"venue": "生駒RHEBGATE",
+"city": "奈良",
+"pref": "奈良",
+"region": "近畿",
+"code": "NRA",
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/jubee-tickets-ae1689568",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/jubee/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/e/h/o/e0def1ba-0e61-4508-a9b3-76cdad3c8e57.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-27",
+"artist": "KATSEYE",
+"title": "KATSEYE: THE WILDWORLD TOUR",
+"venue": "横浜アリーナ",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/katseye-tickets-ae1609340",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/katseye-tickets-ae1609340"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/blln51tm/katseye_1920x1080_website.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-27",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-28",
+"artist": "Bruno Mars",
+"title": "Bruno Mars - The Romantic Tour in Japan",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-30",
+"artist": "Maroon 5",
+"title": "Maroon 5 Asia 2027",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/maroon-5-tickets-ae618",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/en/all-events/maroon-5-tickets-ae618"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/qybb2uad/static_outdoor-concertvision_1920x1080_maroon5_2027_regional_venue_date_v2.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-31",
+"artist": "Maroon 5",
+"title": "Maroon 5 Asia 2027",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/maroon-5-tickets-ae618",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/en/all-events/maroon-5-tickets-ae618"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/qybb2uad/static_outdoor-concertvision_1920x1080_maroon5_2027_regional_venue_date_v2.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-30",
+"artist": "FUKUOKA MUSIC FES.",
+"title": "FUKUOKA MUSIC FES. 2027 supported by Trunk",
+"venue": "みずほPayPayドーム福岡",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "09:00",
+"start": "10:20",
+"status": null,
+"kind": "フェス",
+"url": "https://www.livenationhip.co.jp/all-events/fukuoka-music-fes--tickets-ae1708045",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://fukuokamusic-fes.com/2027/index.html"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/g/i/96220675-c57d-43d8-8fb4-ba226fd0aad7.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-02",
+"artist": "Maroon 5",
+"title": "Maroon 5 Asia 2027",
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/maroon-5-tickets-ae618",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/en/all-events/maroon-5-tickets-ae618"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/qybb2uad/static_outdoor-concertvision_1920x1080_maroon5_2027_regional_venue_date_v2.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-04",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "出雲APOLLO",
+"city": "島根",
+"pref": "島根",
+"region": "中国・四国",
+"code": null,
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-06",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "熊本B.9 V1",
+"city": "熊本",
+"pref": "熊本",
+"region": "九州・沖縄",
+"code": "KMJ",
+"open": "17:15",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-07",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "Fukuoka DRUM LOGOS",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "16:15",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-10",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "YEBISU YA PRO",
+"city": "岡山",
+"pref": "岡山",
+"region": "中国・四国",
+"code": "OKJ",
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-11",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "米子AZTiC laughs",
+"city": "鳥取",
+"pref": "鳥取",
+"region": "中国・四国",
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-11",
+"artist": "ICEx",
+"title": null,
+"venue": "一宮市民会館",
+"city": "愛知",
+"pref": "愛知",
+"region": "中部",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-12",
+"artist": "ICEx",
+"title": null,
+"venue": "一宮市民会館",
+"city": "愛知",
+"pref": "愛知",
+"region": "中部",
+"code": null,
+"open": "12:30",
+"start": "13:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-13",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "周南RISING HALL",
+"city": "山口",
+"pref": "山口",
+"region": "中国・四国",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-14",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "広島クラブクアトロ",
+"city": "広島",
+"pref": "広島",
+"region": "中国・四国",
+"code": "HIJ",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-18",
+"artist": "Freya Skye",
+"title": "Freya Skye - Stars Align Tour",
+"venue": "恵比寿ザ・ガーデンホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/freya-skye-tickets-ae1645713",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/freya-skye-tickets-ae1645713"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/qk2nb3se/freya-skye_ln_1920x1080_web.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-20",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "滋賀 U☆STONE",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "17:15",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-21",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "BIGCAT",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-27",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "長崎DRUM Be-7",
+"city": "長崎",
+"pref": "長崎",
+"region": "九州・沖縄",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-27",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "ゼビオアリーナ仙台",
+"city": "仙台",
+"pref": "宮城",
+"region": "北海道・東北",
+"code": "SDJ",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-28",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "佐賀GEILS",
+"city": "佐賀",
+"pref": "佐賀",
+"region": "九州・沖縄",
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-02",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "club GRINDHOUSE",
+"city": "徳島",
+"pref": "徳島",
+"region": "中国・四国",
+"code": null,
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-04",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "X-pt.",
+"city": "高知",
+"pref": "高知",
+"region": "中国・四国",
+"code": null,
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-06",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "マリンメッセ福岡 A館",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-06",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "WstudioRED",
+"city": "愛媛",
+"pref": "愛媛",
+"region": "中国・四国",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-07",
+"artist": "CHEMISTRY",
+"title": "CHEMISTRY 25th Anniversary Finale 「ONE」",
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/chemistry-tickets-ae1690700",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/chemistry/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/chemistry/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/chemistry/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/x/z/q/04fa4d7f-3137-473d-9830-4018d78c1ed7.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-07",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "高松MONSTER",
+"city": "高松",
+"pref": "香川",
+"region": "中国・四国",
+"code": "TAK",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-12",
+"artist": "WANDS",
+"title": "WANDS Live Tour 2027 ~LAST ACT 5th period~",
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/wands-tickets-ae1705179",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://wands-official.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/j/h/n/768f2123-5b14-4269-9c45-c7c0c17c20b9.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-13",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "PENNY LANE24",
+"city": "北海道",
+"pref": "北海道",
+"region": "北海道・東北",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-14",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "PENNY LANE24",
+"city": "北海道",
+"pref": "北海道",
+"region": "北海道・東北",
+"code": null,
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-16",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "有明アリーナ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-20",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "Aichi Sky EXPO ホールA",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-21",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "仙台Rensa",
+"city": "仙台",
+"pref": "宮城",
+"region": "北海道・東北",
+"code": "SDJ",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-22",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "郡山Hip Shot Japan",
+"city": "郡山",
+"pref": "福島",
+"region": "北海道・東北",
+"code": null,
+"open": "16:15",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-26",
+"artist": "ICEx",
+"title": null,
+"venue": "仙台サンプラザ",
+"city": "仙台",
+"pref": "宮城",
+"region": "北海道・東北",
+"code": "SDJ",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-27",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "NIIGATA LOTS",
+"city": "新潟",
+"pref": "新潟",
+"region": "中部",
+"code": "KIJ",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-27",
+"artist": "ICEx",
+"title": null,
+"venue": "仙台サンプラザ",
+"city": "仙台",
+"pref": "宮城",
+"region": "北海道・東北",
+"code": "SDJ",
+"open": "12:30",
+"start": "13:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-28",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "長野CLUB JUNK BOX",
+"city": "長野",
+"pref": "長野",
+"region": "中部",
+"code": null,
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-03",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "福井 CHOP",
+"city": "福井",
+"pref": "福井",
+"region": "中部",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-04",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "金沢EIGHT HALL",
+"city": "金沢",
+"pref": "石川",
+"region": "中部",
+"code": "KMQ",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-09",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "EVANS CASTLE HALL",
+"city": "奈良",
+"pref": "奈良",
+"region": "近畿",
+"code": "NRA",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-09",
+"artist": "beabadoobee",
+"title": "beabadoobee: The Powerlines Tour",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/beabadoobee-tickets-ae1285263",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/beabadoobee-tickets-ae1285263"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/oewgmvpf/static_homepage_admat_1920x1080_beabadoobee_2026_national.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-04-10",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "和歌山 CLUB GATE",
+"city": "和歌山",
+"pref": "和歌山",
+"region": "近畿",
+"code": null,
+"open": "17:15",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-10",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "朱鷺メッセ・新潟コンベンションセンター",
+"city": "新潟",
+"pref": "新潟",
+"region": "中部",
+"code": "KIJ",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-17",
+"artist": "Charlie Puth",
+"title": "Charlie Puth - Whatever's Clever! World Tour",
+"venue": "GMOアリーナさいたま",
+"city": "埼玉",
+"pref": "埼玉",
+"region": "関東",
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/charlie-puth-tickets-ae809419",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/charlie-puth-tickets-ae809419"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/zyzfr20f/charlie-puth-2027_1920x1080_website.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-04-17",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "秋田Club SWINDLE",
+"city": "秋田",
+"pref": "秋田",
+"region": "北海道・東北",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-17",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "秋田Club SWINDLE",
+"city": "秋田",
+"pref": "秋田",
+"region": "北海道・東北",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-18",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "CLUBCHANGE WAVE",
+"city": "岩手",
+"pref": "岩手",
+"region": "北海道・東北",
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-18",
+"artist": "ICEx",
+"title": null,
+"venue": "神戸国際会館 こくさいホール",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-19",
+"artist": "ICEx",
+"title": null,
+"venue": "神戸国際会館 こくさいホール",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "12:30",
+"start": "13:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-24",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "HEAVEN'S ROCK 宇都宮 VJ-2",
+"city": "栃木",
+"pref": "栃木",
+"region": "関東",
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-27",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "MAIRO",
+"city": "富山",
+"pref": "富山",
+"region": "中部",
+"code": null,
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-29",
+"artist": "ICEx",
+"title": null,
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/s/f/ed0512d1-3399-4e3f-a52f-50b870636363.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-29",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "神戸VARIT.",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "17:15",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-30",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "KYOTO MUSE",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": "18:15",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-07",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "HEAVEN'S ROCK さいたま新都心 VJ-3",
+"city": "埼玉",
+"pref": "埼玉",
+"region": "関東",
+"code": null,
+"open": "18:15",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-08",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "水戸ライトハウス",
+"city": "茨城",
+"pref": "茨城",
+"region": "関東",
+"code": null,
+"open": "17:15",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-09",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "横浜ベイホール",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-13",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "四日市CLUB ROOTS",
+"city": "三重",
+"pref": "三重",
+"region": "近畿",
+"code": null,
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-15",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "名古屋ダイアモンドホール",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-16",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "岐阜 CLUB ROOTS",
+"city": "岐阜",
+"pref": "岐阜",
+"region": "中部",
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-19",
+"artist": "Disturbed",
+"title": "Disturbed - The Sickness & the Greatest Hits",
+"venue": "ぴあアリーナMM",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/disturbed-tickets-ae180",
+"tickets": [
+{
+"label": "公演特設サイト",
+"url": "https://www.livenationhip.co.jp/all-events/disturbed-tickets-ae180"
+}
+],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/40oncafo/static_homepage_admat_1920x1080_disturbed-2027_national.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": false
+},
+{
+"date": "2027-05-20",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "CAPARVO HALL",
+"city": "鹿児島",
+"pref": "鹿児島",
+"region": "九州・沖縄",
+"code": "KOJ",
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-22",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-22",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "LAZARUS",
+"city": "宮崎",
+"pref": "宮崎",
+"region": "九州・沖縄",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-23",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "大分DRUM Be-0",
+"city": "大分",
+"pref": "大分",
+"region": "九州・沖縄",
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-23",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-29",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "青森Quarter",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-29",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GMOアリーナさいたま",
+"city": "埼玉",
+"pref": "埼玉",
+"region": "関東",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-30",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GMOアリーナさいたま",
+"city": "埼玉",
+"pref": "埼玉",
+"region": "関東",
+"code": null,
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-30",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "山形ミュージック昭和Session",
+"city": "山形",
+"pref": "山形",
+"region": "北海道・東北",
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-06-05",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "柏PALOOZA",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-06-06",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "KAZOO HALL",
+"city": "山梨",
+"pref": "山梨",
+"region": "中部",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-06-12",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "Club JAMMER'S TAKASAKI",
+"city": "群馬",
+"pref": "群馬",
+"region": "関東",
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-06-13",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "LIVE ROXY SHIZUOKA",
+"city": "静岡",
+"pref": "静岡",
+"region": "中部",
+"code": "FSZ",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-06-18",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "恵比寿ザ・ガーデンホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-06-27",
+"artist": "yama",
+"title": "yama the meaning of life TOUR 2027",
+"venue": "桜坂セントラル",
+"city": "沖縄",
+"pref": "沖縄",
+"region": "九州・沖縄",
+"code": null,
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/yama-tickets-ae1438278",
+"tickets": [
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/yama-tour27/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/yama-tour27/"
+},
+{
+"label": "イープラス",
+"url": "https://eplus.jp/yama-tour27/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+}
+]
+}

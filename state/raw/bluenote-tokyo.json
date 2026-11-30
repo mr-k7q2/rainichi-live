@@ -1,0 +1,1653 @@
+{
+"ok": true,
+"fetched_at": "2026-11-30T23:11:58+09:00",
+"events": [
+{
+"date": "2026-11-30",
+"artist": "GARY BARTZ & NTU",
+"title": "ゲイリー・バーツ & NTU",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/gary-bartz/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4003"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4003.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-01",
+"artist": "GARY BARTZ & NTU",
+"title": "ゲイリー・バーツ & NTU",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/gary-bartz/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4003"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4003.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-02",
+"artist": "GARY BARTZ & NTU",
+"title": "ゲイリー・バーツ & NTU",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/gary-bartz/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4003"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4003.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-06",
+"artist": "LEE RITENOUR",
+"title": "リー・リトナー",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/lee-ritenour/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4021"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4021.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-07",
+"artist": "LEE RITENOUR",
+"title": "リー・リトナー",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/lee-ritenour/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4021"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4021.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-08",
+"artist": "LEE RITENOUR",
+"title": "リー・リトナー",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/lee-ritenour/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4021"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4021.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-09",
+"artist": "Rei presents \"JAM! JAM! JAM!\" 2026",
+"title": null,
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/rei/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4029"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4029.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-11",
+"artist": "TANK AND THE BANGAS:The Last Balloon Tour",
+"title": "タンク・アンド・ザ・バンガス:ザ・ラスト・バルーン・ツアー",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/tank-and-the-bangas/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4005"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4005.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-12",
+"artist": "TANK AND THE BANGAS:The Last Balloon Tour",
+"title": "タンク・アンド・ザ・バンガス:ザ・ラスト・バルーン・ツアー",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/tank-and-the-bangas/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4005"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4005.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-13",
+"artist": "TANK AND THE BANGAS:The Last Balloon Tour",
+"title": "タンク・アンド・ザ・バンガス:ザ・ラスト・バルーン・ツアー",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/tank-and-the-bangas/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4005"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4005.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-14",
+"artist": "DOMi & JD BECK",
+"title": "ドミ&JD・ベック",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/domi-jd-beck/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4022"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4022.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-15",
+"artist": "THREE VISITORS featuring Edward Simon, Scott Colley & Brian Blade",
+"title": "スリー・ヴィジターズ featuring エドワード・サイモン、スコット・コリー&ブライアン・ブレイド",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/three-visitors/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4009"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4009.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-21",
+"artist": "HOLLY COLE : Swinging Christmas with Strings",
+"title": "ホリー・コール:スウィンギング・クリスマス・ウィズ・ストリングス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/holly-cole/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4020"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4020.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-22",
+"artist": "HOLLY COLE : Swinging Christmas with Strings",
+"title": "ホリー・コール:スウィンギング・クリスマス・ウィズ・ストリングス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/holly-cole/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4020"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4020.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-23",
+"artist": "HOLLY COLE : Swinging Christmas with Strings",
+"title": "ホリー・コール:スウィンギング・クリスマス・ウィズ・ストリングス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/holly-cole/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4020"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4020.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-24",
+"artist": "Christmas Evening with EMMET COHEN",
+"title": "Christmas Evening with エメット・コーエン",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4019"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4019.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-25",
+"artist": "Christmas Evening with EMMET COHEN",
+"title": "Christmas Evening with エメット・コーエン",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4019"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4019.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-26",
+"artist": "Christmas Evening with EMMET COHEN",
+"title": "Christmas Evening with エメット・コーエン",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4019"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4019.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-27",
+"artist": "Christmas Evening with EMMET COHEN",
+"title": "Christmas Evening with エメット・コーエン",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4019"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4019.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-08",
+"artist": "JOSE JAMES presents Facing East: The Music of John Coltrane with special guest RON BLAKE",
+"title": "ホセ・ジェイムズ presents『フェイシング・イースト:ジョン・コルトレーンの音楽』with special guest ロン・ブレイク",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/jose-james/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4016"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4016.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-09",
+"artist": "JOSE JAMES presents Facing East: The Music of John Coltrane with special guest RON BLAKE",
+"title": "ホセ・ジェイムズ presents『フェイシング・イースト:ジョン・コルトレーンの音楽』with special guest ロン・ブレイク",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/jose-james/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4016"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4016.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-10",
+"artist": "JOSE JAMES presents Facing East: The Music of John Coltrane with special guest RON BLAKE",
+"title": "ホセ・ジェイムズ presents『フェイシング・イースト:ジョン・コルトレーンの音楽』with special guest ロン・ブレイク",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/jose-james/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4016"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4016.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-11",
+"artist": "JEFF PARKER ETA IVtet",
+"title": "ジェフ・パーカー・ETAカルテット",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4012"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4012.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-12",
+"artist": "JEFF PARKER ETA IVtet",
+"title": "ジェフ・パーカー・ETAカルテット",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4012"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4012.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-13",
+"artist": "JEFF PARKER ETA IVtet",
+"title": "ジェフ・パーカー・ETAカルテット",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4012"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4012.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-15",
+"artist": "INCOGNITO",
+"title": "インコグニート",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/incognito/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4027"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4027.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-16",
+"artist": "INCOGNITO",
+"title": "インコグニート",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/incognito/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4027"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4027.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-17",
+"artist": "INCOGNITO",
+"title": "インコグニート",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/incognito/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4027"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4027.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-18",
+"artist": "INCOGNITO",
+"title": "インコグニート",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/incognito/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4027"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4027.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-19",
+"artist": "INCOGNITO",
+"title": "インコグニート",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/incognito/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4027"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4027.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-20",
+"artist": "INCOGNITO",
+"title": "インコグニート",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/incognito/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4027"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4027.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-21",
+"artist": "THE MESSTHETICS AND JAMES BRANDON LEWIS",
+"title": "ザ・メステティックス&ジェームス・ブランドン・ルイス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/the-messthetics/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4013"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4013.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-26",
+"artist": "Kroi featuring INCOGNITO horns",
+"title": "Kroi featuring インコグニート horns",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/kroi-incognito/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4032"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4032.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-31",
+"artist": "GRETCHEN PARLATO \"The Wise Ones\"",
+"title": "グレッチェン・パーラト \"The Wise Ones\"",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/gretchen-parlato/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4006"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4006.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-01",
+"artist": "GRETCHEN PARLATO \"The Wise Ones\"",
+"title": "グレッチェン・パーラト \"The Wise Ones\"",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/gretchen-parlato/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4006"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4006.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-02",
+"artist": "GRETCHEN PARLATO \"The Wise Ones\"",
+"title": "グレッチェン・パーラト \"The Wise Ones\"",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/gretchen-parlato/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4006"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4006.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-04",
+"artist": "TYREEK McDOLE",
+"title": "タイリーク・マクドール",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/tyreek-mcdole/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4045"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4045.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-05",
+"artist": "TYREEK McDOLE",
+"title": "タイリーク・マクドール",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/tyreek-mcdole/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4045"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4045.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-06",
+"artist": "TYREEK McDOLE",
+"title": "タイリーク・マクドール",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/tyreek-mcdole/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4045"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4045.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-11",
+"artist": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
+"title": "モリー・タトル+ケッチ・セコー(オールド・クロウ・メディスン・ショー)",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/molly-tuttle/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4038"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4038.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-12",
+"artist": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
+"title": "モリー・タトル+ケッチ・セコー(オールド・クロウ・メディスン・ショー)",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/molly-tuttle/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4038"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4038.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-17",
+"artist": "IVAN LINS",
+"title": "イヴァン・リンス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ivan-lins/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4043"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4043.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-18",
+"artist": "IVAN LINS",
+"title": "イヴァン・リンス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ivan-lins/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4043"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4043.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-19",
+"artist": "IVAN LINS",
+"title": "イヴァン・リンス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ivan-lins/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4043"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4043.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-20",
+"artist": "IVAN LINS",
+"title": "イヴァン・リンス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ivan-lins/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4043"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4043.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-26",
+"artist": "CHICO & THE GYPSIES",
+"title": "チコ&ザ・ジプシーズ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/chico/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4046"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4046.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-27",
+"artist": "CHICO & THE GYPSIES",
+"title": "チコ&ザ・ジプシーズ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/chico/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4046"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4046.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-28",
+"artist": "CHICO & THE GYPSIES",
+"title": "チコ&ザ・ジプシーズ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/chico/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4046"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4046.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-01",
+"artist": "CHICO & THE GYPSIES",
+"title": "チコ&ザ・ジプシーズ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/chico/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4046"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4046.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-06",
+"artist": "MAYA DELILAH",
+"title": "マヤ・デライラ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/maya-delilah/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4036"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4036.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-07",
+"artist": "MAYA DELILAH",
+"title": "マヤ・デライラ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/maya-delilah/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4036"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4036.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-08",
+"artist": "MAYA DELILAH",
+"title": "マヤ・デライラ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/maya-delilah/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4036"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4036.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-11",
+"artist": "KURT ROSENWINKEL\"COVER ZONE\"",
+"title": "カート・ローゼンウィンケル “カバー・ゾーン”",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/kurt-rosenwinkel/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4047"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4047.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-12",
+"artist": "KURT ROSENWINKEL\"COVER ZONE\"",
+"title": "カート・ローゼンウィンケル “カバー・ゾーン”",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/kurt-rosenwinkel/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4047"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4047.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-13",
+"artist": "KURT ROSENWINKEL\"COVER ZONE\"",
+"title": "カート・ローゼンウィンケル “カバー・ゾーン”",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/kurt-rosenwinkel/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4047"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4047.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-17",
+"artist": "BILL CHARLAP & RENEE ROSNES",
+"title": "ビル・チャーラップ&リニー・ロスネス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bill-charlap/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4044"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4044.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-18",
+"artist": "BILL CHARLAP & RENEE ROSNES",
+"title": "ビル・チャーラップ&リニー・ロスネス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bill-charlap/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4044"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4044.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-19",
+"artist": "BILL CHARLAP & RENEE ROSNES",
+"title": "ビル・チャーラップ&リニー・ロスネス",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bill-charlap/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4044"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4044.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-21",
+"artist": "BEN WENDEL : BaRcoDe",
+"title": "ベン・ウェンデル:バーコード",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4037"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4037.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-22",
+"artist": "BEN WENDEL : BaRcoDe",
+"title": "ベン・ウェンデル:バーコード",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4037"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4037.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-23",
+"artist": "BEN WENDEL : BaRcoDe",
+"title": "ベン・ウェンデル:バーコード",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4037"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4037.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+}
+]
+}

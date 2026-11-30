@@ -1,0 +1,762 @@
+{
+"ok": true,
+"fetched_at": "2026-11-30T23:14:56+09:00",
+"events": [
+{
+"date": "2026-11-30",
+"artist": "PLATINA JAZZ",
+"title": "プラチナ・ジャズ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/platina-jazz-261129/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5729"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5729.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-01",
+"artist": "PLATINA JAZZ",
+"title": "プラチナ・ジャズ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/platina-jazz-261129/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5729"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5729.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-02",
+"artist": "PLATINA JAZZ",
+"title": "プラチナ・ジャズ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/platina-jazz-261129/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5729"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5729.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-13",
+"artist": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY & BRIAN BLADE",
+"title": "スリー・ヴィジターズ featuring エドワード・サイモン、スコット・コリー&ブライアン・ブレイド",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/three-visitors-261213/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5748"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5748.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-14",
+"artist": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY & BRIAN BLADE",
+"title": "スリー・ヴィジターズ featuring エドワード・サイモン、スコット・コリー&ブライアン・ブレイド",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/three-visitors-261213/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5748"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5748.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-18",
+"artist": "JASON MORAN plays DUKE ELLINGTON",
+"title": "ジェイソン・モラン plays デューク・エリントン",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/jason-moran-261218/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5767"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5767.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-19",
+"artist": "JASON MORAN plays DUKE ELLINGTON",
+"title": "ジェイソン・モラン plays デューク・エリントン",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/jason-moran-261218/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5767"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5767.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-21",
+"artist": "COREY KING \"Change the Wind\"",
+"title": "コーリー・キング",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/corey-king-261221/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5771"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5771.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-23",
+"artist": "Special Christmas Evening with LAURA ANGLADE",
+"title": "ローラ・アングラード",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/laura-anglade-261223/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5768"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5768.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-24",
+"artist": "Special Christmas Evening with LAURA ANGLADE",
+"title": "ローラ・アングラード",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:45",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/laura-anglade-261223/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5768"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5768.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-25",
+"artist": "Special Christmas Evening with LAURA ANGLADE",
+"title": "ローラ・アングラード",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:45",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/laura-anglade-261223/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5768"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5768.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-28",
+"artist": "MATT BIANCO",
+"title": "マット・ビアンコ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/matt-bianco-261228/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5772"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5772.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-29",
+"artist": "MATT BIANCO",
+"title": "マット・ビアンコ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/matt-bianco-261228/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5772"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5772.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-30",
+"artist": "MATT BIANCO",
+"title": "マット・ビアンコ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/matt-bianco-261228/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5772"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5772.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-31",
+"artist": "MATT BIANCO",
+"title": "マット・ビアンコ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:30",
+"start": "19:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/matt-bianco-261228/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5772"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5772.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-16",
+"artist": "NEW YORK VOICES Farewell Tour 2027",
+"title": "ニューヨーク・ヴォイセス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/new-york-voices-270116/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5785"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5785.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-17",
+"artist": "NEW YORK VOICES Farewell Tour 2027",
+"title": "ニューヨーク・ヴォイセス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/new-york-voices-270116/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5785"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5785.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-18",
+"artist": "NEW YORK VOICES Farewell Tour 2027",
+"title": "ニューヨーク・ヴォイセス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/new-york-voices-270116/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5785"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5785.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-19",
+"artist": "NEW YORK VOICES Farewell Tour 2027",
+"title": "ニューヨーク・ヴォイセス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/new-york-voices-270116/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5785"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5785.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-22",
+"artist": "THE MESSTHETICS AND JAMES BRANDON LEWIS",
+"title": "ザ・メステティックス&ジェームス・ブランドン・ルイス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/the-messthetics-270122/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5753"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5753.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-23",
+"artist": "THE MESSTHETICS AND JAMES BRANDON LEWIS",
+"title": "ザ・メステティックス&ジェームス・ブランドン・ルイス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/the-messthetics-270122/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5753"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5753.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-27",
+"artist": "NATHAN EAST \"Ultimate Songbook Tour\"",
+"title": "ネイザン・イースト",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/nathan-east270127/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5781"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5781.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-28",
+"artist": "NATHAN EAST \"Ultimate Songbook Tour\"",
+"title": "ネイザン・イースト",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/nathan-east270127/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5781"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5781.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-09",
+"artist": "DOLPHIN HYPERSPACE featuring LUKE TITUS",
+"title": "ドルフィン・ハイパースペース featuring ルーク・タイタス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/dolphin-hyperspace-270209/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5793"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5793.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-10",
+"artist": "DOLPHIN HYPERSPACE featuring LUKE TITUS",
+"title": "ドルフィン・ハイパースペース featuring ルーク・タイタス",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/dolphin-hyperspace-270209/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5793"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5793.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-13",
+"artist": "\"Be My Valentine\" An Evening of Love Songs with BRENNA WHITAKER",
+"title": "ブレナ・ウィテカー",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/brenna-whitaker-270213/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5800"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5800.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-14",
+"artist": "\"Be My Valentine\" An Evening of Love Songs with BRENNA WHITAKER",
+"title": "ブレナ・ウィテカー",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/brenna-whitaker-270213/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5800"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5800.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-15",
+"artist": "\"Be My Valentine\" An Evening of Love Songs with BRENNA WHITAKER",
+"title": "ブレナ・ウィテカー",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/brenna-whitaker-270213/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5800"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5800.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+}
+]
+}

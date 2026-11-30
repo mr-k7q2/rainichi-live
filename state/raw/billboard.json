@@ -1,0 +1,1977 @@
+{
+"ok": true,
+"fetched_at": "2026-11-30T23:19:21+09:00",
+"events": [
+{
+"date": "2026-11-30",
+"artist": ".ENDRECHERI. Billboard Live Tour 2026",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21676&date=2026-11-30",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21676&date=2026-11-30"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21676/top/top_ev-21676_1_1788343558.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-03",
+"artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-03",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-03"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21752/top/top_ev-21752_1_1792635196.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-12",
+"artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-12",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-12"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21752/top/top_ev-21752_1_1792635196.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-05",
+"artist": "Jeremy Quartus (Nulbarich)",
+"title": "Been a Minute",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21590/top/top_ev-21590_1_1783935140.jpeg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-08",
+"artist": "ISSA",
+"title": "Premium Live at Billboard Live 2026",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-08",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-08"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21727/top/top_ev-21727_1_1790735619.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-09",
+"artist": "ISSA",
+"title": "Premium Live at Billboard Live 2026",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21727/top/top_ev-21727_1_1790735619.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-11",
+"artist": "BENI \"THE SHOW\" 2026",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21546/top/top_ev-21544_1_1782182172.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-19",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-21",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-22",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-26",
+"artist": "s**t kingz",
+"title": "シットキングス",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-27",
+"artist": "s**t kingz",
+"title": "シットキングス",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-28",
+"artist": "PUSHIM YEAR END PREMIUM LIVE 2026",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21741&date=2026-12-28",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21741&date=2026-12-28"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21741/top/top_ev-21740_1_1791526166.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-29",
+"artist": "Do As Infinity Billboard Live Tour 2026",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21679&date=2026-12-29",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21679&date=2026-12-29"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21679/top/top_ev-21677_1_1788520089.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-10",
+"artist": "Chage Billboard Live 68 to 69",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21747/top/top_ev-21747_1_1792030131.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-13",
+"artist": "Charlie Hunter Trio",
+"title": "チャーリー・ハンター",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21617&date=2027-01-13",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21617&date=2027-01-13"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21617/top/top_ev-21617_1_1785297888.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-14",
+"artist": "Charlie Hunter Trio",
+"title": "チャーリー・ハンター",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21617&date=2027-01-14",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21617&date=2027-01-14"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21617/top/top_ev-21617_1_1785297888.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-17",
+"artist": "Sonar Pocket Billboard Live 2027 ~Happy New Year〜",
+"title": "ソナーポケット",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21731&date=2027-01-17",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21731&date=2027-01-17"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21731/top/top_ev-21731_1_1791276614.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-26",
+"artist": "BLICHER HEMMER GADD",
+"title": "ミカエル・ブリチャー/ダン・ヘマー/スティーヴ・ガッド",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21768&date=2027-01-26",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21768&date=2027-01-26"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21768/top/top_ev-21767_1_1792640287.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-02",
+"artist": "MOBETTA & FRIENDS – THE AFTERPARTY",
+"title": "Maurice MOBETTA Brown and more",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21830&date=2027-02-02",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21830&date=2027-02-02"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21830/top/top_ev-21830_1_1794887230.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-03",
+"artist": "Jo Jelly",
+"title": "First Japan Live at Billboard Live",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21695&date=2027-02-03",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21695&date=2027-02-03"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21695/top/top_ev-21695_1_1793326998.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-04",
+"artist": "Jo Jelly",
+"title": "First Japan Live at Billboard Live",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21695&date=2027-02-04",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21695&date=2027-02-04"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21695/top/top_ev-21695_1_1793326998.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-05",
+"artist": "Stick Men",
+"title": "Tony Levin, Pat Mastelotto and Markus Reuter",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21771&date=2027-02-05",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21771&date=2027-02-05"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21771/top/top_ev-21771_1_1792668716.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-23",
+"artist": "THE BIG STAR QUINTET",
+"title": "Jody Stephens(BIG STAR), Mike Mills(R.E.M.), Jon Auer(THE POSIES), Pat Sansone(WILCO)and Chris Stamey(The dB's)",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21765&date=2027-02-23",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21765&date=2027-02-23"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21765/top/top_ev-21765_1_1792637280.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-28",
+"artist": "toconoma TOCORICH",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21871&date=2027-02-28",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21871&date=2027-02-28"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21871/top/top_ev-21870_1_1796005502.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-07",
+"artist": "I Don't Like Mondays. “Billboard Live Tour 2027”",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21826&date=2027-03-07",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21826&date=2027-03-07"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21826/top/top_ev-21825_1_1794469122.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-15",
+"artist": "エイジア ASIA",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21797&date=2027-03-15",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21797&date=2027-03-15"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21797/top/top_ev-21797_1_1793759430.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-16",
+"artist": "エイジア ASIA",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21797&date=2027-03-16",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21797&date=2027-03-16"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21797/top/top_ev-21797_1_1793759430.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-02",
+"artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21751&date=2026-12-02",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21751&date=2026-12-02"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21751/top/top_ev-21751_1_1792629617.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-05",
+"artist": "RHYMESTER AND THE BOOM BAPS \"King of Stage at Billboard Live OSAKA 2026\"",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21694&date=2026-12-05",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21694&date=2026-12-05"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21694/top/top_ev-21694_1_1789614269.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-09",
+"artist": "Che'Nelle Billboard Live Tour 2026",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21660&date=2026-12-09",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21660&date=2026-12-09"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21660/top/top_ev-21660_1_1787556007.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-12",
+"artist": "Larry Carlton",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21683&date=2026-12-12",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21683&date=2026-12-12"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21683/top/top_ev-21683_1_1788834495.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-13",
+"artist": "ハナレグミ faraway so close 2026",
+"title": "〜ハナレグミ with sweet thing♡ fall in Winter〜",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21636&date=2026-12-13",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21636&date=2026-12-13"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21636/top/top_ev-21636_1_1785988294.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-14",
+"artist": "ISSA",
+"title": "Premium Live at Billboard Live 2026",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-14",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-14"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21728/top/top_ev-21728_1_1790735786.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-15",
+"artist": "ISSA",
+"title": "Premium Live at Billboard Live 2026",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-15",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-15"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21728/top/top_ev-21728_1_1790735786.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-19",
+"artist": "s**t kingz",
+"title": "シットキングス",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21611&date=2026-12-19",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21611&date=2026-12-19"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21611/top/top_ev-21610_1_1784865981.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-20",
+"artist": "s**t kingz",
+"title": "シットキングス",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21611&date=2026-12-20",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21611&date=2026-12-20"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21611/top/top_ev-21610_1_1784865981.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-26",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21658&date=2026-12-26",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21658&date=2026-12-26"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21658/top/top_ev-21658_1_1788220054.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-28",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21658&date=2026-12-28",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21658&date=2026-12-28"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21658/top/top_ev-21658_1_1788220054.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-29",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21658&date=2026-12-29",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21658&date=2026-12-29"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21658/top/top_ev-21658_1_1788220054.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-27",
+"artist": "Do As Infinity Billboard Live Tour 2026",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21678&date=2026-12-27",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21678&date=2026-12-27"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21678/top/top_ev-21677_1_1788520089.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-30",
+"artist": "PUSHIM YEAR END PREMIUM LIVE 2026",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21742&date=2026-12-30",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21742&date=2026-12-30"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21742/top/top_ev-21740_1_1791526166.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-08",
+"artist": "Chage Billboard Live 68 to 69",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21746&date=2027-01-08",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21746&date=2027-01-08"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21746/top/top_ev-21746_1_1792031724.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-10",
+"artist": "Sonar Pocket Billboard Live 2027 ~Happy New Year〜",
+"title": "ソナーポケット",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21730&date=2027-01-10",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21730&date=2027-01-10"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21730/top/top_ev-21730_1_1791276550.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-24",
+"artist": "BLICHER HEMMER GADD",
+"title": "ミカエル・ブリチャー/ダン・ヘマー/スティーヴ・ガッド",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "14:30",
+"start": "15:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21767&date=2027-01-24",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21767&date=2027-01-24"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21767/top/top_ev-21767_1_1792640287.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-28",
+"artist": "タケカワユキヒデ with Arrow Jazz Orchestra",
+"title": "Yukihide Takekawa with Arrow Jazz Orchestra",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21739&date=2027-01-28",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21739&date=2027-01-28"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21739/top/top_ev-21739_1_1791511954.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-03",
+"artist": "Stick Men",
+"title": "Tony Levin, Pat Mastelotto and Markus Reuter",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21770&date=2027-02-03",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21770&date=2027-02-03"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21770/top/top_ev-21770_1_1792668554.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-23",
+"artist": "toconoma TOCORICH",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21870&date=2027-02-23",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21870&date=2027-02-23"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21870/top/top_ev-21870_1_1796005502.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-25",
+"artist": "Shurkn Pap",
+"title": "Billboard Live TOUR",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21800&date=2027-02-25",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21800&date=2027-02-25"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21800/top/top_ev-21799_1_1793356550.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-27",
+"artist": "I Don't Like Mondays. “Billboard Live Tour 2027”",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21825&date=2027-02-27",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21825&date=2027-02-27"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21825/top/top_ev-21825_1_1794469122.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-17",
+"artist": "エイジア ASIA",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21798&date=2027-03-17",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21798&date=2027-03-17"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21798/top/top_ev-21798_1_1793759458.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-18",
+"artist": "エイジア ASIA",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21798&date=2027-03-18",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21798&date=2027-03-18"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21798/top/top_ev-21798_1_1793759458.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-04",
+"artist": "Do As Infinity Billboard Live Tour 2026",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21677/top/top_ev-21677_1_1788520089.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-05",
+"artist": "Speed Music Night with H ZETTRIO 2026",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "14:30",
+"start": "15:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21119&date=2026-12-05",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21119&date=2026-12-05"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21119/top/top_ev-21113_1_1764726710.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-08",
+"artist": "Larry Carlton",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21681/top/top_ev-21681_1_1788834313.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-09",
+"artist": "SHEN",
+"title": "\"Choose To Be Happy\" Billboard Live YOKOHAMA Special Encore Performance",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21761&date=2026-12-09",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21761&date=2026-12-09"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21761/top/top_ev-21761_1_1792212244.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-12",
+"artist": "s**t kingz",
+"title": "シットキングス",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21610/top/top_ev-21610_1_1784865981.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-13",
+"artist": "s**t kingz",
+"title": "シットキングス",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21610/top/top_ev-21610_1_1784865981.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-14",
+"artist": "Che'Nelle Billboard Live Tour 2026",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21661/top/top_ev-21661_1_1787556030.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-16",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-16",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-16"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21656/top/top_ev-21656_1_1788219547.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-17",
+"artist": "The Stylistics Japan Tour 2026",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-17",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-17"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21656/top/top_ev-21656_1_1788219547.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2026-12-18",
+"artist": "ISSA",
+"title": "Premium Live at Billboard Live 2026",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-18",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-18"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21729/top/top_ev-21729_1_1790735875.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-20",
+"artist": "ISSA",
+"title": "Premium Live at Billboard Live 2026",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21729/top/top_ev-21729_1_1790735875.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-21",
+"artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21753&date=2026-12-21",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21753&date=2026-12-21"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21753/top/top_ev-21753_1_1792637065.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-22",
+"artist": "PUSHIM YEAR END PREMIUM LIVE 2026",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21740&date=2026-12-22",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21740&date=2026-12-22"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21740/top/top_ev-21740_1_1791526166.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-25",
+"artist": "Chage Billboard Live 68 to 69",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21745&date=2026-12-25",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21745&date=2026-12-25"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21745/top/top_ev-21745_1_1792031702.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-03",
+"artist": "akiko 25th Anniversary",
+"title": "New Year's Live with 谷中敦(東京スカパラダイスオーケストラ)",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "13:00",
+"start": "14:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21780&date=2027-01-03",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21780&date=2027-01-03"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21780/top/top_ev-21780_1_1792998030.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-27",
+"artist": "BLICHER HEMMER GADD",
+"title": "ミカエル・ブリチャー/ダン・ヘマー/スティーヴ・ガッド",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21769&date=2027-01-27",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21769&date=2027-01-27"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21769/top/top_ev-21767_1_1792640287.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-11",
+"artist": "Cö shu Nie",
+"title": "“A cöshutic Nie Vol.6 in Billboard Live YOKOHAMA”",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21821&date=2027-02-11",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21821&date=2027-02-11"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21821/top/top_ev-21821_1_1794306892.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-21",
+"artist": "Shurkn Pap",
+"title": "Billboard Live TOUR",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21799&date=2027-02-21",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21799&date=2027-02-21"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21799/top/top_ev-21799_1_1793356550.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-22",
+"artist": "POLYPLUS LIVE at Billboard Live YOKOHAMA",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21837&date=2027-02-22",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21837&date=2027-02-22"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21837/top/top_ev-21837_1_1794731099.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-24",
+"artist": "THE BIG STAR QUINTET",
+"title": "Jody Stephens(BIG STAR), Mike Mills(R.E.M.), Jon Auer(THE POSIES), Pat Sansone(WILCO)and Chris Stamey(The dB's)",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21766&date=2027-02-24",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21766&date=2027-02-24"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21766/top/top_ev-21766_1_1792637304.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-22",
+"artist": "hitomi Billboard Live 2027",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21856&date=2027-05-22",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21856&date=2027-05-22"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21856/top/top_ev-21856_1_1795149374.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+}
+]
+}
