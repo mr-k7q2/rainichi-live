@@ -377,10 +377,198 @@ def plankton():
     return out
 
 
+# ---------------------------------------------------------------- 会場（ブルーノート系・ビルボードライブ）
+# 会場のページには「来日」と書かれないことが多いので、名前の書き方と出演者の欄も使う。
+#  載せない：名前の読み（「〇〇 presents」「featuring」より前）や、出演者欄の先頭（リーダー）に漢字・ひらがながある。
+#           出演者の半分より多くが漢字・ひらがなで書かれている（日本の楽団にゲストが加わる公演など）。
+#  載せる：ページに「来日」「〇〇出身」などがある（is_overseas）／読みが「チャーリー・ハンター」のように
+#          カタカナを・でつないだ形／出演者欄の先頭が英字とカタカナの読みの組（ブルーノートの書き方）。
+#  どれでもないもの（英字だけの名前など）は、ほかの情報源が来日公演として載せているときだけ載せる（needs_xref）。
+KANJI_KANA = re.compile(r"[぀-ゟ一-鿿々〆]")
+KATA_NAME = re.compile(r"[ァ-ヺー]{2,}[・＝=＆&][ァ-ヺー]{2,}")
+LEAD_SPLIT = re.compile(r"\s(?:presents|featuring|feat\.|with|plays|×|\+)\s|[『「：:“\"]|\s-\s", re.I)
+
+
+def strip_roles(t):
+    return re.sub(r"[（(][^()（）]*[)）]|\[[^\]]*\]", " ", t or "")
+
+
+def venue_overseas(reading, members, text, artist):
+    """会場の公演を載せるか。'yes'（載せる）・'xref'（ほかの情報源で確認できたら載せる）・'no'。
+    members は出演者欄の行のリスト（先頭がリーダー）。"""
+    lead = LEAD_SPLIT.split(norm(reading))[0]
+    if KANJI_KANA.search(lead) or KANJI_KANA.search(norm(artist)):
+        return "no"
+    ents = [norm(strip_roles(m)) for m in members if norm(strip_roles(m))]
+    if ents and KANJI_KANA.search(ents[0]):
+        return "no"
+    if ents and sum(bool(KANJI_KANA.search(e)) for e in ents) * 2 > len(ents):
+        return "no"
+    if is_overseas(text, artist) or KATA_NAME.search(lead):
+        return "yes"
+    if ents and re.search(r"[A-Za-z]", ents[0]) and re.search(r"[ァ-ヺ]{2,}", ents[0]):
+        return "yes"
+    return "xref"
+
+
+def clean_title(t):
+    t = re.sub(r"<br\s*/?>", " ", t or "", flags=re.I)
+    return norm(BeautifulSoup(t, "lxml").get_text(" ")) if "<" in t or "&" in t else norm(t)
+
+
+BN_VENUES = {"bluenote-tokyo": "ブルーノート東京", "cotton-club": "コットンクラブ", "bluenote-place": "ブルーノート・プレイス"}
+BN_STATUS = {"sold_out": "SOLD OUT"}
+
+
+def bn_members(s):
+    """ブルーノート系の公演ページの出演者欄を行のリストで返す（ブルーノート東京は表、コットンクラブは .member_list）。"""
+    box = s.select_one(".member_list")
+    if box:
+        parts = (norm(BeautifulSoup(x, "lxml").get_text(" ")) for x in re.split(r"<br\s*/?>", box.decode_contents(), flags=re.I))
+        return [x for x in parts if x]
+    for img in s.select("img[alt]"):
+        if img["alt"].strip().upper() == "MEMBER":
+            sec = img.find_parent(class_="infoSection")
+            if sec:
+                return [norm(tr.get_text(" ")) for tr in sec.select("tr") if norm(tr.get_text(" "))]
+    return []
+
+
+def bluenote_group(reserve, host, default_venue):
+    """ブルーノート東京・コットンクラブの予約サイト。月のカレンダーから公演番号を集め、
+    公演ごとの JSON（日程・時刻・売り切れ）と公演ページ（紹介文・出演者）を読む。"""
+    base = f"https://{reserve}/reserve/schedule/"
+    ids = []
+    for y, m in months_ahead(MONTHS):
+        for i in re.findall(r"exec/(\d+)", fetch(f"{base}move/{y}{m:02d}")):
+            if i not in ids:
+                ids.append(i)
+    today = date.today().isoformat()
+    out = []
+    for i in ids:
+        try:
+            j = json.loads(fetch(f"{base}read_event_info/{i}"))
+        except Exception as e:  # noqa: BLE001
+            print(f"   公演情報を読めなかった: {i} {e}", flush=True)
+            continue
+        days = [d for d in j.get("schedule_list") or [] if d.get("date_iso", "") >= today]
+        if not days:
+            continue
+        t = (j.get("basic_info") or {}).get("titles") or {}
+        en, jp = clean_title(t.get("en_title")), clean_title(t.get("jp_title"))
+        # 英語名と日本語名が入れ替わっている公演がある（「高岡早紀」が英語名の欄にあるなど）
+        if KANJI_KANA.search(en) and not KANJI_KANA.search(jp):
+            en, jp = jp, en
+        artist = en or jp
+        url = (j.get("links") or {}).get("detail_page_url") or None
+        ps = try_page(url, host) if url else None
+        text = " ".join(text_lines(ps)) if ps is not None else ""
+        catch = norm((j.get("basic_info") or {}).get("catchphrase") or "")
+        members = bn_members(ps) if ps is not None else []
+        verdict = venue_overseas(jp, members, catch + " " + text, artist)
+        if verdict == "no":
+            continue
+        thumb = (j.get("basic_info") or {}).get("thumbnail_url")
+        image = urllib.parse.urljoin(f"https://{reserve}/", thumb) if thumb else None
+        venue = BN_VENUES.get(j.get("venue_id"), default_venue)
+        for d in days:
+            stages = d.get("stages") or []
+            st0 = stages[0] if stages else {}
+            o, s_ = open_start(f"open {st0.get('open_time', '')} start {st0.get('start_time', '')}")
+            sold = stages and all(x.get("status") == "sold_out" for x in stages)
+            out.append(event(default_venue, date.fromisoformat(d["date_iso"]), artist, venue=venue,
+                             title=jp if jp and jp != artist else None, open_=o, start=s_,
+                             status="SOLD OUT" if sold else None, url=url or f"{base}exec/{i}",
+                             tickets=[{"label": "予約", "url": f"{base}exec/{i}"}], image=image))
+            out[-1]["needs_xref"] = verdict == "xref"
+    return out
+
+
+def bluenote_tokyo():
+    return bluenote_group("reserve.bluenote.co.jp", "www.bluenote.co.jp", "ブルーノート東京")
+
+
+def cotton_club():
+    return bluenote_group("reserve.cottonclubjapan.co.jp", "www.cottonclubjapan.co.jp", "コットンクラブ")
+
+
+BB_VENUES = {"tokyo": "ビルボードライブ東京", "osaka": "ビルボードライブ大阪", "yokohama": "ビルボードライブ横浜"}
+
+
+def bb_show(s):
+    """ビルボードライブの公演ページから、読み・紹介文・出演者・日ごとの開場/開演を取る。"""
+    h = s.select_one("hgroup")
+    reading = norm(h.select_one("p").get_text(" ")) if h and h.select_one("p") else ""
+    mem = s.select_one("[class*=memberText]")
+    times = {}
+    for dd in s.select("[class*=scheduleDate]"):
+        m = re.match(r"\s*(\d{1,2})\.(\d{1,2})", dd.get_text(" "))
+        item = dd.find_next_sibling()
+        if m and item:
+            times[(int(m.group(1)), int(m.group(2)))] = open_start(item.get_text(" "))
+    ov = s.select_one("[class*=LiveDetailOverview_inner]") or s
+    members = [norm(x.get("aria-label") or x.get_text(" ")) for x in mem.find_all("span", recursive=False)] if mem else []
+    return reading, members, norm(ov.get_text(" "))[:3000], times
+
+
+def billboard():
+    base = "https://www.billboard-live.com"
+    shows = {}
+    for city in BB_VENUES:
+        for y, m in months_ahead(MONTHS):
+            try:
+                s = soup(fetch(f"{base}/{city}/schedules?month={y}-{m:02d}-01"))
+            except Exception as e:  # noqa: BLE001
+                if not shows:
+                    raise  # 最初の一覧から読めないときはサイトに届いていない。残りの月は試さない
+                print(f"   一覧を読めなかった: {city} {y}-{m} {e}", flush=True)
+                continue
+            for a in s.select('a[href*="show?event_id="]'):
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(a["href"]).query)
+                ev, d = q.get("event_id", [""])[0], q.get("date", [""])[0]
+                if not (ev and re.fullmatch(r"\d{4}-\d{2}-\d{2}", d)):
+                    continue
+                h3 = a.select_one("h3")
+                name = norm(h3.get("aria-label") or h3.get_text(" ")) if h3 else ""
+                img = a.select_one("img[src]")
+                sub = a.select_one("hgroup p")
+                info = shows.setdefault((city, ev), {"name": name, "dates": set(), "image": img["src"] if img else None,
+                                                     "sub": norm(sub.get_text(" ")) if sub else "",
+                                                     "url": urllib.parse.urljoin(base, a["href"])})
+                info["dates"].add(d)
+    today = date.today().isoformat()
+    out = []
+    for (city, ev), info in shows.items():
+        dates = sorted(x for x in info["dates"] if x >= today)
+        # 名前に漢字・ひらがなが入る公演（日本のアーティストがほとんど）は公演ページを読まない
+        if not dates or not info["name"] or KANJI_KANA.search(info["name"]):
+            continue
+        ps = try_page(info["url"], "www.billboard-live.com")
+        if ps is None:
+            continue
+        reading, members, text, times = bb_show(ps)
+        verdict = venue_overseas(reading, members, info["sub"] + " " + text, info["name"])
+        if verdict == "no":
+            continue
+        for d in dates:
+            dd = date.fromisoformat(d)
+            o, s_ = times.get((dd.month, dd.day), (None, None))
+            out.append(event("ビルボードライブ", dd, info["name"], venue=BB_VENUES[city],
+                             title=info["sub"] or None, open_=o, start=s_, status=status_of(info["sub"]),
+                             url=f"{base}/{city}/show?event_id={ev}&date={d}",
+                             tickets=[{"label": "予約", "url": f"{base}/{city}/show?event_id={ev}&date={d}"}],
+                             image=info["image"]))
+            out[-1]["needs_xref"] = verdict == "xref"
+    return out
+
+
 SOURCES = [
     {"id": "creativeman", "name": "クリエイティブマン", "url": "https://www.creativeman.co.jp/event/", "fn": creativeman},
     {"id": "smash", "name": "スマッシュ", "url": "https://smash-jpn.com/calendar/", "fn": smash},
     {"id": "kyodo-tokyo", "name": "キョードー東京", "url": "https://kyodotokyo.com/schedule/", "fn": kyodo_tokyo},
     {"id": "kyodo-west", "name": "キョードー西日本", "url": "https://www.kyodo-west.co.jp/schedule.php", "fn": kyodo_west},
     {"id": "plankton", "name": "プランクトン", "url": "https://www.plankton.co.jp/schedule.html", "fn": plankton},
+    {"id": "bluenote-tokyo", "name": "ブルーノート東京", "url": "https://www.bluenote.co.jp/jp/schedule/", "fn": bluenote_tokyo},
+    {"id": "cotton-club", "name": "コットンクラブ", "url": "https://www.cottonclubjapan.co.jp/jp/schedule/", "fn": cotton_club},
+    {"id": "billboard", "name": "ビルボードライブ", "url": "https://www.billboard-live.com/", "fn": billboard},
 ]

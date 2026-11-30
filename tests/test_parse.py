@@ -99,3 +99,81 @@ def test_pm_times_and_title_signal():
     assert open_start("OPEN 5:30pm / START 6:30pm") == ("17:30", "18:30")
     s = soup("<title>Underworld Live in Japan 2027 来日公演公式</title><main><p>2027.03.11 SGC HALL ARIAKE</p></main>")
     assert is_overseas(head_text(s) + " 2027.03.11", "Underworld × Brutalismus3000")
+
+
+def test_venue_overseas_rule():
+    from sources import venue_overseas as v
+    # 読みがカタカナを・でつないだ形 → 載せる
+    assert v("チャーリー・ハンター", ["Charlie Hunter（Hybrid Guitar）", "Nate Clark（Sax）"], "", "Charlie Hunter Trio") == "yes"
+    # ブルーノートの出演者欄（英字とカタカナの読みの組）。日本人の共演者が1人いても載せる
+    assert v("インコグニート", ["Jean-Paul Maunick(vo) ジャン＝ポール・モニック（ヴォーカル）"], "", "INCOGNITO") == "yes"
+    assert v("Christmas Evening with エメット・コーエン", ["Emmet Cohen(p) エメット・コーエン（ピアノ）",
+             "Yasushi Nakamura(b) 中村恭士（ベース）", "Joe Farnsworth(ds)"], "", "EMMET COHEN") == "yes"
+    # リーダーや読みが漢字 → 載せない（海外の共演者がいても）
+    assert v("上原ひろみ ザ・トリオ・プロジェクト", [], "", "HIROMI") == "no"
+    assert v("アイルス", ["Shigetaka Ikemoto(tb) 池本茂貴（トロンボーン）", "David Negrete(as) デイビッド・ネグレテ"], "", "isles") == "no"
+    # 出演者の半分より多くが漢字 → 載せない
+    assert v("ソエジマトシキ", ["Toshiki Soejima(g) ソエジマトシキ（ギター）", "A 山田", "B 田中", "C 佐藤", "D(b) ディー"], "", "TOSHIKI SOEJIMA") == "no"
+    # 英字だけで決め手が無い → ほかの情報源で確かめる
+    assert v("ソナーポケット", ["ko-dai(Vo)", "eyeron(Vo)"], "", "Sonar Pocket") == "xref"
+    # 「〇〇在住」「〇〇出身」があれば載せる
+    assert v("", [], "オーストラリア在住のシンガー", "Che'Nelle") == "yes"
+
+
+def test_billboard_show_page():
+    from sources import bb_show, soup
+    html = """<main><hgroup><h1 aria-label="Charlie Hunter Trio">Charlie Hunter Trio</h1><p>チャーリー・ハンター</p></hgroup>
+    <div class="LiveDetailOverview_inner__x">紹介文<p class="LiveDetailOverview_memberText__y"><span>Charlie Hunter（Hybrid Guitar）</span><br><span>Nate Clark（Sax）</span></p>
+    <div class="LiveDetailOverview_scheduleList__z"><div class="LiveDetailOverview_scheduleDate__a"><span>1.13</span><span> (Wed)</span></div>
+    <div class="LiveDetailOverview_scheduleItem__b"><div><span>1st Stage / </span><span>Open 16:30</span><span> / </span><span>Start 17:30</span></div></div></div></div></main>"""
+    reading, members, text, times = bb_show(soup(html))
+    assert reading == "チャーリー・ハンター"
+    assert members == ["Charlie Hunter(Hybrid Guitar)", "Nate Clark(Sax)"]
+    assert times[(1, 13)] == ("16:30", "17:30")
+
+
+def test_bluenote_members():
+    from sources import bn_members, soup
+    bn = soup('<div class="clearfix infoSection"><h5><img alt="MEMBER"></h5><div class="right"><table><tr><td>kiefer(key,p)</td><td>キーファー（キーボード）</td></tr></table></div></div>')
+    assert bn_members(bn) == ["kiefer(key,p) キーファー(キーボード)"]
+    cc = soup('<div class="member"><h4>MEMBER</h4><div class="member_list">Jason Moran (p)</div></div>')
+    assert bn_members(cc) == ["Jason Moran (p)"]
+    cc2 = soup('<div class="member_list">PLATINA JAZZ<br> Niklas Gabrielsson (vo)<br></div>')
+    assert bn_members(cc2) == ["PLATINA JAZZ", "Niklas Gabrielsson (vo)"]
+
+
+def test_venue_sources_end_to_end(monkeypatch):
+    """会場の情報源を、観察した形のページで通して動かす（ネットには出ない）。"""
+    import json as _json
+    import sources
+    future = date.today().replace(year=date.today().year + 1).isoformat()
+    bn_json = {"venue_id": "cotton-club", "basic_info": {"titles": {"en_title": "JASON MORAN plays DUKE ELLINGTON",
+               "jp_title": "ジェイソン・モラン plays デューク・エリントン"}, "catchphrase": "", "thumbnail_url": "/reserve/img/event/5767.jpg"},
+               "schedule_list": [{"date_iso": future, "stages": [{"open_time": "5:00pm", "start_time": "6:00pm", "status": "few"}]}],
+               "links": {"detail_page_url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/jason-moran/"}}
+    bb_list = ('<a href="/tokyo/show?event_id=ev-1&amp;date=%s"><img src="https://www.billboard-live.com/public/event_img/ev-1/top/a.jpg">'
+               '<hgroup><h3 aria-label="Charlie Hunter Trio">Charlie Hunter Trio</h3></hgroup></a>'
+               '<a href="/tokyo/show?event_id=ev-2&amp;date=%s"><hgroup><h3 aria-label="岸谷香">岸谷香</h3></hgroup></a>') % (future, future)
+    bb_show = ('<main><hgroup><h1>Charlie Hunter Trio</h1><p>チャーリー・ハンター</p></hgroup><div class="LiveDetailOverview_inner__x">'
+               '<p class="LiveDetailOverview_memberText__y"><span aria-label="Charlie Hunter（Gt）">x</span></p></div></main>')
+
+    def fake(url, **kw):
+        if "read_event_info" in url:
+            return _json.dumps(bn_json)
+        if "/schedule/move/" in url:
+            return '<a href="/reserve/schedule/exec/5767/">x</a>'
+        if "cottonclubjapan.co.jp/jp/" in url:
+            return '<div class="member"><div class="member_list">Jason Moran (p)</div></div>'
+        if "schedules?month=" in url:
+            return bb_list if "tokyo" in url else ""
+        if "show?event_id=ev-1" in url:
+            return bb_show
+        raise AssertionError("読むはずのないページ: " + url)
+
+    monkeypatch.setattr(sources, "fetch", fake)
+    sources._page_cache.clear()
+    cc = sources.cotton_club()
+    assert len(cc) == 1 and cc[0]["venue"] == "コットンクラブ" and cc[0]["start"] == "18:00" and cc[0]["city"] == "東京"
+    assert cc[0]["image"].endswith("/reserve/img/event/5767.jpg") and not cc[0]["needs_xref"]
+    bb = sources.billboard()
+    assert [e["artist"] for e in bb] == ["Charlie Hunter Trio"] and bb[0]["venue"] == "ビルボードライブ東京"

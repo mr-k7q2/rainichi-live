@@ -62,6 +62,8 @@ def run_sources(only=None):
                           error=str(e)[:300], note="取得に失敗。前回分を表示中" if evs else "取得に失敗")
         print(f"{'OK ' if st['ok'] else 'NG '} {sid:14s} {st['count']:4d}件 {st.get('error', '')}", flush=True)
         events += evs
+        if not st["ok"] and prev is None:
+            continue  # 一度も取れていない情報源（許可待ちのサイトなど）は一覧に出さない
         status.append(st)
     return events, status
 
