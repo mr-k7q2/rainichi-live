@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>来日公演まとめ</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="海外アーティストの日本公演（単独公演とフェス出演）を、主要プロモーターの公式情報から集めて日付順に並べています。毎朝更新。">
+<meta name="description" content="海外アーティストの日本公演を、主要プロモーターと会場の公式情報から集めて日付順に並べています。毎朝更新。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png?v=2">
@@ -50,7 +50,10 @@ button, input, select { font: inherit; color: inherit; }
 .tab:hover { color: var(--ink); }
 .tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--cobalt); }
 .tab .n { font-weight: 400; font-size: 11px; margin-left: 4px; vertical-align: 4px; }
-.fields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 0 24px; align-items: end; }
+.fields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 0 24px; align-items: end; }
+/* 週：横に流れる1列。今週から順に並べ、はみ出した分は横スクロール */
+.weeks { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; border-bottom: 1px solid var(--hair); }
+.weeks::-webkit-scrollbar { display: none; }
 select, input[type="search"] { width: 100%; min-width: 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; padding: 8px 0; font-size: 16px; font-weight: 700; -webkit-appearance: none; appearance: none; }
 select { padding-right: 18px; background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%); background-size: 5px 5px; background-position: calc(100% - 7px) 55%, calc(100% - 2px) 55%; background-repeat: no-repeat; cursor: pointer; }
 input::placeholder { color: var(--smoke); font-weight: 400; }
@@ -117,7 +120,8 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   .tabs::-webkit-scrollbar { display: none; }
   .fields { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 18px; }
   .fields .q { grid-column: 1 / -1; }
-  .fields .kind { grid-column: 1 / -1; }
+  .fields .box { grid-column: 1 / -1; }
+  .weeks { margin-right: -16px; padding-right: 16px; }
   .ev { grid-template-columns: minmax(0, 1fr) 64px; grid-template-areas: "d img" "body img" "acts acts"; gap: 0 16px; padding: 18px 0 16px; contain-intrinsic-size: auto 180px; }
   .fly { width: 64px; }
   .ev:not(.has-img) { grid-template-areas: "d d" "body body" "acts acts"; }
@@ -140,16 +144,16 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     <h1 class="logo">来日公演まとめ</h1>
     <p class="stats"><span><b class="num" id="nEvents">–</b>公演</span><span><b class="num" id="nArtists">–</b>組</span><span class="num" id="updated">読み込み中</span></p>
   </header>
-  <p class="lead">海外アーティストの日本公演とフェス出演を、プロモーター各社の公式情報から集めて日付順に並べています。</p>
+  <p class="lead">海外アーティストの日本公演とフェス出演を、プロモーター各社とジャズクラブの公式情報から集めて日付順に並べています。</p>
 
   <section class="filters" aria-label="絞り込み">
     <div class="tabs" id="regions" role="group" aria-label="地域"></div>
     <div class="fields">
       <input class="q" type="search" id="q" placeholder="アーティスト名で探す" aria-label="アーティスト名で探す" autocomplete="off">
       <select id="city" aria-label="都市"><option value="">すべての都市</option></select>
-      <select id="month" aria-label="月"><option value="">すべての月</option></select>
-      <div class="tabs kind" id="kind" role="group" aria-label="種類"></div>
+      <div class="tabs box" id="box" role="group" aria-label="会場の種類"></div>
     </div>
+    <div class="tabs weeks" id="weeks" role="group" aria-label="週"></div>
   </section>
 
   <p class="result" id="result" aria-live="polite"></p>
@@ -159,7 +163,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   <section class="about" aria-labelledby="aboutTitle">
     <h2 id="aboutTitle">情報の取得元</h2>
     <div>
-      <p>各プロモーターの公式サイトに公開されている公演情報を、毎朝自動で集めています。プロモーターのページに「来日」「招聘」などと書かれた公演だけを載せています。日程や時刻は変わることがあるので、行く前に必ず公式ページで確かめてください。</p>
+      <p>各プロモーターと会場の公式サイトに公開されている公演情報を、毎朝自動で集めています。「大手」「ジャズクラブ」「ナイトクラブ」の分け方は、ジャンルではなく会場で決めています。日程や時刻は変わることがあるので、行く前に必ず公式ページで確かめてください。</p>
       <table class="srcs"><thead><tr><th>情報源</th><th class="n">件数</th><th class="hide-sm">取得</th></tr></thead><tbody id="srcBody"></tbody></table>
     </div>
   </section>
@@ -172,12 +176,18 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   const WD = ["日", "月", "火", "水", "木", "金", "土"];
   const PAGE = 80;
   const REGIONS = ["北海道・東北", "関東", "中部", "近畿", "中国・四国", "九州・沖縄"];
-  const KINDS = [["", "すべて"], ["単独", "単独公演"], ["フェス", "フェス"]];
+  const BOXES = ["大手", "ジャズクラブ", "ナイトクラブ"];
+  const DAY = 86400000;
+  const iso = (t) => new Date(t).toISOString().slice(0, 10);
+  // 週は月曜はじまり。日付の文字列（日本の日付）をそのまま UTC として計算する
+  const monday = (d) => { const t = Date.parse(d + "T00:00:00Z"); return iso(t - ((new Date(t).getUTCDay() + 6) % 7) * DAY); };
+  const jstToday = () => iso(Date.now() + 9 * 3600000);
   const store = {
     get(k) { try { return JSON.parse(localStorage.getItem("rl:" + k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem("rl:" + k, JSON.stringify(v)); } catch (e) { /* 保存できなくても動く */ } },
   };
-  const st = Object.assign({ region: "", city: "", month: "", q: "", kind: "" }, store.get("filters") || {});
+  const st = Object.assign({ region: "", city: "", q: "", box: "", week: null }, store.get("filters") || {});
+  delete st.month; delete st.kind;  // 以前の版の絞り込み（月・単独/フェス）は使わない
   let data = null, shown = PAGE;
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -203,9 +213,42 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     });
   }
 
-  function kindTabs() {
-    const el = $("kind"); el.innerHTML = "";
-    KINDS.forEach(([v, label]) => el.appendChild(tab(label, null, st.kind === v, () => { st.kind = v; update(); })));
+  // 会場の種類：地域・都市・検索で絞った中の件数を添える
+  function boxTabs() {
+    const base = filtered({ box: false, week: false });
+    const counts = {};
+    base.forEach((e) => { const b = e.box || "大手"; counts[b] = (counts[b] || 0) + 1; });
+    const el = $("box"); el.innerHTML = "";
+    [["", "すべて", base.length], ...BOXES.map((b) => [b, b, counts[b] || 0])].forEach(([v, label, n]) => {
+      if (v && !n && st.box !== v) return;
+      el.appendChild(tab(label, n, st.box === v, () => { st.box = v; update(); }));
+    });
+  }
+
+  function weekLabel(w, thisW) {
+    if (w === thisW) return "今週";
+    if (w === iso(Date.parse(thisW) + 7 * DAY)) return "来週";
+    const a = new Date(w + "T00:00:00Z"), b = new Date(Date.parse(w) + 6 * DAY);
+    const f = (d) => `${d.getUTCMonth() + 1}.${String(d.getUTCDate()).padStart(2, "0")}`;
+    return a.getUTCMonth() === b.getUTCMonth() ? `${f(a)}–${String(b.getUTCDate()).padStart(2, "0")}` : `${f(a)}–${f(b)}`;
+  }
+
+  // 週のタブ：公演のある週だけ。初めは今週（公演が無ければ次に公演のある週）
+  function weekTabs() {
+    const base = filtered({ week: false });
+    const counts = {};
+    base.forEach((e) => { const w = monday(e.date); counts[w] = (counts[w] || 0) + 1; });
+    const thisW = monday(jstToday());
+    const weeks = Object.keys(counts).filter((w) => w >= thisW).sort();
+    if (st.week !== "" && !counts[st.week]) st.week = weeks[0] || "";
+    const el = $("weeks"); el.innerHTML = "";
+    [["", "すべての週", base.length], ...weeks.map((w) => [w, weekLabel(w, thisW), counts[w]])].forEach(([v, label, n]) => {
+      const b = tab(label, n, st.week === v, () => { st.week = v; update(); });
+      el.appendChild(b);
+    });
+    const on = el.querySelector('[aria-pressed="true"]');
+    // 選んだ週が見えない位置にあるときだけ横に送る（「すべての週」が隠れないように）
+    if (on && on.offsetLeft + on.offsetWidth > el.offsetLeft + el.clientWidth) el.scrollLeft = on.offsetLeft - el.offsetLeft - 16;
   }
 
   function cityOptions() {
@@ -217,17 +260,13 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     sel.value = st.city; if (sel.value !== st.city) st.city = "";
   }
 
-  function monthOptions() {
-    const ms = [...new Set(data.events.map((e) => e.date.slice(0, 7)))];
-    $("month").innerHTML = '<option value="">すべての月</option>' + ms.map((m) => `<option value="${m}">${+m.slice(0, 4)}年${+m.slice(5)}月</option>`).join("");
-    $("month").value = st.month; if ($("month").value !== st.month) st.month = "";
-  }
-
-  function filtered() {
+  // use.box / use.week を false にすると、その条件を外して数える（タブの件数用）
+  function filtered(use = {}) {
     const q = fold(st.q);
+    const box = use.box === false ? "" : st.box, week = use.week === false ? "" : st.week;
     return data.events.filter((e) =>
       (!st.region || e.region === st.region) && (!st.city || e.city === st.city) &&
-      (!st.month || e.date.startsWith(st.month)) && (!st.kind || e.kind === st.kind) &&
+      (!box || (e.box || "大手") === box) && (!week || monday(e.date) === week) &&
       (!q || fold(`${e.artist} ${e.title || ""} ${e.artist_kana || ""}`).includes(q)));
   }
 
@@ -271,13 +310,13 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   function render(animate) {
     const list = filtered();
     const artists = new Set(list.map((e) => fold(e.artist)));
-    const on = st.region || st.city || st.month || st.q || st.kind;
+    const on = st.region || st.city || st.q || st.box;
     $("result").innerHTML = on ? `<b class="num">${list.length}</b>公演　<b class="num">${artists.size}</b>組が該当<button class="clear" id="clear" type="button">条件をクリア</button>` : "";
-    if (on) $("clear").addEventListener("click", () => { Object.assign(st, { region: "", city: "", month: "", q: "", kind: "" }); $("q").value = ""; update(); });
+    if (on) $("clear").addEventListener("click", () => { Object.assign(st, { region: "", city: "", q: "", box: "" }); $("q").value = ""; update(); });
     const el = $("list");
     if (animate) { el.classList.remove("swap"); void el.offsetWidth; el.classList.add("swap"); }
     if (!list.length) {
-      el.innerHTML = '<div class="empty">この条件の公演はありません。地域や月を「すべて」に戻すと見つかるかもしれません。</div>';
+      el.innerHTML = '<div class="empty">この条件の公演はありません。地域や週を「すべて」に戻すと見つかるかもしれません。</div>';
       $("more").hidden = true; return;
     }
     const part = list.slice(0, shown);
@@ -301,7 +340,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
 
   function update() {
     store.set("filters", st); shown = PAGE;
-    regionTabs(); cityOptions(); kindTabs(); $("month").value = st.month; render(true);
+    regionTabs(); cityOptions(); weekTabs(); boxTabs(); render(true);
   }
 
   function sources() {
@@ -312,7 +351,6 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   let timer;
   $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { st.q = $("q").value; store.set("filters", st); shown = PAGE; render(true); }, 150); });
   $("city").addEventListener("change", () => { st.city = $("city").value; update(); });
-  $("month").addEventListener("change", () => { st.month = $("month").value; update(); });
   $("more").addEventListener("click", () => { shown += PAGE; render(false); });
 
   fetch("data/events.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
@@ -321,8 +359,8 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     $("updated").textContent = `${+g.slice(5, 7)}/${+g.slice(8, 10)} ${g.slice(11, 16)} 更新`;
     $("nEvents").textContent = d.events.length;
     $("nArtists").textContent = new Set(d.events.map((e) => fold(e.artist))).size;
-    monthOptions(); sources();
-    store.set("filters", st); regionTabs(); cityOptions(); kindTabs(); $("month").value = st.month; render(false);
+    sources();
+    regionTabs(); cityOptions(); weekTabs(); boxTabs(); store.set("filters", st); render(false);
   }).catch(() => {
     $("list").innerHTML = '<div class="empty">公演データを読み込めませんでした。通信状態を確かめて、ページを再読み込みしてください。</div>';
     $("updated").textContent = "読み込み失敗";

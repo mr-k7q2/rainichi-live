@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import key  # noqa: E402
 from sources import SOURCES  # noqa: E402
 from thumbs import attach  # noqa: E402
+from rules import box_of, forced  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "docs", "data")
@@ -74,7 +75,10 @@ def cross_check(events):
     known = {key(e["artist"]) for e in events if not e.get("needs_xref")}
     out = []
     for e in events:
-        if e.pop("needs_xref", False) and key(e["artist"]) not in known:
+        f = forced(e["artist"])  # 人が決めた包含・除外リストを優先
+        if e.pop("needs_xref", False) and key(e["artist"]) not in known and f != "include":
+            continue
+        if f == "exclude":
             continue
         out.append(e)
     return out
@@ -141,6 +145,8 @@ def main():
     events = [e for e in events if e["date"] >= today and e.get("artist")]
     events = cross_check(events)
     merged = merge(drop_shared_images(events))
+    for e in merged:
+        e["box"] = box_of(e.get("venue"))
     attach(merged)
     os.makedirs(DATA, exist_ok=True)
     out = {"generated_at": datetime.now(JST).isoformat(timespec="seconds"), "sources": status, "events": merged}

@@ -201,3 +201,18 @@ def test_livenation_hip(monkeypatch):
     assert [e["date"][5:] for e in m5] == ["01-30", "01-31"] and not m5[0]["needs_xref"] and m5[0]["city"] == "東京"
     assert all(e["needs_xref"] for e in ev if e["artist"] in ("Number_i", "coldrain"))
     assert not [e for e in ev if e["artist"] == "超特急"]
+
+
+def test_rules_override_and_boxes():
+    from rules import box_of, forced
+    assert forced("Larry Carlton") == "include" and forced("エイジア ASIA") == "include"
+    assert forced("THE BIG STAR QUINTET") == "include"
+    assert forced("SHEN") == "exclude" and forced("Def Tech") == "exclude"
+    assert forced("Shenseea") is None and forced("Asian Kung-Fu") is None
+    assert is_overseas("", "Larry Carlton") and not is_overseas("来日公演決定", "SHEN")
+    assert box_of("ブルーノート東京") == "ジャズクラブ" and box_of("Billboard Live OSAKA") == "ジャズクラブ"
+    assert box_of("ビルボードライブ横浜") == "ジャズクラブ" and box_of("Motion Blue YOKOHAMA") == "ジャズクラブ"
+    assert box_of("WOMB") == "ナイトクラブ" and box_of("CIRCUS Osaka") == "ナイトクラブ" and box_of("clubasia") == "ナイトクラブ"
+    assert box_of("Club METRO") == "ナイトクラブ"
+    assert box_of("渋谷CLUB QUATTRO") == "大手" and box_of("Zepp Haneda(TOKYO)") == "大手" and box_of(None) == "大手"
+    assert box_of("EVENT SPACE") == "大手"

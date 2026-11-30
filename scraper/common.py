@@ -7,6 +7,8 @@ import urllib.parse
 import urllib.request
 from datetime import date
 
+from rules import forced
+
 
 UA = "rainichi-live/0.1 (concert listing for overseas artists in Japan; once a day, low frequency)"
 DELAY_SEC = 2.0  # 同じサイトへの連続アクセスの間隔
@@ -155,6 +157,9 @@ LEAD = 1500  # 「来日」などはページの前の方（見出し・告知�
 def is_overseas(text, artist="", allow_en=False):
     """プロモーターの文から、海外アーティストの来日公演かを決める。
     allow_en=True は公演名しか無い情報源用（「JAPAN TOUR」などの英語表記も数える）。"""
+    f = forced(artist)  # 人が決めた包含・除外リストを優先
+    if f:
+        return f == "include"
     t = norm(text)
     # 「ゲストの来日が中止」のような注意書きは数えない
     t2 = re.sub(r"来日(が|は)?(中止|キャンセル|見送)", "", t)

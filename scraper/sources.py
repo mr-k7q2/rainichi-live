@@ -11,6 +11,7 @@ from datetime import date
 from bs4 import BeautifulSoup
 
 from common import JA_CHARS, event, fetch, is_overseas, months_ahead, norm, open_start
+from rules import forced
 
 MONTHS = 12  # 何か月先まで見るか
 
@@ -396,6 +397,9 @@ def strip_roles(t):
 def venue_overseas(reading, members, text, artist):
     """会場の公演を載せるか。'yes'（載せる）・'xref'（ほかの情報源で確認できたら載せる）・'no'。
     members は出演者欄の行のリスト（先頭がリーダー）。"""
+    f = forced(artist)
+    if f:
+        return "yes" if f == "include" else "no"
     lead = LEAD_SPLIT.split(norm(reading))[0]
     if KANJI_KANA.search(lead) or KANJI_KANA.search(norm(artist)):
         return "no"
