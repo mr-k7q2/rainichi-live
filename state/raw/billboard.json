@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-01T06:07:12+09:00",
+"fetched_at": "2026-12-02T06:03:07+09:00",
 "events": [
-{
-"date": "2026-11-30",
-"artist": ".ENDRECHERI. Billboard Live Tour 2026",
-"title": null,
-"venue": "ビルボードライブ東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21676&date=2026-11-30",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21676&date=2026-11-30"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21676/top/top_ev-21676_1_1788343558.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-03",
 "artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",

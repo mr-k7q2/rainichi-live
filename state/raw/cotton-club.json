@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-01T06:02:48+09:00",
+"fetched_at": "2026-12-02T05:58:44+09:00",
 "events": [
-{
-"date": "2026-11-30",
-"artist": "PLATINA JAZZ",
-"title": "プラチナ・ジャズ",
-"venue": "コットンクラブ",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": "SOLD OUT",
-"kind": "単独",
-"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/platina-jazz-261129/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5729"
-}
-],
-"official": null,
-"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5729.jpg",
-"sources": [
-"コットンクラブ"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-01",
 "artist": "PLATINA JAZZ",
@@ -67,7 +40,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/platina-jazz-261129/",
 "tickets": [
@@ -94,7 +67,7 @@
 "code": "TYO",
 "open": "15:30",
 "start": "16:30",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/three-visitors-261213/",
 "tickets": [
