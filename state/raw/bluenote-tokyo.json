@@ -1,61 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-02T05:56:30+09:00",
+"fetched_at": "2026-12-05T06:50:24+09:00",
 "events": [
-{
-"date": "2026-12-01",
-"artist": "GARY BARTZ & NTU",
-"title": "ゲイリー・バーツ & NTU",
-"venue": "ブルーノート東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.bluenote.co.jp/jp/artists/gary-bartz/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4003"
-}
-],
-"official": null,
-"image": "https://reserve.bluenote.co.jp/reserve/img/event/4003.jpg",
-"sources": [
-"ブルーノート東京"
-],
-"needs_xref": false
-},
-{
-"date": "2026-12-02",
-"artist": "GARY BARTZ & NTU",
-"title": "ゲイリー・バーツ & NTU",
-"venue": "ブルーノート東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.bluenote.co.jp/jp/artists/gary-bartz/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4003"
-}
-],
-"official": null,
-"image": "https://reserve.bluenote.co.jp/reserve/img/event/4003.jpg",
-"sources": [
-"ブルーノート東京"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-06",
 "artist": "LEE RITENOUR",
@@ -148,7 +94,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/rei/",
 "tickets": [
@@ -834,6 +780,60 @@
 ],
 "official": null,
 "image": "https://reserve.bluenote.co.jp/reserve/img/event/4013.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-22",
+"artist": "BOBBY SPARKS II",
+"title": "ボビー・スパークス II",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bobby-sparks/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4050.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-01-23",
+"artist": "BOBBY SPARKS II",
+"title": "ボビー・スパークス II",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bobby-sparks/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4050.jpg",
 "sources": [
 "ブルーノート東京"
 ],
@@ -1617,6 +1617,114 @@
 ],
 "official": null,
 "image": "https://reserve.bluenote.co.jp/reserve/img/event/4037.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-04-08",
+"artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+"title": "ビル・エヴァンス & ザ・ヴァンスバンド・オールスターズ with special guest ロベン・フォード \"Voices in the Room\" featuring スティーヴ・ウェインガート、ジェームス・ジーナス&デイヴ・ウェックル",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-04-09",
+"artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+"title": "ビル・エヴァンス & ザ・ヴァンスバンド・オールスターズ with special guest ロベン・フォード \"Voices in the Room\" featuring スティーヴ・ウェインガート、ジェームス・ジーナス&デイヴ・ウェックル",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-04-10",
+"artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+"title": "ビル・エヴァンス & ザ・ヴァンスバンド・オールスターズ with special guest ロベン・フォード \"Voices in the Room\" featuring スティーヴ・ウェインガート、ジェームス・ジーナス&デイヴ・ウェックル",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-04-11",
+"artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+"title": "ビル・エヴァンス & ザ・ヴァンスバンド・オールスターズ with special guest ロベン・フォード \"Voices in the Room\" featuring スティーヴ・ウェインガート、ジェームス・ジーナス&デイヴ・ウェックル",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
 "sources": [
 "ブルーノート東京"
 ],

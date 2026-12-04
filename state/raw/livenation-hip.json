@@ -1,146 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-02T06:03:10+09:00",
+"fetched_at": "2026-12-05T06:50:24+09:00",
 "events": [
-{
-"date": "2026-12-02",
-"artist": "coldrain",
-"title": "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026",
-"venue": "COMTEC PORTBASE",
-"city": null,
-"pref": null,
-"region": null,
-"code": null,
-"open": "18:00",
-"start": "19:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/coldrain-tickets-ae483288",
-"tickets": [
-{
-"label": "チケットぴあ",
-"url": "https://coldrain.jp/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/m/r/e/afd4adf6-754e-4d53-b8de-74c697b60500.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-02",
-"artist": "COSMIC CIRCUS",
-"title": "COSMIC CIRCUS Vol.6",
-"venue": "ヒューリックホール東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:30",
-"start": "18:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/cosmic-circus-tickets-ae1708042",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://event.spaceshower.jp/cosmic/index.html"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/y/c/m/c526844c-4b55-44aa-bd84-058170d66d5a.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-02",
-"artist": "Number_i",
-"title": "Number_i - Number_i LIVE TOUR No.III",
-"venue": "京セラドーム大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "16:30",
-"start": "18:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
-"tickets": [
-{
-"label": "公演特設サイト",
-"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
-}
-],
-"official": null,
-"image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-03",
-"artist": "Khalid",
-"title": "Khalid: It's Always Summer Somewhere Tour",
-"venue": "東京ガーデンシアター",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": null,
-"start": null,
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/khalid-tickets-ae928417",
-"tickets": [
-{
-"label": "公演特設サイト",
-"url": "https://www.livenationhip.co.jp/all-events/khalid-tickets-ae928417"
-}
-],
-"official": null,
-"image": "https://networksites.livenationinternational.com/networksites/fmuljcsu/khalidhpbanner-large.jpeg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": false
-},
-{
-"date": "2026-12-03",
-"artist": "LIVE HOLIC",
-"title": "LIVE HOLIC vol.47 produced by SPACE SHOWER ENTERTAINMENT PRODUCING",
-"venue": "ヒューリックホール東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:30",
-"start": "18:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/live-holic-tickets-ae1711751",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://event.spaceshower.jp/liveholic/"
-},
-{
-"label": "チケットぴあ",
-"url": "https://w.pia.jp/t/liveholic/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/l/f/d/48b96d8d-0284-47ea-b91f-eb4d4f4a1d53.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-05",
 "artist": "NOISEMAKER",
@@ -236,12 +97,7 @@
 "status": null,
 "kind": "単独",
 "url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
-"tickets": [
-{
-"label": "公演特設サイト",
-"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
-}
-],
+"tickets": [],
 "official": null,
 "image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
 "sources": [
@@ -263,12 +119,7 @@
 "status": null,
 "kind": "単独",
 "url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539",
-"tickets": [
-{
-"label": "公演特設サイト",
-"url": "https://www.livenationhip.co.jp/all-events/number_i-tickets-ae1689539"
-}
-],
+"tickets": [],
 "official": null,
 "image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
 "sources": [
@@ -1146,6 +997,28 @@
 },
 {
 "date": "2027-01-19",
+"artist": "Blue",
+"title": "Blue 25th Anniversary Tour",
+"venue": "Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "公演延期",
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/blue-tickets-ae401399",
+"tickets": [],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/q0qejlog/main_pc-_261001143757.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-19",
 "artist": "Bruno Mars",
 "title": "Bruno Mars - The Romantic Tour in Japan",
 "venue": "京セラドーム大阪",
@@ -1197,28 +1070,6 @@
 "ライブ・ネイション H.I.P."
 ],
 "needs_xref": false
-},
-{
-"date": "2027-01-19",
-"artist": "Blue",
-"title": "Blue 25th Anniversary Tour",
-"venue": "Spotify O-EAST",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "18:00",
-"start": "19:00",
-"status": "公演延期",
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/blue-tickets-ae401399",
-"tickets": [],
-"official": null,
-"image": "https://networksites.livenationinternational.com/networksites/q0qejlog/main_pc-_261001143757.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
 },
 {
 "date": "2027-01-23",
@@ -2082,6 +1933,33 @@
 },
 {
 "date": "2027-03-06",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "マリンメッセ福岡 A館",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-06",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "WstudioRED",
@@ -2110,33 +1988,6 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-03-06",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "マリンメッセ福岡 A館",
-"city": "福岡",
-"pref": "福岡",
-"region": "九州・沖縄",
-"code": "FUK",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -2780,33 +2631,6 @@
 },
 {
 "date": "2027-04-17",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "真駒内セキスイハイムアイスアリーナ",
-"city": "北海道",
-"pref": "北海道",
-"region": "北海道・東北",
-"code": null,
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-04-17",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "秋田Club SWINDLE",
@@ -2835,6 +2659,33 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-17",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "真駒内セキスイハイムアイスアリーナ",
+"city": "北海道",
+"pref": "北海道",
+"region": "北海道・東北",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -3432,6 +3283,33 @@
 },
 {
 "date": "2027-05-23",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-23",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "大分DRUM Be-0",
@@ -3460,33 +3338,6 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-05-23",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "GLION ARENA KOBE",
-"city": "神戸",
-"pref": "兵庫",
-"region": "近畿",
-"code": "UKB",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],

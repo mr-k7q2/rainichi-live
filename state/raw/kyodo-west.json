@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-02T05:54:03+09:00",
+"fetched_at": "2026-12-05T06:50:24+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -37,7 +37,7 @@
 "start": "19:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1318",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_177329064169b244917bf26.jpg",
@@ -59,7 +59,7 @@
 "start": "19:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2304",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_1765771437693f88ad333c1.jpg",
@@ -81,7 +81,7 @@
 "start": "19:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3326",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17807959836a24ca4f75ed0.jpg",
@@ -103,7 +103,7 @@
 "start": "19:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2998",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_1730103911671f4a671f653.jpg",
@@ -2226,6 +2226,28 @@
 },
 {
 "date": "2027-02-27",
+"artist": "NEK!",
+"title": null,
+"venue": "DRUM Be-1",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3202",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17617943626902d93ade9b3.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-27",
 "artist": "yama",
 "title": null,
 "venue": "長崎 DRUM Be-7",
@@ -2285,6 +2307,28 @@
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_1765443697693a887154049.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-28",
+"artist": "NEK!",
+"title": null,
+"venue": "ホンダ楽器 アストロスペース",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3202",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17617943626902d93ade9b3.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -2570,7 +2614,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2592",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17503866556854c7dfdc393.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17961767746b0f7b868841a.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -2592,7 +2636,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2592",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17503866556854c7dfdc393.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17961767746b0f7b868841a.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -2637,6 +2681,28 @@
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17910007386ac080a2044f2.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-28",
+"artist": "EVE OF THE LAIN",
+"title": null,
+"venue": "LIVE HOUSE Queblick",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "16:45",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=3339",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17942018876af1591f7181c.jpg",
 "sources": [
 "キョードー西日本"
 ],
