@@ -1,0 +1,379 @@
+{
+ "note": "人が公式サイトから読み取って渡した公演（自動の巡回では取れない情報源の分）。毎朝の更新で消えない。過ぎた日付は自動で表示されなくなる。",
+ "received": "2026-12-02",
+ "excluded": [
+  {
+   "promoter": "キョードー大阪",
+   "artist": "古澤 巖 × ベルリン・フィルハーモニック ストリングス",
+   "date": "2026-12-11",
+   "reason": "日本人の古澤巖が主役のジョイント公演。会場の判定（リーダーが日本のアーティストなら載せない）とそろえて載せない"
+  }
+ ],
+ "events": [
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "BLACK LABEL SOCIETY / ZAKK SABBATH",
+   "date": "2027-05-17",
+   "venue": "SGCホール有明",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/BLSZS27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "BLACK LABEL SOCIETY / ZAKK SABBATH",
+   "date": "2027-05-18",
+   "venue": "フェスティバルホール",
+   "city": "大阪",
+   "url": "https://www.udo.jp/shows/BLSZS27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "BON JOVI",
+   "date": "2027-02-25",
+   "venue": "東京ドーム",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/BonJovi27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "BON JOVI",
+   "date": "2027-02-27",
+   "venue": "東京ドーム",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/BonJovi27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "TOTO",
+   "date": "2027-03-22",
+   "venue": "Asueアリーナ大阪",
+   "city": "大阪",
+   "url": "https://www.udo.jp/shows/TOTO27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "TOTO",
+   "date": "2027-03-23",
+   "venue": "有明アリーナ",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/TOTO27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "TOTO",
+   "date": "2027-03-24",
+   "venue": "有明アリーナ",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/TOTO27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "DIANA KRALL",
+   "date": "2026-12-03",
+   "venue": "Niterra日本特殊陶業市民会館ビレッジホール",
+   "city": "名古屋",
+   "url": "https://www.udo.jp/shows/DianaKrall26"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "DIANA KRALL",
+   "date": "2026-12-04",
+   "venue": "グランキューブ大阪",
+   "city": "大阪",
+   "url": "https://www.udo.jp/shows/DianaKrall26"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "DIANA KRALL",
+   "date": "2026-12-07",
+   "venue": "Kanadevia Hall",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/DianaKrall26"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "DIANA KRALL",
+   "date": "2026-12-09",
+   "venue": "Kanadevia Hall",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/DianaKrall26"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "DIANA KRALL",
+   "date": "2026-12-10",
+   "venue": "Kanadevia Hall",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/DianaKrall26"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "SEAL",
+   "date": "2027-01-25",
+   "venue": "グランキューブ大阪",
+   "city": "大阪",
+   "url": "https://www.udo.jp/shows/Seal27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "SEAL",
+   "date": "2027-01-27",
+   "venue": "東京ガーデンシアター",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/Seal27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "RODRIGO Y GABRIELA",
+   "date": "2027-01-25",
+   "venue": "Zepp DiverCity (TOKYO)",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/RodrigoyGabriela27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "RODRIGO Y GABRIELA",
+   "date": "2027-01-26",
+   "venue": "NAGOYA CLUB QUATTRO",
+   "city": "名古屋",
+   "url": "https://www.udo.jp/shows/RodrigoyGabriela27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "RODRIGO Y GABRIELA",
+   "date": "2027-01-27",
+   "venue": "BIGCAT",
+   "city": "大阪",
+   "url": "https://www.udo.jp/shows/RodrigoyGabriela27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "EUROPE",
+   "date": "2027-01-13",
+   "venue": "NHKホール",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/Europe27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "EUROPE",
+   "date": "2027-01-14",
+   "venue": "岡谷鋼機名古屋公会堂",
+   "city": "名古屋",
+   "url": "https://www.udo.jp/shows/Europe27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "EUROPE",
+   "date": "2027-01-15",
+   "venue": "グランキューブ大阪",
+   "city": "大阪",
+   "url": "https://www.udo.jp/shows/Europe27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "EUROPE",
+   "date": "2027-01-17",
+   "venue": "SGCホール有明",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/Europe27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "PETER CAT RECORDING CO.",
+   "date": "2027-02-22",
+   "venue": "Shibuya WWW X",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/PCRC27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "MEGADETH",
+   "date": "2027-02-22",
+   "venue": "グランキューブ大阪",
+   "city": "大阪",
+   "url": "https://www.udo.jp/shows/Megadeth27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "MEGADETH",
+   "date": "2027-02-24",
+   "venue": "日本武道館",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/Megadeth27"
+  },
+  {
+   "promoter": "ウドー音楽事務所",
+   "artist": "MEGADETH",
+   "date": "2027-02-25",
+   "venue": "日本武道館",
+   "city": "東京",
+   "url": "https://www.udo.jp/shows/Megadeth27"
+  },
+  {
+   "promoter": "ビートインク",
+   "artist": "Louis Cole",
+   "date": "2027-06-08",
+   "venue": "SGC HALL ARIAKE",
+   "city": "東京",
+   "title": "LOUIS COLE ORCHESTRAL SHOW with 新日本フィルハーモニー交響楽団 conducted by JULES BUCKLEY",
+   "start": "19:00",
+   "url": "https://louiscole.beatink.com/",
+   "tickets": [
+    {
+     "label": "ZAIKO",
+     "url": "https://beatink.zaiko.io/e/louiscole-orchestra"
+    },
+    {
+     "label": "e+",
+     "url": "https://eplus.jp/louiscole-orchestra/"
+    },
+    {
+     "label": "ローソンチケット",
+     "url": "https://l-tike.com/louiscole-orchestra/"
+    }
+   ]
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "TWO DOOR CINEMA CLUB",
+   "date": "2026-12-02",
+   "venue": "Zepp Osaka Bayside",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13190"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "NCT WISH",
+   "date": "2026-12-05",
+   "venue": "UNIVERSAL STUDIOS JAPAN グラマシーパーク特設会場",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13964"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "ZOONIZINI（MJ&JINJIN）",
+   "date": "2026-12-06",
+   "venue": "大阪国際会議場 メインホール",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/12963"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "DOMi & JD BECK",
+   "date": "2026-12-17",
+   "venue": "Yogibo META VALLEY",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13753"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "A Perfect Circle",
+   "date": "2026-12-17",
+   "venue": "Zepp Osaka Bayside",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13311",
+   "title": "Special Guest: PUSCIFER"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "SUPER JUNIOR 83z",
+   "date": "2026-12-22",
+   "venue": "Zepp Namba",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13814"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "SUPER JUNIOR 83z",
+   "date": "2026-12-23",
+   "venue": "Zepp Namba",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13814"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "Kim Gordon",
+   "date": "2027-01-06",
+   "venue": "Yogibo META VALLEY",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14168"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "Violet Grohl",
+   "date": "2027-01-07",
+   "venue": "梅田Shangri-La",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14169"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "PALE WAVES",
+   "date": "2027-01-11",
+   "venue": "梅田CLUB QUATTRO",
+   "city": "大阪",
+   "url": null,
+   "title": "rockin'on sonic extra"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "SUEDE",
+   "date": "2027-01-12",
+   "venue": "Zepp Osaka Bayside",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14166",
+   "title": "rockin'on sonic extra（BLOC PARTY と共演）"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "BLOC PARTY",
+   "date": "2027-01-12",
+   "venue": "Zepp Osaka Bayside",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14166",
+   "title": "rockin'on sonic extra（SUEDE と共演）"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "KULA SHAKER",
+   "date": "2027-01-13",
+   "venue": "BIGCAT",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14165"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "FINN WOLFHARD",
+   "date": "2027-02-08",
+   "venue": "Yogibo META VALLEY",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14147"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "WEEZER",
+   "date": "2027-02-15",
+   "venue": "ロームシアター京都 メインホール",
+   "city": "京都",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13711"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "WEEZER",
+   "date": "2027-02-16",
+   "venue": "Zepp Osaka Bayside",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13712"
+  },
+  {
+   "promoter": "キョードー大阪",
+   "artist": "KK's Priest",
+   "date": "2027-05-18",
+   "venue": "Zepp Namba",
+   "city": "大阪",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13928",
+   "title": "Special Guests: TAILGUNNER"
+  }
+ ]
+}

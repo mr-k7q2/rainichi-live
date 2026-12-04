@@ -3,7 +3,9 @@
 どの情報源も「一覧（カレンダーなど）で日付と公演ページを集める → 公演ページを1回だけ読み、
 海外アーティストの来日公演か（is_overseas）を確かめ、会場・時刻・チケットのリンクを取る」の流れ。
 """
+import glob
 import json
+import os
 import re
 import urllib.parse
 from datetime import date
@@ -636,6 +638,29 @@ def livenation_hip():
     return out
 
 
+# ---------------------------------------------------------------- 手動エントリ
+# 自動の巡回では取れない情報源（ウドー・ビートインク・キョードー大阪など）の公演を、人が公式サイトから読み取って
+# manual/*.json に置いたもの。毎朝の更新でも消えない。過ぎた日付は build.py で自動的に外れる。
+MANUAL_DIR = os.path.join(os.path.dirname(__file__), "..", "manual")
+
+
+def manual():
+    out = []
+    for fn in sorted(glob.glob(os.path.join(MANUAL_DIR, "*.json"))):
+        with open(fn, encoding="utf-8") as f:
+            doc = json.load(f)
+        for m in doc.get("events") or []:
+            url = m.get("url") or None
+            tickets = m.get("tickets") or ([{"label": m["promoter"], "url": url}] if url else [])
+            title = m.get("title")
+            out.append(event(m["promoter"], m["date"], m["artist"], venue=m.get("venue"), label=m.get("city"),
+                             title=title, open_=m.get("open"), start=m.get("start"), status=m.get("status"),
+                             url=url, tickets=tickets, kind="フェス" if FES_RX.search(title or "") else "単独",
+                             image=m.get("image")))
+            out[-1]["manual"] = True
+    return out
+
+
 SOURCES = [
     {"id": "creativeman", "name": "クリエイティブマン", "url": "https://www.creativeman.co.jp/event/", "fn": creativeman},
     {"id": "smash", "name": "スマッシュ", "url": "https://smash-jpn.com/calendar/", "fn": smash},
@@ -646,4 +671,5 @@ SOURCES = [
     {"id": "cotton-club", "name": "コットンクラブ", "url": "https://www.cottonclubjapan.co.jp/jp/schedule/", "fn": cotton_club},
     {"id": "billboard", "name": "ビルボードライブ", "url": "https://www.billboard-live.com/", "fn": billboard},
     {"id": "livenation-hip", "name": "ライブ・ネイション H.I.P.", "url": "https://www.livenationhip.co.jp/event/allevents", "fn": livenation_hip},
+    {"id": "manual", "name": "手動エントリ（ウドー・ビートインク・キョードー大阪）", "url": None, "fn": manual},
 ]

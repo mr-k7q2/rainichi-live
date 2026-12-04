@@ -1,0 +1,1170 @@
+{
+"ok": true,
+"fetched_at": "2026-12-04T17:04:08+09:00",
+"events": [
+{
+"date": "2027-05-17",
+"artist": "BLACK LABEL SOCIETY / ZAKK SABBATH",
+"title": null,
+"venue": "SGCホール有明",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/BLSZS27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/BLSZS27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-05-18",
+"artist": "BLACK LABEL SOCIETY / ZAKK SABBATH",
+"title": null,
+"venue": "フェスティバルホール",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/BLSZS27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/BLSZS27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-02-25",
+"artist": "BON JOVI",
+"title": null,
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/BonJovi27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/BonJovi27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-02-27",
+"artist": "BON JOVI",
+"title": null,
+"venue": "東京ドーム",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/BonJovi27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/BonJovi27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-03-22",
+"artist": "TOTO",
+"title": null,
+"venue": "Asueアリーナ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/TOTO27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/TOTO27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-03-23",
+"artist": "TOTO",
+"title": null,
+"venue": "有明アリーナ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/TOTO27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/TOTO27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-03-24",
+"artist": "TOTO",
+"title": null,
+"venue": "有明アリーナ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/TOTO27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/TOTO27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2026-12-03",
+"artist": "DIANA KRALL",
+"title": null,
+"venue": "Niterra日本特殊陶業市民会館ビレッジホール",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/DianaKrall26",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/DianaKrall26"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2026-12-04",
+"artist": "DIANA KRALL",
+"title": null,
+"venue": "グランキューブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/DianaKrall26",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/DianaKrall26"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2026-12-07",
+"artist": "DIANA KRALL",
+"title": null,
+"venue": "Kanadevia Hall",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/DianaKrall26",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/DianaKrall26"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2026-12-09",
+"artist": "DIANA KRALL",
+"title": null,
+"venue": "Kanadevia Hall",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/DianaKrall26",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/DianaKrall26"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2026-12-10",
+"artist": "DIANA KRALL",
+"title": null,
+"venue": "Kanadevia Hall",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/DianaKrall26",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/DianaKrall26"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-25",
+"artist": "SEAL",
+"title": null,
+"venue": "グランキューブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Seal27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Seal27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-27",
+"artist": "SEAL",
+"title": null,
+"venue": "東京ガーデンシアター",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Seal27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Seal27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-25",
+"artist": "RODRIGO Y GABRIELA",
+"title": null,
+"venue": "Zepp DiverCity (TOKYO)",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/RodrigoyGabriela27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/RodrigoyGabriela27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-26",
+"artist": "RODRIGO Y GABRIELA",
+"title": null,
+"venue": "NAGOYA CLUB QUATTRO",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/RodrigoyGabriela27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/RodrigoyGabriela27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-27",
+"artist": "RODRIGO Y GABRIELA",
+"title": null,
+"venue": "BIGCAT",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/RodrigoyGabriela27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/RodrigoyGabriela27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-13",
+"artist": "EUROPE",
+"title": null,
+"venue": "NHKホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Europe27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Europe27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-14",
+"artist": "EUROPE",
+"title": null,
+"venue": "岡谷鋼機名古屋公会堂",
+"city": "名古屋",
+"pref": "愛知",
+"region": "中部",
+"code": "NGO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Europe27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Europe27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-15",
+"artist": "EUROPE",
+"title": null,
+"venue": "グランキューブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Europe27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Europe27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-01-17",
+"artist": "EUROPE",
+"title": null,
+"venue": "SGCホール有明",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Europe27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Europe27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-02-22",
+"artist": "PETER CAT RECORDING CO.",
+"title": null,
+"venue": "Shibuya WWW X",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/PCRC27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/PCRC27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-02-22",
+"artist": "MEGADETH",
+"title": null,
+"venue": "グランキューブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Megadeth27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Megadeth27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-02-24",
+"artist": "MEGADETH",
+"title": null,
+"venue": "日本武道館",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Megadeth27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Megadeth27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-02-25",
+"artist": "MEGADETH",
+"title": null,
+"venue": "日本武道館",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://www.udo.jp/shows/Megadeth27",
+"tickets": [
+{
+"label": "ウドー音楽事務所",
+"url": "https://www.udo.jp/shows/Megadeth27"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ウドー音楽事務所"
+],
+"manual": true
+},
+{
+"date": "2027-06-08",
+"artist": "Louis Cole",
+"title": "LOUIS COLE ORCHESTRAL SHOW with 新日本フィルハーモニー交響楽団 conducted by JULES BUCKLEY",
+"venue": "SGC HALL ARIAKE",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://louiscole.beatink.com/",
+"tickets": [
+{
+"label": "ZAIKO",
+"url": "https://beatink.zaiko.io/e/louiscole-orchestra"
+},
+{
+"label": "e+",
+"url": "https://eplus.jp/louiscole-orchestra/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/louiscole-orchestra/"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"ビートインク"
+],
+"manual": true
+},
+{
+"date": "2026-12-02",
+"artist": "TWO DOOR CINEMA CLUB",
+"title": null,
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13190",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13190"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2026-12-05",
+"artist": "NCT WISH",
+"title": null,
+"venue": "UNIVERSAL STUDIOS JAPAN グラマシーパーク特設会場",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13964",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13964"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2026-12-06",
+"artist": "ZOONIZINI(MJ&JINJIN)",
+"title": null,
+"venue": "大阪国際会議場 メインホール",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/12963",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/12963"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2026-12-17",
+"artist": "DOMi & JD BECK",
+"title": null,
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13753",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13753"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2026-12-17",
+"artist": "A Perfect Circle",
+"title": "Special Guest: PUSCIFER",
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13311",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13311"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2026-12-22",
+"artist": "SUPER JUNIOR 83z",
+"title": null,
+"venue": "Zepp Namba",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13814",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13814"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2026-12-23",
+"artist": "SUPER JUNIOR 83z",
+"title": null,
+"venue": "Zepp Namba",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13814",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13814"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-01-06",
+"artist": "Kim Gordon",
+"title": null,
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/14168",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/14168"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-01-07",
+"artist": "Violet Grohl",
+"title": null,
+"venue": "梅田Shangri-La",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/14169",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/14169"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-01-11",
+"artist": "PALE WAVES",
+"title": "rockin'on sonic extra",
+"venue": "梅田CLUB QUATTRO",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": null,
+"tickets": [],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-01-12",
+"artist": "SUEDE",
+"title": "rockin'on sonic extra(BLOC PARTY と共演)",
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": "https://kyodo-osaka.co.jp/search/detail/14166",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/14166"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-01-12",
+"artist": "BLOC PARTY",
+"title": "rockin'on sonic extra(SUEDE と共演)",
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "フェス",
+"url": "https://kyodo-osaka.co.jp/search/detail/14166",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/14166"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-01-13",
+"artist": "KULA SHAKER",
+"title": null,
+"venue": "BIGCAT",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/14165",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/14165"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-02-08",
+"artist": "FINN WOLFHARD",
+"title": null,
+"venue": "Yogibo META VALLEY",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/14147",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/14147"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-02-15",
+"artist": "WEEZER",
+"title": null,
+"venue": "ロームシアター京都 メインホール",
+"city": "京都",
+"pref": "京都",
+"region": "近畿",
+"code": "KYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13711",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13711"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-02-16",
+"artist": "WEEZER",
+"title": null,
+"venue": "Zepp Osaka Bayside",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13712",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13712"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+},
+{
+"date": "2027-05-18",
+"artist": "KK's Priest",
+"title": "Special Guests: TAILGUNNER",
+"venue": "Zepp Namba",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://kyodo-osaka.co.jp/search/detail/13928",
+"tickets": [
+{
+"label": "キョードー大阪",
+"url": "https://kyodo-osaka.co.jp/search/detail/13928"
+}
+],
+"official": null,
+"image": null,
+"sources": [
+"キョードー大阪"
+],
+"manual": true
+}
+]
+}
