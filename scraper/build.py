@@ -11,6 +11,8 @@ import os
 import sys
 import time
 import traceback
+from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import TimeoutError as FutureTimeout
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -33,9 +35,37 @@ def load(path, default):
         return default
 
 
+SOURCE_DEADLINE = 9 * 60  # 取得に使う時間の上限（画像は thumbs.BUDGET_SEC で別に4分。全体を15分に収める）
+TIMED_OUT = False
+
+
+def _timed(fn):
+    t0 = time.time()
+    try:
+        return fn(), None, round(time.time() - t0)
+    except Exception as e:  # noqa: BLE001
+        return None, e, round(time.time() - t0)
+
+
 def run_sources(only=None):
     os.makedirs(RAW, exist_ok=True)
     status, events = [], []
+    # 情報源はサイトが別々なので並行して取る（順番に取ると15分の制限を超えるため）。
+    # 同じサイトへの間隔（common.DELAY_SEC）はサイトごとに守られる。結果は SOURCES の順に処理する。
+    todo = [src for src in SOURCES if not (only and src["id"] not in only)]
+    # 1つのサイトが遅くても全体を止めないよう、SOURCE_DEADLINE 秒で打ち切り、その情報源は前回分を使う
+    results = {}
+    pool = ThreadPoolExecutor(max_workers=len(todo) or 1)
+    futs = {src["id"]: pool.submit(_timed, src["fn"]) for src in todo}
+    end = time.time() + SOURCE_DEADLINE
+    for sid, fut in futs.items():
+        try:
+            results[sid] = fut.result(timeout=max(1, end - time.time()))
+        except FutureTimeout:
+            global TIMED_OUT
+            TIMED_OUT = True
+            results[sid] = (None, TimeoutError(f"{SOURCE_DEADLINE // 60}分で終わらなかったので打ち切り"), SOURCE_DEADLINE)
+    pool.shutdown(wait=False, cancel_futures=True)
     for src in SOURCES:
         sid = src["id"]
         raw_path = os.path.join(RAW, f"{sid}.json")
@@ -46,18 +76,19 @@ def run_sources(only=None):
             st.update(ok=prev.get("ok", False) if prev else False, count=len(evs),
                       fetched_at=prev.get("fetched_at") if prev else None, note=prev.get("note") if prev else None)
         else:
-            t0 = time.time()
+            evs, err, secs = results[sid]
             try:
-                evs = src["fn"]()
+                if err:
+                    raise err
                 prev_n = len(prev["events"]) if prev else 0
                 if len(evs) == 0 and prev_n >= 5:
                     raise RuntimeError(f"0件になった（前回 {prev_n} 件）。サイトの作りが変わった可能性")
                 now = datetime.now(JST).isoformat(timespec="seconds")
                 with open(raw_path, "w", encoding="utf-8") as f:
                     json.dump({"ok": True, "fetched_at": now, "events": evs}, f, ensure_ascii=False, indent=0)
-                st.update(ok=True, count=len(evs), fetched_at=now, seconds=round(time.time() - t0))
+                st.update(ok=True, count=len(evs), fetched_at=now, seconds=secs)
             except Exception as e:  # noqa: BLE001
-                traceback.print_exc()
+                traceback.print_exception(e)
                 evs = prev["events"] if prev else []
                 st.update(ok=False, count=len(evs), fetched_at=prev.get("fetched_at") if prev else None,
                           error=str(e)[:300], note="取得に失敗。前回分を表示中" if evs else "取得に失敗")
@@ -154,6 +185,9 @@ def main():
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     ok = sum(1 for s in status if s["ok"])
     print(f"\n{len(merged)} 公演（{ok}/{len(status)} の情報源が成功） -> docs/data/events.json")
+    if TIMED_OUT:
+        sys.stdout.flush()
+        os._exit(0)  # 打ち切った取得の処理がまだ動いていても待たずに終える
 
 
 if __name__ == "__main__":

@@ -16,7 +16,7 @@ from common import fetch_bytes
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DIR = os.path.join(ROOT, "docs", "thumbs")
 SIZE = (240, 320)  # 表示は最大120px幅。2倍の画面でもにじまない大きさ
-BUDGET_SEC = 20 * 60  # 1回の更新で画像取得に使う時間の上限（残りは次回）
+BUDGET_SEC = 4 * 60  # 1回の更新で画像取得に使う時間の上限（残りは次回）。更新全体を15分に収めるため
 
 
 def name_for(url):
