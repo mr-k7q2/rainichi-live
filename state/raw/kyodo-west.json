@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-05T06:50:24+09:00",
+"fetched_at": "2026-12-06T05:48:44+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -125,7 +125,7 @@
 "start": "17:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1576",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17809175376a26a52193f2e.jpg",
@@ -147,7 +147,7 @@
 "start": "17:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1820",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17834865706a4dd86a776aa.jpg",
@@ -169,7 +169,7 @@
 "start": "18:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2967",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_177658666169e48fa574d4a.jpg",
@@ -268,6 +268,28 @@
 },
 {
 "date": "2026-12-10",
+"artist": "&TEAM",
+"title": null,
+"venue": "福岡サンパレス",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-10",
 "artist": "LONGMAN",
 "title": null,
 "venue": "LIVE HOUSE OP’s",
@@ -283,6 +305,28 @@
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17932422156ae2b4673b06d.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2026-12-11",
+"artist": "&TEAM",
+"title": null,
+"venue": "福岡サンパレス",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -783,7 +827,7 @@
 "code": "FUK",
 "open": "16:15",
 "start": "17:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1690",
 "tickets": [],
@@ -827,12 +871,56 @@
 "code": null,
 "open": "20:30",
 "start": "22:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1981",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17871057876a8511fb1862c.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-05",
+"artist": "&TEAM",
+"title": null,
+"venue": "熊本城ホール メインホール",
+"city": "熊本",
+"pref": "熊本",
+"region": "九州・沖縄",
+"code": "KMJ",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-06",
+"artist": "&TEAM",
+"title": null,
+"venue": "熊本城ホール メインホール",
+"city": "熊本",
+"pref": "熊本",
+"region": "九州・沖縄",
+"code": "KMJ",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -1324,6 +1412,28 @@
 },
 {
 "date": "2027-01-28",
+"artist": "&TEAM",
+"title": null,
+"venue": "沖縄コンベンションセンター劇場棟",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "17:30",
+"start": "18:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-28",
 "artist": "Hammer Head Shark",
 "title": null,
 "venue": "UTERO",
@@ -1697,6 +1807,28 @@
 "needs_xref": true
 },
 {
+"date": "2027-02-09",
+"artist": "HEY-SMITH",
+"title": null,
+"venue": "ホンダ楽器 アストロスペース",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "18:00",
+"start": "18:30",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1755",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964356306b136eaef3b81.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
 "date": "2027-02-11",
 "artist": "Bialystocks",
 "title": null,
@@ -1763,6 +1895,28 @@
 "needs_xref": true
 },
 {
+"date": "2027-02-11",
+"artist": "HEY-SMITH",
+"title": null,
+"venue": "DRUM Be-0",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "17:30",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1755",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964356306b136eaef3b81.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
 "date": "2027-02-13",
 "artist": "BE:FIRST",
 "title": null,
@@ -1801,6 +1955,28 @@
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17948052346afa8df24350f.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-13",
+"artist": "HEY-SMITH",
+"title": null,
+"venue": "鹿児島 CAPARVOホール",
+"city": "鹿児島",
+"pref": "鹿児島",
+"region": "九州・沖縄",
+"code": "KOJ",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1755",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964356306b136eaef3b81.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -1873,6 +2049,28 @@
 "needs_xref": true
 },
 {
+"date": "2027-02-14",
+"artist": "HEY-SMITH",
+"title": null,
+"venue": "熊本B.9 V1",
+"city": "熊本",
+"pref": "熊本",
+"region": "九州・沖縄",
+"code": "KMJ",
+"open": "17:00",
+"start": "18:00",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1755",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964356306b136eaef3b81.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
 "date": "2027-02-15",
 "artist": "MAN WITH A MISSION",
 "title": null,
@@ -1889,6 +2087,28 @@
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17933481346ae4522662704.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-16",
+"artist": "HEY-SMITH",
+"title": null,
+"venue": "LAZARUS",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "18:00",
+"start": "18:30",
+"status": "SOLD OUT",
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=1755",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964356306b136eaef3b81.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -2534,6 +2754,28 @@
 },
 {
 "date": "2027-03-20",
+"artist": "&TEAM",
+"title": null,
+"venue": "マリンメッセ福岡B館",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-20",
 "artist": "C&K",
 "title": null,
 "venue": "ベネックス長崎ブリックホール 大ホール",
@@ -2556,6 +2798,28 @@
 },
 {
 "date": "2027-03-21",
+"artist": "&TEAM",
+"title": null,
+"venue": "マリンメッセ福岡B館",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-21",
 "artist": "C&K",
 "title": null,
 "venue": "福岡サンパレス",
@@ -2571,6 +2835,28 @@
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17828860276a44ae8b7a54d.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-22",
+"artist": "&TEAM",
+"title": null,
+"venue": "マリンメッセ福岡B館",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -3039,6 +3325,28 @@
 "needs_xref": true
 },
 {
+"date": "2027-04-10",
+"artist": "Lucky Kilimanjaro",
+"title": null,
+"venue": "Zepp Fukuoka",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2368",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964502916b13a7f3f1cca.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
 "date": "2027-04-11",
 "artist": "go!go!vanillas",
 "title": null,
@@ -3391,6 +3699,50 @@
 "needs_xref": true
 },
 {
+"date": "2027-05-07",
+"artist": "PEOPLE 1",
+"title": null,
+"venue": "Zepp Fukuoka",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2522",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964521256b13af1d21b15.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-08",
+"artist": "PEOPLE 1",
+"title": null,
+"venue": "Zepp Fukuoka",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2522",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964521256b13af1d21b15.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
 "date": "2027-05-12",
 "artist": "[Alexandros]",
 "title": null,
@@ -3545,6 +3897,28 @@
 "needs_xref": true
 },
 {
+"date": "2027-05-29",
+"artist": "NEE",
+"title": null,
+"venue": "鹿児島 SRホール",
+"city": "鹿児島",
+"pref": "鹿児島",
+"region": "九州・沖縄",
+"code": "KOJ",
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2447",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964374846b1375ecec64b.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
 "date": "2027-05-30",
 "artist": "PSYCHIC FEVER",
 "title": null,
@@ -3583,6 +3957,28 @@
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17818332196a349e0380291.jpg",
+"sources": [
+"キョードー西日本"
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-30",
+"artist": "NEE",
+"title": null,
+"venue": "LAZARUS",
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": "16:30",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2447",
+"tickets": [],
+"official": null,
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964374846b1375ecec64b.jpg",
 "sources": [
 "キョードー西日本"
 ],

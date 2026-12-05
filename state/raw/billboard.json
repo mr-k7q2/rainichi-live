@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-05T06:50:24+09:00",
+"fetched_at": "2026-12-06T05:48:44+09:00",
 "events": [
 {
 "date": "2026-12-12",
@@ -1407,33 +1407,6 @@
 "needs_xref": true
 },
 {
-"date": "2026-12-04",
-"artist": "Do As Infinity Billboard Live Tour 2026",
-"title": null,
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21677/top/top_ev-21677_1_1788520089.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
 "date": "2026-12-05",
 "artist": "Speed Music Night with H ZETTRIO 2026",
 "title": null,
@@ -1918,6 +1891,33 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
+},
+{
+"date": "2027-02-28",
+"artist": "Speed Music Night with H ZETTRIO 2027-Spring-",
+"title": null,
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "14:30",
+"start": "15:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21849&date=2027-02-28",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21849&date=2027-02-28"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21849/top/top_ev-21849_1_1795584850.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
 },
 {
 "date": "2027-05-22",
