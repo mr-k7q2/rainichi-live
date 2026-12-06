@@ -1,28 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-06T05:48:44+09:00",
+"fetched_at": "2026-12-07T05:49:13+09:00",
 "events": [
-{
-"date": "2026-12-05",
-"artist": "ケルティック・クリスマス",
-"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
-"venue": "東海市芸術劇場 大ホール",
-"city": "愛知",
-"pref": "愛知",
-"region": "中部",
-"code": null,
-"open": null,
-"start": null,
-"status": null,
-"kind": "フェス",
-"url": "https://www.plankton.co.jp/xmas26/",
-"tickets": [],
-"official": null,
-"image": "https://www.plankton.co.jp/xmas26/img/flyer-tokyo.jpg",
-"sources": [
-"プランクトン"
-]
-},
 {
 "date": "2026-12-06",
 "artist": "ケルティック・クリスマス",

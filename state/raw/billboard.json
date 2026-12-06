@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-06T05:48:44+09:00",
+"fetched_at": "2026-12-07T05:49:13+09:00",
 "events": [
 {
 "date": "2026-12-12",
@@ -24,33 +24,6 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21752/top/top_ev-21752_1_1792635196.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-05",
-"artist": "Jeremy Quartus (Nulbarich)",
-"title": "Self-Cover Concert \"Been a Minute\" @Billboard Live TOKYO",
-"venue": "ビルボードライブ東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21590/top/top_ev-21590_1_1796298299.jpg",
 "sources": [
 "ビルボードライブ"
 ],
@@ -759,33 +732,6 @@
 "needs_xref": true
 },
 {
-"date": "2026-12-05",
-"artist": "RHYMESTER AND THE BOOM BAPS \"King of Stage at Billboard Live OSAKA 2026\"",
-"title": null,
-"venue": "ビルボードライブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "15:30",
-"start": "16:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21694&date=2026-12-05",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21694&date=2026-12-05"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21694/top/top_ev-21694_1_1789614269.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
 "date": "2026-12-09",
 "artist": "Che'Nelle Billboard Live Tour 2026",
 "title": null,
@@ -1401,33 +1347,6 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21865/top/top_ev-21865_1_1795597460.png",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-05",
-"artist": "Speed Music Night with H ZETTRIO 2026",
-"title": null,
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "14:30",
-"start": "15:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21119&date=2026-12-05",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21119&date=2026-12-05"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21119/top/top_ev-21113_1_1764726710.jpg",
 "sources": [
 "ビルボードライブ"
 ],
