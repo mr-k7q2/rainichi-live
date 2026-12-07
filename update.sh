@@ -22,4 +22,15 @@ if git diff --cached --quiet; then
   exit 0
 fi
 git -c user.name="rainichi-live-bot" -c user.email="noreply@anthropic.com" commit -qm "データ更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
-for i in 1 2 3 4; do git -c push.negotiate=true push -u origin HEAD:main && break || sleep $((2**i)); done
+# 4回まで送り直す。main が先に進んでいたら（手で入れた変更など）その上に載せ直してから送る。
+# 全部失敗したら失敗として終える（以前は失敗しても「成功」で終わり、サイトが古いままでも気づけなかった）
+pushed=0
+for i in 1 2 3 4; do
+  if git -c push.negotiate=true push -u origin HEAD:main; then pushed=1; break; fi
+  sleep $((2**i))
+  git fetch -q origin main && git -c user.name="rainichi-live-bot" -c user.email="noreply@anthropic.com" rebase -q origin/main || git rebase --abort 2>/dev/null || true
+done
+if [ "$pushed" != 1 ]; then
+  echo "push に4回失敗。サイトは更新されていない" >&2
+  exit 1
+fi

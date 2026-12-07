@@ -417,6 +417,29 @@ def venue_overseas(reading, members, text, artist):
     return "xref"
 
 
+# 会場の公演名にはツアー名などが付いている（「HOLLY COLE : Swinging Christmas with Strings」）。
+# 名前の欄には出演者だけを出し、公演名は副題に回す。
+TOUR_TAIL = re.compile(r"\s+(?:(?:billboard live|japan|asia|world|farewell|anniversary)\s+)*tour(?:\s+20\d\d)?\s*$", re.I)
+
+
+def split_show_name(name):
+    """会場の公演名「HOLLY COLE : Swinging Christmas…」から、アーティスト名と公演タイトルを分ける。
+    分けられないときは (name, None)。featuring / with special guest は出演者なので残す。"""
+    n = name.strip()
+    # 「Christmas Evening with EMMET COHEN」「"Be My Valentine" An Evening of Love Songs with BRENNA WHITAKER」
+    m = re.match(r"^(?:[\"“].+?[\"”]\s*)?(?:(?:special|a)\s+)?(?:\w+\s+){0,6}?(?:evening|night|christmas)\s+(?:\w+\s+){0,4}?with\s+(.+)$", n, re.I)
+    if m and not re.search(r"[a-z]", m.group(1)):
+        return m.group(1).strip(), n
+    # 「X : 公演名」「X:公演名」「X "公演名"」「X – 公演名」「X presents 公演名」
+    m = re.match(r"^(.+?)\s*(?::|：|\s[–—-]\s|\s(?=[\"“])|\spresents\s)\s*(.+)$", n)
+    if m and len(m.group(1)) >= 2:
+        return m.group(1).strip(), n
+    m = TOUR_TAIL.search(n)
+    if m and m.start() >= 2:
+        return n[:m.start()].strip(), n
+    return n, None
+
+
 def clean_title(t):
     t = re.sub(r"<br\s*/?>", " ", t or "", flags=re.I)
     return norm(BeautifulSoup(t, "lxml").get_text(" ")) if "<" in t or "&" in t else norm(t)
@@ -477,16 +500,19 @@ def bluenote_group(reserve, host, default_venue):
         thumb = (j.get("basic_info") or {}).get("thumbnail_url")
         image = urllib.parse.urljoin(f"https://{reserve}/", thumb) if thumb else None
         venue = BN_VENUES.get(j.get("venue_id"), default_venue)
+        name, show = split_show_name(artist)
         for d in days:
             stages = d.get("stages") or []
             st0 = stages[0] if stages else {}
             o, s_ = open_start(f"open {st0.get('open_time', '')} start {st0.get('start_time', '')}")
             sold = stages and all(x.get("status") == "sold_out" for x in stages)
-            out.append(event(default_venue, date.fromisoformat(d["date_iso"]), artist, venue=venue,
-                             title=jp if jp and jp != artist else None, open_=o, start=s_,
+            out.append(event(default_venue, date.fromisoformat(d["date_iso"]), name, venue=venue,
+                             title=show or (jp if jp and jp != artist else None), open_=o, start=s_,
                              status="SOLD OUT" if sold else None, url=url or f"{base}exec/{i}",
                              tickets=[{"label": "予約", "url": f"{base}exec/{i}"}], image=image))
             out[-1]["needs_xref"] = verdict == "xref"
+            if show and jp:
+                out[-1]["artist_kana"] = jp  # カタカナの読みでも検索できるように
     return out
 
 
@@ -559,12 +585,15 @@ def billboard():
         for d in dates:
             dd = date.fromisoformat(d)
             o, s_ = times.get((dd.month, dd.day), (None, None))
-            out.append(event("ビルボードライブ", dd, info["name"], venue=BB_VENUES[city],
-                             title=info["sub"] or None, open_=o, start=s_, status=status_of(info["sub"]),
+            name, show = split_show_name(info["name"])
+            out.append(event("ビルボードライブ", dd, name, venue=BB_VENUES[city],
+                             title=show or info["sub"] or None, open_=o, start=s_, status=status_of(info["sub"]),
                              url=f"{base}/{city}/show?event_id={ev}&date={d}",
                              tickets=[{"label": "予約", "url": f"{base}/{city}/show?event_id={ev}&date={d}"}],
                              image=info["image"]))
             out[-1]["needs_xref"] = verdict == "xref"
+            if show and info["sub"]:
+                out[-1]["artist_kana"] = info["sub"]
     return out
 
 
@@ -661,6 +690,17 @@ def manual():
     return out
 
 
+def manual_received():
+    """手動エントリを受け取った最後の日（manual/*.json の received）。画面の「取得」欄にはこれを出す。"""
+    days = []
+    for fn in glob.glob(os.path.join(MANUAL_DIR, "*.json")):
+        with open(fn, encoding="utf-8") as f:
+            r = json.load(f).get("received")
+        if r:
+            days.append(r)
+    return max(days) if days else None
+
+
 SOURCES = [
     {"id": "creativeman", "name": "クリエイティブマン", "url": "https://www.creativeman.co.jp/event/", "fn": creativeman},
     {"id": "smash", "name": "スマッシュ", "url": "https://smash-jpn.com/calendar/", "fn": smash},
@@ -671,5 +711,6 @@ SOURCES = [
     {"id": "cotton-club", "name": "コットンクラブ", "url": "https://www.cottonclubjapan.co.jp/jp/schedule/", "fn": cotton_club},
     {"id": "billboard", "name": "ビルボードライブ", "url": "https://www.billboard-live.com/", "fn": billboard},
     {"id": "livenation-hip", "name": "ライブ・ネイション H.I.P.", "url": "https://www.livenationhip.co.jp/event/allevents", "fn": livenation_hip},
-    {"id": "manual", "name": "手動エントリ（ウドー・ビートインク・キョードー大阪）", "url": None, "fn": manual},
+    {"id": "manual", "name": "手動エントリ（ウドー・ビートインク・キョードー大阪）", "url": None, "fn": manual,
+     "received": manual_received},
 ]

@@ -16,10 +16,10 @@ from concurrent.futures import TimeoutError as FutureTimeout
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import key  # noqa: E402
+from common import JA_CHARS, key  # noqa: E402
 from sources import SOURCES  # noqa: E402
 from thumbs import attach  # noqa: E402
-from rules import box_of, forced  # noqa: E402
+from rules import box_of, forced, venue_alias  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "docs", "data")
@@ -35,6 +35,7 @@ def load(path, default):
         return default
 
 
+DROP_MIN, DROP_RATIO = 10, 0.5  # 前回10件以上あった情報源が半分未満になったら、取得の失敗とみなす
 SOURCE_DEADLINE = 9 * 60  # 取得に使う時間の上限（画像は thumbs.BUDGET_SEC で別に4分。全体を15分に収める）
 TIMED_OUT = False
 
@@ -83,17 +84,28 @@ def run_sources(only=None):
                 prev_n = len(prev["events"]) if prev else 0
                 if len(evs) == 0 and prev_n >= 5:
                     raise RuntimeError(f"0件になった（前回 {prev_n} 件）。サイトの作りが変わった可能性")
+                # 公演ページが何件も読めなかったときなど、一部だけ取れた結果で前回分を上書きしない。
+                # 比べるのは前回分のうちまだ過ぎていない公演（日が過ぎて減った分は数えない）
+                today = datetime.now(JST).date().isoformat()
+                prev_live = sum(1 for e in (prev["events"] if prev else []) if str(e.get("date", "")) >= today)
+                if prev_live >= DROP_MIN and len(evs) < prev_live * DROP_RATIO:
+                    raise RuntimeError(f"{len(evs)}件に急に減った（前回のうちこれからの公演 {prev_live} 件）。"
+                                       "一部しか取れなかった可能性")
                 now = datetime.now(JST).isoformat(timespec="seconds")
                 with open(raw_path, "w", encoding="utf-8") as f:
                     json.dump({"ok": True, "fetched_at": now, "events": evs}, f, ensure_ascii=False, indent=0)
                 st.update(ok=True, count=len(evs), fetched_at=now, seconds=secs)
+                if src.get("received"):
+                    # 人が渡したデータ（手動エントリ）は、毎朝読み直しても中身は受け取った日のまま
+                    got = src["received"]()
+                    st.update(fetched_at=got, note=f"{got[5:7].lstrip('0')}/{got[8:10].lstrip('0')} に受け取った分（自動では確かめていない）" if got else None)
             except Exception as e:  # noqa: BLE001
                 traceback.print_exception(e)
                 evs = prev["events"] if prev else []
                 st.update(ok=False, count=len(evs), fetched_at=prev.get("fetched_at") if prev else None,
                           error=str(e)[:300], note="取得に失敗。前回分を表示中" if evs else "取得に失敗")
         print(f"{'OK ' if st['ok'] else 'NG '} {sid:14s} {st['count']:4d}件 {st.get('error', '')}", flush=True)
-        events += evs
+        events += [dict(e, _src=sid) for e in evs]
         if not st["ok"] and prev is None:
             continue  # 一度も取れていない情報源（許可待ちのサイトなど）は一覧に出さない
         status.append(st)
@@ -134,7 +146,21 @@ def same(a, b):
     if a.get("city") and b.get("city") and a["city"] != b["city"]:
         return False
     ka, kb = key(a["artist"]), key(b["artist"])
-    return len(ka) >= 3 and len(kb) >= 3 and (ka in kb or kb in ka)
+    if len(ka) >= 3 and len(kb) >= 3 and (ka in kb or kb in ka):
+        return True
+    return same_by_venue(a, b)
+
+
+def same_by_venue(a, b):
+    """「ブルーノ・マーズ」と「Bruno Mars」のように、片方がカタカナ・片方が英字で書かれた同じ公演。
+    名前では比べられないので、同じ日・同じ会場で、書き方（かな／英字）が違う単独公演ならまとめる。
+    フェスは同じ会場に別のアーティストが出るので対象外。"""
+    if a["date"] != b["date"] or "フェス" in (a.get("kind"), b.get("kind")):
+        return False
+    va, vb = key(a.get("venue") or ""), key(b.get("venue") or "")
+    if len(va) < 3 or va != vb:
+        return False
+    return bool(JA_CHARS.search(a["artist"])) != bool(JA_CHARS.search(b["artist"]))
 
 
 def merge(events):
@@ -142,6 +168,13 @@ def merge(events):
     for e in events:
         for m in out:
             if same(m, e):
+                if JA_CHARS.search(m["artist"]) and not JA_CHARS.search(e["artist"]):
+                    # 名前は英字の表記にそろえ（同じアーティストのほかの公演と同じ名前にする）、カタカナは検索用に残す
+                    m["artist_kana"], m["artist"] = m["artist"], e["artist"]
+                elif JA_CHARS.search(e["artist"]) and not JA_CHARS.search(m["artist"]) and not m.get("artist_kana"):
+                    m["artist_kana"] = e["artist"]
+                if e.get("_src") and e["_src"] not in m["_srcs"]:
+                    m["_srcs"].append(e["_src"])
                 for f in ("venue", "city", "pref", "region", "code", "open", "start", "title", "official", "image"):
                     if not m.get(f) and e.get(f):
                         m[f] = e[f]
@@ -158,11 +191,27 @@ def merge(events):
                     m["kind"] = "フェス"
                 break
         else:
-            e = dict(e, tickets=list(e["tickets"]), sources=list(e["sources"]))
+            e = dict(e, tickets=list(e["tickets"]), sources=list(e["sources"]), _srcs=[e["_src"]] if e.get("_src") else [])
             e["links"] = [{"label": e["sources"][0], "url": e["url"]}] if e.get("url") else []
             out.append(e)
     out.sort(key=lambda e: (e["date"], e["start"] or e["open"] or "99:99", key(e["artist"])))
     return out
+
+
+def unify_venues(events):
+    """同じ会場の書き方をそろえる。人が決めた別名（rules.VENUE_ALIAS）→ 空白・記号だけ違う書き方は、いちばん多い書き方に。"""
+    for e in events:
+        if e.get("venue"):
+            e["venue"] = venue_alias(e["venue"])
+    spell = {}
+    for e in events:
+        if e.get("venue"):
+            c = spell.setdefault(key(e["venue"]), {})
+            c[e["venue"]] = c.get(e["venue"], 0) + 1
+    for e in events:
+        if e.get("venue"):
+            c = spell[key(e["venue"])]
+            e["venue"] = max(c, key=lambda v: (c[v], v))
 
 
 def main():
@@ -176,8 +225,16 @@ def main():
     events = [e for e in events if e["date"] >= today and e.get("artist")]
     events = cross_check(events)
     merged = merge(drop_shared_images(events))
+    unify_venues(merged)
+    # 情報源の表の「掲載」は、実際にページに載った公演の数（判定で落とした分や、前回分の過ぎた公演は数えない）
+    shown = {}
     for e in merged:
+        for sid in e.pop("_srcs", []):
+            shown[sid] = shown.get(sid, 0) + 1
+        e.pop("_src", None)
         e["box"] = box_of(e.get("venue"))
+    for st in status:
+        st["count"] = shown.get(st["id"], 0)
     attach(merged)
     os.makedirs(DATA, exist_ok=True)
     out = {"generated_at": datetime.now(JST).isoformat(timespec="seconds"), "sources": status, "events": merged}

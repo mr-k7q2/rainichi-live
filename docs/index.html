@@ -164,7 +164,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     <h2 id="aboutTitle">情報の取得元</h2>
     <div>
       <p>各プロモーターと会場の公式サイトに公開されている公演情報を、毎朝自動で集めています。「大手」「ジャズクラブ」「ナイトクラブ」の分け方は、ジャンルではなく会場で決めています。日程や時刻は変わることがあるので、行く前に必ず公式ページで確かめてください。</p>
-      <table class="srcs"><thead><tr><th>情報源</th><th class="n">件数</th><th class="hide-sm">取得</th></tr></thead><tbody id="srcBody"></tbody></table>
+      <table class="srcs"><thead><tr><th>情報源</th><th class="n">掲載</th><th class="hide-sm">取得</th></tr></thead><tbody id="srcBody"></tbody></table>
     </div>
   </section>
   <footer>来日公演まとめ　毎朝6時ごろ更新</footer>
@@ -274,7 +274,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   function subtitle(e) {
     let t = String(e.title || "").trim();
     if (!t) return "";
-    if (t.toLowerCase().startsWith(String(e.artist).toLowerCase())) t = t.slice(e.artist.length).trim();
+    if (t.toLowerCase().startsWith(String(e.artist).toLowerCase())) t = t.slice(e.artist.length).replace(/^[\s:：–—-]+/, "").trim();
     return fold(t) === fold(e.artist) ? "" : t;
   }
 
@@ -312,7 +312,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     const artists = new Set(list.map((e) => fold(e.artist)));
     const on = st.region || st.city || st.q || st.box;
     $("result").innerHTML = on ? `<b class="num">${list.length}</b>公演　<b class="num">${artists.size}</b>組が該当<button class="clear" id="clear" type="button">条件をクリア</button>` : "";
-    if (on) $("clear").addEventListener("click", () => { Object.assign(st, { region: "", city: "", q: "", box: "" }); $("q").value = ""; update(); });
+    if (on) $("clear").addEventListener("click", () => { Object.assign(st, { region: "", city: "", q: "", box: "", week: "" }); $("q").value = ""; update(); });
     const el = $("list");
     if (animate) { el.classList.remove("swap"); void el.offsetWidth; el.classList.add("swap"); }
     if (!list.length) {
@@ -344,12 +344,16 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
   }
 
   function sources() {
-    $("srcBody").innerHTML = data.sources.map((s) => `<tr><td class="${s.ok ? "ok" : "ng"}">${safe(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}${s.ok ? "" : `<small>${esc(s.note || "取得に失敗")}</small>`}</td><td class="n">${s.count}</td><td class="hide-sm">${esc((s.fetched_at || "").slice(5, 16).replace("T", " "))}</td></tr>`).join("");
+    $("srcBody").innerHTML = data.sources.map((s) => `<tr><td class="${s.ok ? "ok" : "ng"}">${safe(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}${s.ok ? (s.note ? `<small>${esc(s.note)}</small>` : "") : `<small>${esc(s.note || "取得に失敗")}</small>`}</td><td class="n">${s.count}</td><td class="hide-sm">${esc((s.fetched_at || "").slice(5, 16).replace("T", " "))}</td></tr>`).join("");
   }
 
   $("q").value = st.q;
   let timer;
-  $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { st.q = $("q").value; store.set("filters", st); shown = PAGE; render(true); }, 150); });
+  $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => {
+    st.q = $("q").value;
+    if (st.q.trim()) st.week = "";  // 名前で探すときは全部の週から探す（選んでいた週の中だけを探すと見つからない）
+    update();  // 週・会場の種類のタブの件数も検索に合わせて数え直す
+  }, 150); });
   $("city").addEventListener("change", () => { st.city = $("city").value; update(); });
   $("more").addEventListener("click", () => { shown += PAGE; render(false); });
 
