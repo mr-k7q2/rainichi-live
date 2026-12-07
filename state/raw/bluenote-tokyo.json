@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-07T05:49:13+09:00",
+"fetched_at": "2026-12-08T05:49:30+09:00",
 "events": [
-{
-"date": "2026-12-06",
-"artist": "LEE RITENOUR",
-"title": "リー・リトナー",
-"venue": "ブルーノート東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "15:30",
-"start": "16:30",
-"status": "SOLD OUT",
-"kind": "単独",
-"url": "https://www.bluenote.co.jp/jp/artists/lee-ritenour/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4021"
-}
-],
-"official": null,
-"image": "https://reserve.bluenote.co.jp/reserve/img/event/4021.jpg",
-"sources": [
-"ブルーノート東京"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-07",
 "artist": "LEE RITENOUR",
@@ -40,7 +13,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/lee-ritenour/",
 "tickets": [
@@ -364,7 +337,7 @@
 "code": "TYO",
 "open": "16:30",
 "start": "18:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
 "tickets": [
@@ -661,7 +634,7 @@
 "code": "TYO",
 "open": "15:30",
 "start": "16:30",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/incognito/",
 "tickets": [

@@ -1,33 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-07T05:49:13+09:00",
+"fetched_at": "2026-12-08T05:49:30+09:00",
 "events": [
-{
-"date": "2026-11-07",
-"artist": "NMIXX",
-"title": "NMIXX JAPAN DEBUT SHOWCASE “N=MIXX”",
-"venue": "国立代々木競技場 第一体育館",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": null,
-"start": null,
-"status": null,
-"kind": "単独",
-"url": "https://tickets.kyodotokyo.com/nmixx26",
-"tickets": [
-{
-"label": "キョードー東京",
-"url": "https://tickets.kyodotokyo.com/nmixx26"
-}
-],
-"official": null,
-"image": "https://kyodotokyo.com/assets_c/2026/04/1354ac6df4579739e50f9fa5c9b38f36a1253a04-thumb-1200x1200-4617.png",
-"sources": [
-"キョードー東京"
-]
-},
 {
 "date": "2026-11-11",
 "artist": "CHANYEOL",

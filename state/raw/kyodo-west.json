@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-07T05:49:13+09:00",
+"fetched_at": "2026-12-08T05:49:30+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -235,7 +235,7 @@
 "start": "15:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2778",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17882420276a96686b37ec4.jpg",
@@ -257,7 +257,7 @@
 "start": "19:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2778",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17882420276a96686b37ec4.jpg",
@@ -3714,7 +3714,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2522",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964521256b13af1d21b15.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17966056506b1606d259521.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -3736,7 +3736,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2522",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964521256b13af1d21b15.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17966056506b1606d259521.jpg",
 "sources": [
 "キョードー西日本"
 ],
