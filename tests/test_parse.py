@@ -216,3 +216,48 @@ def test_rules_override_and_boxes():
     assert box_of("Club METRO") == "ナイトクラブ"
     assert box_of("渋谷CLUB QUATTRO") == "大手" and box_of("Zepp Haneda(TOKYO)") == "大手" and box_of(None) == "大手"
     assert box_of("EVENT SPACE") == "大手"
+
+
+def test_merge_kana_and_latin_name_at_same_venue():
+    a = dict(ev("キョードー西日本", "2027-01-23", "ブルーノ・マーズ", "福岡"), venue="みずほPayPayドーム福岡")
+    b = dict(ev("H.I.P.", "2027-01-23", "Bruno Mars", "福岡"), venue="みずほPayPayドーム福岡")
+    c = dict(ev("H.I.P.", "2027-01-23", "Other Band", "福岡"), venue="別の会場")
+    out = merge([a, b, c])
+    assert len(out) == 2
+    bm = next(e for e in out if e["venue"] == "みずほPayPayドーム福岡")
+    assert bm["artist"] == "Bruno Mars" and bm["artist_kana"] == "ブルーノ・マーズ"
+    assert bm["sources"] == ["キョードー西日本", "H.I.P."]
+    # フェスは同じ会場に別のアーティストが出るのでまとめない
+    f1 = dict(ev("A", "2027-03-01", "サマー・バンド", "東京"), venue="幕張メッセ", kind="フェス")
+    f2 = dict(ev("B", "2027-03-01", "Winter Band", "東京"), venue="幕張メッセ")
+    assert len(merge([f1, f2])) == 2
+
+
+def test_split_show_name():
+    from sources import split_show_name
+    assert split_show_name("HOLLY COLE : Swinging Christmas with Strings")[0] == "HOLLY COLE"
+    assert split_show_name("TANK AND THE BANGAS:The Last Balloon Tour")[0] == "TANK AND THE BANGAS"
+    assert split_show_name("Che'Nelle Billboard Live Tour 2026")[0] == "Che'Nelle"
+    assert split_show_name('NATHAN EAST "Ultimate Songbook Tour"')[0] == "NATHAN EAST"
+    assert split_show_name("Christmas Evening with EMMET COHEN")[0] == "EMMET COHEN"
+    assert split_show_name("JOSE JAMES presents Facing East")[0] == "JOSE JAMES"
+    assert split_show_name("THREE VISITORS featuring EDWARD SIMON") == ("THREE VISITORS featuring EDWARD SIMON", None)
+    assert split_show_name("Gregory Porter") == ("Gregory Porter", None)
+
+
+def test_unify_venues():
+    from build import unify_venues
+    evs = [{"venue": "代官山UNIT"}, {"venue": "代官山UNIT"}, {"venue": "代官山 UNIT"}, {"venue": "SGC HALL ARIAKE"}]
+    unify_venues(evs)
+    assert [e["venue"] for e in evs] == ["代官山UNIT"] * 3 + ["SGCホール有明"]
+
+
+def test_partial_fetch_keeps_previous(monkeypatch, tmp_path):
+    import json
+    import build
+    monkeypatch.setattr(build, "RAW", str(tmp_path))
+    prev = [{"date": "2099-01-%02d" % (i + 1), "artist": f"A{i}"} for i in range(20)]
+    (tmp_path / "x.json").write_text(json.dumps({"ok": True, "fetched_at": "t", "events": prev}))
+    monkeypatch.setattr(build, "SOURCES", [{"id": "x", "name": "X", "url": None, "fn": lambda: prev[:5]}])
+    events, status = build.run_sources()
+    assert not status[0]["ok"] and len(events) == 20 and "急に減った" in status[0]["error"]

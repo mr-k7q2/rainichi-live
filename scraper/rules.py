@@ -71,3 +71,17 @@ def box_of(venue):
     if v in NIGHT_CLUBS_EXACT or any(k in v for k in NIGHT_CLUBS):
         return NIGHT
     return MAJOR
+
+
+# ---------------------------------------------------------------- 会場名の書き方
+# 情報源によって英字・日本語で書き分けられている同じ会場。右の書き方にそろえる（空白・記号だけの違いは build.py で自動）
+VENUE_ALIAS = {
+    "sgchallariake": "SGCホール有明",
+    "umedaclubquattro": "梅田 CLUB QUATTRO",
+    "nagoyaclubquattro": "名古屋CLUB QUATTRO",
+    "diamondhallダイアモンドホール": "DIAMOND HALL",
+}
+
+
+def venue_alias(venue):
+    return VENUE_ALIAS.get(_key(venue), venue)
