@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-08T05:49:30+09:00",
+"fetched_at": "2026-12-09T05:48:53+09:00",
 "events": [
 {
 "date": "2026-12-12",
@@ -732,6 +732,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-04-10",
+"artist": "luv Billboard Live Tour 2027",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21887&date=2027-04-10",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21887&date=2027-04-10"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21887/top/top_ev-21887_1_1796697569.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
 "date": "2026-12-09",
 "artist": "Che'Nelle Billboard Live Tour 2026",
 "title": null,
@@ -1347,6 +1374,33 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21865/top/top_ev-21865_1_1795597460.png",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-17",
+"artist": "luv Billboard Live Tour 2027",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21888&date=2027-04-17",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21888&date=2027-04-17"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21888/top/top_ev-21887_1_1796697569.jpg",
 "sources": [
 "ビルボードライブ"
 ],
