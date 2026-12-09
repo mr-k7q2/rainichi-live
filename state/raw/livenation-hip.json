@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-09T05:48:53+09:00",
+"fetched_at": "2026-12-10T05:48:27+09:00",
 "events": [
 {
 "date": "2026-12-09",
@@ -41,87 +41,6 @@
 "tickets": [],
 "official": null,
 "image": "https://networksites.livenationinternational.com/networksites/vpehyj2b/ln_1920x1080_web.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-09",
-"artist": "NOISEMAKER",
-"title": "NOISEMANIA 2026〜THE THROWBACK TOUR〜",
-"venue": "Yogibo META VALLEY",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "18:30",
-"start": "19:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/noisemaker-tickets-ae1689604",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://noise-maker.net/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/l/s/t/6aaf943f-bee2-4be7-a358-3580e0b18e1c.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-09",
-"artist": "coldrain",
-"title": "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026",
-"venue": "豊洲PIT",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "18:00",
-"start": "19:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/coldrain-tickets-ae483288",
-"tickets": [
-{
-"label": "チケットぴあ",
-"url": "https://coldrain.jp/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/m/r/e/afd4adf6-754e-4d53-b8de-74c697b60500.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-09",
-"artist": "U&pia",
-"title": "U&pia 4th ワンマンライブ-Garden of Eden-",
-"venue": "東京国際フォーラム ホールA",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:30",
-"start": "18:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/uandpia-tickets-ae1692179",
-"tickets": [
-{
-"label": "チケットぴあ",
-"url": "https://w.pia.jp/t/uandpia-2026/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/g/w/e/a2a098d6-9906-48b4-a4dc-0ba39e0a0dfe.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -3202,33 +3121,6 @@
 },
 {
 "date": "2027-05-23",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "GLION ARENA KOBE",
-"city": "神戸",
-"pref": "兵庫",
-"region": "近畿",
-"code": "UKB",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-05-23",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "大分DRUM Be-0",
@@ -3257,6 +3149,33 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-23",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],

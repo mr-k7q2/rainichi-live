@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-09T05:48:53+09:00",
+"fetched_at": "2026-12-10T05:48:27+09:00",
 "events": [
 {
 "date": "2026-12-13",
@@ -13,7 +13,7 @@
 "code": "TYO",
 "open": "15:30",
 "start": "16:30",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/three-visitors-261213/",
 "tickets": [
@@ -676,6 +676,33 @@
 "コットンクラブ"
 ],
 "needs_xref": false
+},
+{
+"date": "2027-03-18",
+"artist": "LIVE@マキタスポーツ 〜マキタスポーツ×ナイツ〜",
+"title": "MAKITA SPORTS × KNIGHTS",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/makitasports-270318/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5809"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5809.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": true
 }
 ]
 }
