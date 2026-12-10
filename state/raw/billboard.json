@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-10T05:48:27+09:00",
+"fetched_at": "2026-12-11T05:48:53+09:00",
 "events": [
 {
 "date": "2026-12-12",
@@ -24,33 +24,6 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21752/top/top_ev-21752_1_1792635196.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-09",
-"artist": "ISSA",
-"title": "Premium Live at Billboard Live 2026",
-"venue": "ビルボードライブ東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21727/top/top_ev-21727_1_1790735619.jpg",
 "sources": [
 "ビルボードライブ"
 ],
@@ -730,33 +703,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": true
-},
-{
-"date": "2026-12-09",
-"artist": "Che'Nelle Billboard Live Tour 2026",
-"title": null,
-"venue": "ビルボードライブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21660&date=2026-12-09",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21660&date=2026-12-09"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21660/top/top_ev-21660_1_1787556007.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": false
 },
 {
 "date": "2026-12-12",

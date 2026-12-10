@@ -1,33 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-10T05:48:27+09:00",
+"fetched_at": "2026-12-11T05:48:53+09:00",
 "events": [
-{
-"date": "2026-11-11",
-"artist": "CHANYEOL",
-"title": "CHANYEOL JAPAN TOUR 2026",
-"venue": "Zepp DiverCity(TOKYO)",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": null,
-"start": null,
-"status": null,
-"kind": "単独",
-"url": "https://tickets.kyodotokyo.com/chanyeoj2611",
-"tickets": [
-{
-"label": "キョードー東京",
-"url": "https://tickets.kyodotokyo.com/chanyeoj2611"
-}
-],
-"official": null,
-"image": "https://kyodotokyo.com/assets_c/2026/08/CHANYEOL-JAPAN-TOUR-2026-The-Route_KV_0717_fix_small-thumb-autox2000-5425.jpeg",
-"sources": [
-"キョードー東京"
-]
-},
 {
 "date": "2026-11-22",
 "artist": "Hearts2Hearts",

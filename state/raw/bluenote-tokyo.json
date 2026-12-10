@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-10T05:48:27+09:00",
+"fetched_at": "2026-12-11T05:48:53+09:00",
 "events": [
-{
-"date": "2026-12-09",
-"artist": "Rei presents \"JAM! JAM! JAM!\" 2026",
-"title": null,
-"venue": "ブルーノート東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.bluenote.co.jp/jp/artists/rei/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4029"
-}
-],
-"official": null,
-"image": "https://reserve.bluenote.co.jp/reserve/img/event/4029.jpg",
-"sources": [
-"ブルーノート東京"
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-11",
 "artist": "TANK AND THE BANGAS:The Last Balloon Tour",
@@ -1218,6 +1191,60 @@
 "needs_xref": false
 },
 {
+"date": "2027-03-02",
+"artist": "JOSCHO STEPHAN TRIO",
+"title": "ヨショ・ステファン・トリオ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/joscho-stephan/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4052"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4052.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-03",
+"artist": "JOSCHO STEPHAN TRIO",
+"title": "ヨショ・ステファン・トリオ",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/joscho-stephan/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4052"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4052.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
 "date": "2027-03-06",
 "artist": "MAYA DELILAH",
 "title": "マヤ・デライラ",
@@ -1536,6 +1563,87 @@
 ],
 "official": null,
 "image": "https://reserve.bluenote.co.jp/reserve/img/event/4037.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-24",
+"artist": "the olllam",
+"title": "ジ・オラム",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4048"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4048.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-25",
+"artist": "the olllam",
+"title": "ジ・オラム",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4048"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4048.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-26",
+"artist": "the olllam",
+"title": "ジ・オラム",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4048"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4048.jpg",
 "sources": [
 "ブルーノート東京"
 ],

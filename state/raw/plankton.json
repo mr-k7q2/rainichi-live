@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-10T05:48:27+09:00",
+"fetched_at": "2026-12-11T05:48:53+09:00",
 "events": [
 {
 "date": "2026-12-10",
@@ -58,27 +58,6 @@
 "status": null,
 "kind": "フェス",
 "url": "https://www.plankton.co.jp/xmas26/",
-"tickets": [],
-"official": null,
-"image": "https://www.plankton.co.jp/xmas26/img/flyer-tokyo.jpg",
-"sources": [
-"プランクトン"
-]
-},
-{
-"date": "2026-12-09",
-"artist": "ケルティック・クリスマス presents",
-"title": null,
-"venue": "すみだトリフォニーホール 大ホール",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": null,
-"start": null,
-"status": null,
-"kind": "単独",
-"url": "https://www.plankton.co.jp/xmas26/#special",
 "tickets": [],
 "official": null,
 "image": "https://www.plankton.co.jp/xmas26/img/flyer-tokyo.jpg",
