@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-11T05:48:53+09:00",
+"fetched_at": "2026-12-12T05:49:33+09:00",
 "events": [
 {
 "date": "2026-12-11",
@@ -148,7 +148,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/holly-cole/",
 "tickets": [

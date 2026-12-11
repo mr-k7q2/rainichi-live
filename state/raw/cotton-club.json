@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-11T05:48:53+09:00",
+"fetched_at": "2026-12-12T05:49:33+09:00",
 "events": [
 {
 "date": "2026-12-13",
@@ -13,7 +13,7 @@
 "code": "TYO",
 "open": "15:30",
 "start": "16:30",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/three-visitors-261213/",
 "tickets": [

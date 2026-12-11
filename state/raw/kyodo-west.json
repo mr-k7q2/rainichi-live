@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-11T05:48:53+09:00",
+"fetched_at": "2026-12-12T05:49:33+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -323,7 +323,7 @@
 "start": "18:00",
 "status": null,
 "kind": "単独",
-"url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
+"url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
 "image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
@@ -409,7 +409,7 @@
 "code": "FUK",
 "open": "17:00",
 "start": "18:00",
-"status": null,
+"status": "公演延期",
 "kind": "単独",
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=117",
 "tickets": [],
@@ -431,7 +431,7 @@
 "code": "FUK",
 "open": "17:00",
 "start": "18:00",
-"status": null,
+"status": "公演延期",
 "kind": "単独",
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=117",
 "tickets": [],

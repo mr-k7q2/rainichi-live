@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-11T05:48:53+09:00",
+"fetched_at": "2026-12-12T05:49:33+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -2258,7 +2258,20 @@
 "status": null,
 "kind": "単独",
 "url": "https://www.creativeman.co.jp/event/the-halo-effect_2027/",
-"tickets": [],
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thehaloeffect/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/the-halo-effect/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thehaloeffect/"
+}
+],
 "official": null,
 "image": "https://www.creativeman.co.jp/wp-content/uploads/2026/11/1300-14.jpg",
 "sources": [
@@ -2279,7 +2292,20 @@
 "status": null,
 "kind": "単独",
 "url": "https://www.creativeman.co.jp/event/the-halo-effect_2027/",
-"tickets": [],
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/thehaloeffect/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/the-halo-effect/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/thehaloeffect/"
+}
+],
 "official": null,
 "image": "https://www.creativeman.co.jp/wp-content/uploads/2026/11/1300-14.jpg",
 "sources": [

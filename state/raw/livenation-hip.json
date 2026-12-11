@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-11T05:48:53+09:00",
+"fetched_at": "2026-12-12T05:49:33+09:00",
 "events": [
 {
 "date": "2026-12-12",
@@ -355,7 +355,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -382,7 +382,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -517,7 +517,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -544,7 +544,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -679,7 +679,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -706,7 +706,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -840,7 +840,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -867,7 +867,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -921,7 +921,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -948,7 +948,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -1029,7 +1029,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -1056,7 +1056,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/txbbekpu/bmbanner1.jpg",
+"image": "https://networksites.livenationinternational.com/networksites/02hoz1xi/bm27_web_new-logo.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -1603,6 +1603,41 @@
 },
 {
 "date": "2027-02-27",
+"artist": "nyamura",
+"title": "mine",
+"venue": "Zepp Shinjuku",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:00",
+"start": "17:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/nyamura-tickets-ae1731704",
+"tickets": [
+{
+"label": "イープラス",
+"url": "https://eplus.jp/nyamura/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/nyamura/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/nyamura/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/b/a/c/d4021a9d-d56a-4e96-a3ac-ac1fa3045446.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-02-27",
 "artist": "Creepy Nuts",
 "title": "Creepy Nuts ONEMAN TOUR 2027",
 "venue": "ゼビオアリーナ仙台",
@@ -1735,33 +1770,6 @@
 },
 {
 "date": "2027-03-06",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "マリンメッセ福岡 A館",
-"city": "福岡",
-"pref": "福岡",
-"region": "九州・沖縄",
-"code": "FUK",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-03-06",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "WstudioRED",
@@ -1790,6 +1798,33 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-06",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "マリンメッセ福岡 A館",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -2433,33 +2468,6 @@
 },
 {
 "date": "2027-04-17",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "真駒内セキスイハイムアイスアリーナ",
-"city": "北海道",
-"pref": "北海道",
-"region": "北海道・東北",
-"code": null,
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-04-17",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "秋田Club SWINDLE",
@@ -2488,6 +2496,33 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-17",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "真駒内セキスイハイムアイスアリーナ",
+"city": "北海道",
+"pref": "北海道",
+"region": "北海道・東北",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -3085,6 +3120,33 @@
 },
 {
 "date": "2027-05-23",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-23",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "大分DRUM Be-0",
@@ -3113,33 +3175,6 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-05-23",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "GLION ARENA KOBE",
-"city": "神戸",
-"pref": "兵庫",
-"region": "近畿",
-"code": "UKB",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],

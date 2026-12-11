@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-11T05:48:53+09:00",
+"fetched_at": "2026-12-12T05:49:33+09:00",
 "events": [
 {
 "date": "2026-12-12",
@@ -705,6 +705,60 @@
 "needs_xref": true
 },
 {
+"date": "2027-05-01",
+"artist": "Eric Johnson - Tones of Blue 2027 Tour",
+"title": "エリック・ジョンソン",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-01",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-01"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21867/top/top_ev-21867_1_1796185278.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-05-02",
+"artist": "Eric Johnson - Tones of Blue 2027 Tour",
+"title": "エリック・ジョンソン",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-02",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-02"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21867/top/top_ev-21867_1_1796185278.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
 "date": "2026-12-12",
 "artist": "Larry Carlton",
 "title": null,
@@ -1326,6 +1380,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-05-04",
+"artist": "Eric Johnson - Tones of Blue 2027 Tour",
+"title": "エリック・ジョンソン",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21868&date=2027-05-04",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21868&date=2027-05-04"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21868/top/top_ev-21868_1_1796185334.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
 "date": "2026-12-12",
 "artist": "s**t kingz",
 "title": "シットキングス",
@@ -1783,6 +1864,33 @@
 "ビルボードライブ"
 ],
 "needs_xref": true
+},
+{
+"date": "2027-04-29",
+"artist": "Eric Johnson - Tones of Blue 2027 Tour",
+"title": "エリック・ジョンソン",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21866&date=2027-04-29",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21866&date=2027-04-29"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21866/top/top_ev-21866_1_1796184038.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
 },
 {
 "date": "2027-05-22",
