@@ -1,28 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-12T05:49:33+09:00",
+"fetched_at": "2026-12-14T05:50:01+09:00",
 "events": [
-{
-"date": "2026-12-12",
-"artist": "ケルティック・クリスマス",
-"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
-"venue": "ハーモニーホールふくい 小ホール",
-"city": "福井",
-"pref": "福井",
-"region": "中部",
-"code": null,
-"open": null,
-"start": null,
-"status": null,
-"kind": "フェス",
-"url": "https://www.plankton.co.jp/xmas26/",
-"tickets": [],
-"official": null,
-"image": "https://www.plankton.co.jp/xmas26/img/flyer-tokyo.jpg",
-"sources": [
-"プランクトン"
-]
-},
 {
 "date": "2026-12-13",
 "artist": "ケルティック・クリスマス",

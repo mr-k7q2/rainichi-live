@@ -1,61 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-12T05:49:33+09:00",
+"fetched_at": "2026-12-14T05:50:01+09:00",
 "events": [
-{
-"date": "2026-12-12",
-"artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
-"title": null,
-"venue": "ビルボードライブ東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-12",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-12"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21752/top/top_ev-21752_1_1792635196.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
-"date": "2026-12-11",
-"artist": "BENI \"THE SHOW\" 2026",
-"title": null,
-"venue": "ビルボードライブ東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21546/top/top_ev-21544_1_1782182172.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-19",
 "artist": "The Stylistics Japan Tour 2026",
@@ -759,33 +705,6 @@
 "needs_xref": false
 },
 {
-"date": "2026-12-12",
-"artist": "Larry Carlton",
-"title": null,
-"venue": "ビルボードライブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21683&date=2026-12-12",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21683&date=2026-12-12"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21683/top/top_ev-21683_1_1788834495.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": false
-},
-{
 "date": "2026-12-13",
 "artist": "ハナレグミ faraway so close 2026",
 "title": "〜ハナレグミ with sweet thing♡ fall in Winter〜",
@@ -1405,33 +1324,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
-},
-{
-"date": "2026-12-12",
-"artist": "s**t kingz",
-"title": "シットキングス",
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21610/top/top_ev-21610_1_1784865981.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
 },
 {
 "date": "2026-12-13",

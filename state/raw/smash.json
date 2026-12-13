@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-12T05:49:33+09:00",
+"fetched_at": "2026-12-14T05:50:01+09:00",
 "events": [
 {
 "date": "2026-12-02",
@@ -81,7 +81,7 @@
 "code": "TYO",
 "open": "18:00",
 "start": "19:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://smash-jpn.com/live/?id=4728",
 "tickets": [
@@ -115,7 +115,7 @@
 "code": "TYO",
 "open": "18:00",
 "start": "19:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://smash-jpn.com/live/?id=4769",
 "tickets": [
@@ -149,7 +149,7 @@
 "code": "TYO",
 "open": "18:00",
 "start": "19:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://smash-jpn.com/live/?id=4728",
 "tickets": [
@@ -183,7 +183,7 @@
 "code": "TYO",
 "open": "18:00",
 "start": "19:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://smash-jpn.com/live/?id=4769",
 "tickets": [
