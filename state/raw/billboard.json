@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-14T05:50:01+09:00",
+"fetched_at": "2026-12-15T05:49:24+09:00",
 "events": [
 {
 "date": "2026-12-19",
@@ -435,6 +435,33 @@
 "needs_xref": false
 },
 {
+"date": "2027-02-10",
+"artist": "3House Bandset Live Tour 「Dear.」",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21891&date=2027-02-10",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21891&date=2027-02-10"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21891/top/top_ev-21891_1_1796878597.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
 "date": "2027-02-23",
 "artist": "THE BIG STAR QUINTET",
 "title": "Jody Stephens(BIG STAR), Mike Mills(R.E.M.), Jon Auer(THE POSIES), Pat Sansone(WILCO)and Chris Stamey(The dB's)",
@@ -703,33 +730,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
-},
-{
-"date": "2026-12-13",
-"artist": "ハナレグミ faraway so close 2026",
-"title": "〜ハナレグミ with sweet thing♡ fall in Winter〜",
-"venue": "ビルボードライブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "15:30",
-"start": "16:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21636&date=2026-12-13",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21636&date=2026-12-13"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21636/top/top_ev-21636_1_1785988294.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
 },
 {
 "date": "2026-12-14",
@@ -1137,6 +1137,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-02-24",
+"artist": "3House Bandset Live Tour 「Dear.」",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21892&date=2027-02-24",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21892&date=2027-02-24"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21892/top/top_ev-21892_1_1796878664.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
 "date": "2027-02-25",
 "artist": "Shurkn Pap",
 "title": "Billboard Live TOUR",
@@ -1324,33 +1351,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
-},
-{
-"date": "2026-12-13",
-"artist": "s**t kingz",
-"title": "シットキングス",
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21610/top/top_ev-21610_1_1784865981.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
 },
 {
 "date": "2026-12-14",

@@ -1,27 +1,5 @@
 {
 "ok": true,
-"fetched_at": "2026-12-14T05:50:01+09:00",
-"events": [
-{
-"date": "2026-12-13",
-"artist": "ケルティック・クリスマス",
-"title": "出演:アルタン、ソーラス(12/12福井を除く)、ダン・ステイシー、イニ・K(12/6所沢・12/13東京)",
-"venue": "すみだトリフォニーホール 大ホール",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": null,
-"start": null,
-"status": null,
-"kind": "フェス",
-"url": "https://www.plankton.co.jp/xmas26/",
-"tickets": [],
-"official": null,
-"image": "https://www.plankton.co.jp/xmas26/img/flyer-tokyo.jpg",
-"sources": [
-"プランクトン"
-]
-}
-]
+"fetched_at": "2026-12-15T05:49:24+09:00",
+"events": []
 }

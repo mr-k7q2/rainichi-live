@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-14T05:50:01+09:00",
+"fetched_at": "2026-12-15T05:49:24+09:00",
 "events": [
 {
 "date": "2026-12-16",
@@ -112,7 +112,7 @@
 }
 ],
 "official": null,
-"image": "https://networksites.livenationinternational.com/networksites/assets/images/event-placeholder.jpg",
+"image": "https://dynamicmedia.livenationinternational.com/e/h/o/e0def1ba-0e61-4508-a9b3-76cdad3c8e57.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -745,28 +745,6 @@
 },
 {
 "date": "2027-01-19",
-"artist": "Blue",
-"title": "Blue 25th Anniversary Tour",
-"venue": "Spotify O-EAST",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "18:00",
-"start": "19:00",
-"status": "公演延期",
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/blue-tickets-ae401399",
-"tickets": [],
-"official": null,
-"image": "https://networksites.livenationinternational.com/networksites/q0qejlog/main_pc-_261001143757.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-01-19",
 "artist": "Bruno Mars",
 "title": "Bruno Mars - The Romantic Tour in Japan",
 "venue": "京セラドーム大阪",
@@ -818,6 +796,28 @@
 "ライブ・ネイション H.I.P."
 ],
 "needs_xref": false
+},
+{
+"date": "2027-01-19",
+"artist": "Blue",
+"title": "Blue 25th Anniversary Tour",
+"venue": "Spotify O-EAST",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "公演延期",
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/blue-tickets-ae401399",
+"tickets": [],
+"official": null,
+"image": "https://networksites.livenationinternational.com/networksites/q0qejlog/main_pc-_261001143757.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
 },
 {
 "date": "2027-01-23",
@@ -3004,6 +3004,33 @@
 },
 {
 "date": "2027-05-22",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-22",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "LAZARUS",
@@ -3032,33 +3059,6 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-05-22",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "GLION ARENA KOBE",
-"city": "神戸",
-"pref": "兵庫",
-"region": "近畿",
-"code": "UKB",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],

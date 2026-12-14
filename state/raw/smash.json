@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-14T05:50:01+09:00",
+"fetched_at": "2026-12-15T05:49:24+09:00",
 "events": [
 {
 "date": "2026-12-02",
@@ -371,7 +371,7 @@
 }
 ],
 "official": null,
-"image": "https://cdn.fujirockfestival.com/smash/tour/LA4dhBNtyCYmqmIDRW2asYQYZRiTqRFF6HjCWnhf.jpg",
+"image": "https://cdn.fujirockfestival.com/smash/tour/ZrwZT9KIFOsUuQtvXkel9jtndYjOJIgK609plH6G.jpg",
 "sources": [
 "スマッシュ"
 ]
@@ -405,7 +405,7 @@
 }
 ],
 "official": null,
-"image": "https://cdn.fujirockfestival.com/smash/tour/LA4dhBNtyCYmqmIDRW2asYQYZRiTqRFF6HjCWnhf.jpg",
+"image": "https://cdn.fujirockfestival.com/smash/tour/ZrwZT9KIFOsUuQtvXkel9jtndYjOJIgK609plH6G.jpg",
 "sources": [
 "スマッシュ"
 ]
@@ -421,7 +421,7 @@
 "code": "TYO",
 "open": "18:00",
 "start": "18:40",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://smash-jpn.com/live/?id=4822",
 "tickets": [
@@ -439,7 +439,7 @@
 }
 ],
 "official": null,
-"image": "https://cdn.fujirockfestival.com/smash/tour/LA4dhBNtyCYmqmIDRW2asYQYZRiTqRFF6HjCWnhf.jpg",
+"image": "https://cdn.fujirockfestival.com/smash/tour/ZrwZT9KIFOsUuQtvXkel9jtndYjOJIgK609plH6G.jpg",
 "sources": [
 "スマッシュ"
 ]
