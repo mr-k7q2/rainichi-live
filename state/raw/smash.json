@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-15T05:49:24+09:00",
+"fetched_at": "2026-12-16T05:49:32+09:00",
 "events": [
 {
 "date": "2026-12-02",
@@ -581,6 +581,32 @@
 ]
 },
 {
+"date": "2027-02-02",
+"artist": "PARTY DOZEN",
+"title": null,
+"venue": "NINE SPICES",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4837",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/partydozen/"
+}
+],
+"official": null,
+"image": "https://cdn.fujirockfestival.com/smash/tour/V6AKS8AmdRZTGTRnfv5P6IAFgrmR8LpZ9crlXHqk.jpg",
+"sources": [
+"スマッシュ"
+]
+},
+{
 "date": "2027-02-03",
 "artist": "KEVIN MORBY",
 "title": null,
@@ -644,6 +670,32 @@
 ],
 "official": null,
 "image": "https://cdn.fujirockfestival.com/smash/tour/Uzf83KBwTH03qcDNWcoSjqOEzNKjequAs0ZZU20Z.jpg",
+"sources": [
+"スマッシュ"
+]
+},
+{
+"date": "2027-02-04",
+"artist": "PARTY DOZEN",
+"title": null,
+"venue": "下北沢 BASEMENTBAR",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:30",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://smash-jpn.com/live/?id=4837",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/partydozen/"
+}
+],
+"official": null,
+"image": "https://cdn.fujirockfestival.com/smash/tour/V6AKS8AmdRZTGTRnfv5P6IAFgrmR8LpZ9crlXHqk.jpg",
 "sources": [
 "スマッシュ"
 ]

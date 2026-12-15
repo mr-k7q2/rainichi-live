@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-15T05:49:24+09:00",
+"fetched_at": "2026-12-16T05:49:32+09:00",
 "events": [
 {
 "date": "2026-12-19",
@@ -271,6 +271,33 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
+},
+{
+"date": "2027-01-16",
+"artist": "OAU",
+"title": "New Acoustic New Year 2027",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21904&date=2027-01-16",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21904&date=2027-01-16"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21904/top/top_ev-21903_1_1797300905.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
 },
 {
 "date": "2027-01-17",
@@ -732,33 +759,6 @@
 "needs_xref": false
 },
 {
-"date": "2026-12-14",
-"artist": "ISSA",
-"title": "Premium Live at Billboard Live 2026",
-"venue": "ビルボードライブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-14",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-14"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21728/top/top_ev-21728_1_1790735786.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
 "date": "2026-12-15",
 "artist": "ISSA",
 "title": "Premium Live at Billboard Live 2026",
@@ -1023,6 +1023,33 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21730/top/top_ev-21730_1_1791276550.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-11",
+"artist": "OAU",
+"title": "New Acoustic New Year 2027",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21903&date=2027-01-11",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21903&date=2027-01-11"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21903/top/top_ev-21903_1_1797300905.jpg",
 "sources": [
 "ビルボードライブ"
 ],
@@ -1353,33 +1380,6 @@
 "needs_xref": false
 },
 {
-"date": "2026-12-14",
-"artist": "Che'Nelle Billboard Live Tour 2026",
-"title": null,
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21661/top/top_ev-21661_1_1787556030.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": false
-},
-{
 "date": "2026-12-16",
 "artist": "The Stylistics Japan Tour 2026",
 "title": "Billboard Live presents",
@@ -1621,6 +1621,33 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
+},
+{
+"date": "2027-02-05",
+"artist": "KEIKO LEE “As I Am”",
+"title": "with Takeshi Ohbayashi",
+"venue": "ビルボードライブ横浜",
+"city": "横浜",
+"pref": "神奈川",
+"region": "関東",
+"code": "YOK",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21905&date=2027-02-05",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21905&date=2027-02-05"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21905/top/top_ev-21905_1_1797301346.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
 },
 {
 "date": "2027-02-11",

@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-15T05:49:24+09:00",
+"fetched_at": "2026-12-16T05:49:32+09:00",
 "events": [
-{
-"date": "2026-12-14",
-"artist": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY & BRIAN BLADE",
-"title": "スリー・ヴィジターズ featuring エドワード・サイモン、スコット・コリー&ブライアン・ブレイド",
-"venue": "コットンクラブ",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/three-visitors-261213/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5748"
-}
-],
-"official": null,
-"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5748.jpg",
-"sources": [
-"コットンクラブ"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-18",
 "artist": "JASON MORAN plays DUKE ELLINGTON",
@@ -121,7 +94,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/laura-anglade-261223/",
 "tickets": [

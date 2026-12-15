@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-15T05:49:24+09:00",
+"fetched_at": "2026-12-16T05:49:32+09:00",
 "events": [
-{
-"date": "2026-12-14",
-"artist": "DOMi & JD BECK",
-"title": "ドミ&JD・ベック",
-"venue": "ブルーノート東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": "SOLD OUT",
-"kind": "単独",
-"url": "https://www.bluenote.co.jp/jp/artists/domi-jd-beck/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4022"
-}
-],
-"official": null,
-"image": "https://reserve.bluenote.co.jp/reserve/img/event/4022.jpg",
-"sources": [
-"ブルーノート東京"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-15",
 "artist": "THREE VISITORS featuring Edward Simon, Scott Colley & Brian Blade",
@@ -148,7 +121,7 @@
 "code": "TYO",
 "open": "16:30",
 "start": "18:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
 "tickets": [
