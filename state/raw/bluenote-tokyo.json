@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-16T05:49:32+09:00",
+"fetched_at": "2026-12-17T05:50:14+09:00",
 "events": [
-{
-"date": "2026-12-15",
-"artist": "THREE VISITORS featuring Edward Simon, Scott Colley & Brian Blade",
-"title": "スリー・ヴィジターズ featuring エドワード・サイモン、スコット・コリー&ブライアン・ブレイド",
-"venue": "ブルーノート東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.bluenote.co.jp/jp/artists/three-visitors/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4009"
-}
-],
-"official": null,
-"image": "https://reserve.bluenote.co.jp/reserve/img/event/4009.jpg",
-"sources": [
-"ブルーノート東京"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-21",
 "artist": "HOLLY COLE : Swinging Christmas with Strings",

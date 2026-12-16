@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-16T05:49:32+09:00",
+"fetched_at": "2026-12-17T05:50:14+09:00",
 "events": [
 {
 "date": "2026-12-18",
@@ -649,6 +649,60 @@
 "コットンクラブ"
 ],
 "needs_xref": true
+},
+{
+"date": "2027-03-22",
+"artist": "EKEP NKWELLE",
+"title": "エケップ・インクウェレ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/ekep-nkwelle-270322/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5813"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5813.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-03-23",
+"artist": "EKEP NKWELLE",
+"title": "エケップ・インクウェレ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/ekep-nkwelle-270322/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5813"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5813.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
 }
 ]
 }

@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-16T05:49:32+09:00",
+"fetched_at": "2026-12-17T05:50:14+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -282,7 +282,7 @@
 "url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -326,7 +326,7 @@
 "url": "https://www.kyodo-west.co.jp/schedule.php",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -475,7 +475,7 @@
 "code": "FUK",
 "open": "17:00",
 "start": "18:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2822",
 "tickets": [],
@@ -898,7 +898,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -920,7 +920,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -1426,7 +1426,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -2768,7 +2768,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -2812,7 +2812,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],
@@ -2856,7 +2856,7 @@
 "url": "https://www.kyodo-west.co.jp/artist_page.php?a_id=2704",
 "tickets": [],
 "official": null,
-"image": "https://www.kyodo-west.co.jp/images/artist/artist_17964403796b13813b1eae2.jpg",
+"image": "https://www.kyodo-west.co.jp/images/artist/artist_17973871006b21f35c46972.jpg",
 "sources": [
 "キョードー西日本"
 ],

@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-16T05:49:32+09:00",
+"fetched_at": "2026-12-17T05:50:14+09:00",
 "events": [
 {
 "date": "2026-12-19",
@@ -678,6 +678,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-03-27",
+"artist": "THE BAWDIES × HOT DOG EXPRESS",
+"title": "HOT DOG RECORDS 2nd Anniversary THANKS PARTY!!",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21910&date=2027-03-27",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21910&date=2027-03-27"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21910/top/top_ev-21909_1_1797406006.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
 "date": "2027-04-10",
 "artist": "luv Billboard Live Tour 2027",
 "title": null,
@@ -757,33 +784,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
-},
-{
-"date": "2026-12-15",
-"artist": "ISSA",
-"title": "Premium Live at Billboard Live 2026",
-"venue": "ビルボードライブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-15",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21728&date=2026-12-15"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21728/top/top_ev-21728_1_1790735786.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
 },
 {
 "date": "2026-12-19",
@@ -1297,6 +1297,33 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
+},
+{
+"date": "2027-03-20",
+"artist": "THE BAWDIES × HOT DOG EXPRESS",
+"title": "HOT DOG RECORDS 2nd Anniversary THANKS PARTY!!",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "14:00",
+"start": "15:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21909&date=2027-03-20",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21909&date=2027-03-20"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21909/top/top_ev-21909_1_1797406006.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
 },
 {
 "date": "2027-03-26",

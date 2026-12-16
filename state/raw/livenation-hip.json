@@ -1,42 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-16T05:49:32+09:00",
+"fetched_at": "2026-12-17T05:50:14+09:00",
 "events": [
-{
-"date": "2026-12-16",
-"artist": "ALI(ALIEN LIBERTY INTERNATIONAL)",
-"title": "JUNGLE LOVE -CHRISTMAS TIME- ALI ONEMAN SHOW",
-"venue": "LIQUIDROOM",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "18:00",
-"start": "19:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/ali-alien-liberty-international--tickets-ae1731394",
-"tickets": [
-{
-"label": "チケットぴあ",
-"url": "https://w.pia.jp/t/ali/"
-},
-{
-"label": "ローソンチケット",
-"url": "https://l-tike.com/ali/"
-},
-{
-"label": "イープラス",
-"url": "https://eplus.jp/ali/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/j/p/d/e2b9ab8b-b451-447f-b002-025f55a86ee4.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-17",
 "artist": "NOISEMAKER",
@@ -1416,6 +1381,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-02-14",
+"artist": "SE7ENTH SENSE",
+"title": "SE7ENTH SENSE 4th Concert 「七変化唱:LOVE」",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/se7enth-sense-tickets-ae1732894",
+"tickets": [
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/se7enth-sense/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/w/l/69dbb2f7-ea7d-4974-a228-2337d51be13a.jpeg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
 "date": "2027-02-18",
 "artist": "Freya Skye",
 "title": "Freya Skye - Stars Align Tour",
@@ -2192,6 +2184,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-03-31",
+"artist": "ICEx",
+"title": null,
+"venue": "Kanadevia Hall",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "13:30",
+"start": "14:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/icex-tickets-ae1648498",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://icex.jp/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/f/a/v/289700a1-3e02-4933-90f7-404ddf05dd3e.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
 "date": "2027-04-03",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
@@ -2414,33 +2433,6 @@
 },
 {
 "date": "2027-04-17",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "真駒内セキスイハイムアイスアリーナ",
-"city": "北海道",
-"pref": "北海道",
-"region": "北海道・東北",
-"code": null,
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-04-17",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "秋田Club SWINDLE",
@@ -2469,6 +2461,33 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-04-17",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "真駒内セキスイハイムアイスアリーナ",
+"city": "北海道",
+"pref": "北海道",
+"region": "北海道・東北",
+"code": null,
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
@@ -3004,33 +3023,6 @@
 },
 {
 "date": "2027-05-22",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "GLION ARENA KOBE",
-"city": "神戸",
-"pref": "兵庫",
-"region": "近畿",
-"code": "UKB",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-05-22",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "LAZARUS",
@@ -3059,6 +3051,33 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-22",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],
