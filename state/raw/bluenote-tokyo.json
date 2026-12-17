@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-17T05:50:14+09:00",
+"fetched_at": "2026-12-18T05:49:12+09:00",
 "events": [
 {
 "date": "2026-12-21",
@@ -942,6 +942,60 @@
 ],
 "official": null,
 "image": "https://reserve.bluenote.co.jp/reserve/img/event/4043.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-21",
+"artist": "RON CARTER FOURSIGHT QUARTET",
+"title": "ロン・カーター・フォーサイト・カルテット",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ron-carter/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4053"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4053.jpg",
+"sources": [
+"ブルーノート東京"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-22",
+"artist": "RON CARTER FOURSIGHT QUARTET",
+"title": "ロン・カーター・フォーサイト・カルテット",
+"venue": "ブルーノート東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.bluenote.co.jp/jp/artists/ron-carter/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4053"
+}
+],
+"official": null,
+"image": "https://reserve.bluenote.co.jp/reserve/img/event/4053.jpg",
 "sources": [
 "ブルーノート東京"
 ],

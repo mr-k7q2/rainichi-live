@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-17T05:50:14+09:00",
+"fetched_at": "2026-12-18T05:49:12+09:00",
 "events": [
-{
-"date": "2026-12-17",
-"artist": "NOISEMAKER",
-"title": "NOISEMANIA 2026〜THE THROWBACK TOUR〜",
-"venue": "水戸ライトハウス",
-"city": "茨城",
-"pref": "茨城",
-"region": "関東",
-"code": null,
-"open": "18:30",
-"start": "19:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/noisemaker-tickets-ae1689604",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://noise-maker.net/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/l/s/t/6aaf943f-bee2-4be7-a358-3580e0b18e1c.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-19",
 "artist": "JUBEE",
@@ -3023,6 +2996,33 @@
 },
 {
 "date": "2027-05-22",
+"artist": "Creepy Nuts",
+"title": "Creepy Nuts ONEMAN TOUR 2027",
+"venue": "GLION ARENA KOBE",
+"city": "神戸",
+"pref": "兵庫",
+"region": "近畿",
+"code": "UKB",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://creepynuts.com/"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-05-22",
 "artist": "yama",
 "title": "yama the meaning of life TOUR 2027",
 "venue": "LAZARUS",
@@ -3051,33 +3051,6 @@
 ],
 "official": null,
 "image": "https://dynamicmedia.livenationinternational.com/u/o/v/6b2ff8ca-d39c-431e-ac42-92abb87c7a52.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
-{
-"date": "2027-05-22",
-"artist": "Creepy Nuts",
-"title": "Creepy Nuts ONEMAN TOUR 2027",
-"venue": "GLION ARENA KOBE",
-"city": "神戸",
-"pref": "兵庫",
-"region": "近畿",
-"code": "UKB",
-"open": "17:00",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/creepy-nuts-tickets-ae1672884",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://creepynuts.com/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/u/x/257f7c75-15a5-4be6-970e-8f720bf3bbc8.jpg",
 "sources": [
 "ライブ・ネイション H.I.P."
 ],

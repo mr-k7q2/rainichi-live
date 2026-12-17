@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-17T05:50:14+09:00",
+"fetched_at": "2026-12-18T05:49:12+09:00",
 "events": [
 {
 "date": "2026-12-19",
@@ -732,6 +732,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-04-26",
+"artist": "Mai Anna",
+"title": null,
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21889&date=2027-04-26",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21889&date=2027-04-26"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21889/top/top_ev-21889_1_1796715119.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
 "date": "2027-05-01",
 "artist": "Eric Johnson - Tones of Blue 2027 Tour",
 "title": "エリック・ジョンソン",
@@ -1380,6 +1407,33 @@
 "needs_xref": true
 },
 {
+"date": "2027-04-28",
+"artist": "Mai Anna",
+"title": null,
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "16:30",
+"start": "17:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21890&date=2027-04-28",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21890&date=2027-04-28"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21890/top/top_ev-21890_1_1796715339.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": false
+},
+{
 "date": "2027-05-04",
 "artist": "Eric Johnson - Tones of Blue 2027 Tour",
 "title": "エリック・ジョンソン",
@@ -1401,33 +1455,6 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21868/top/top_ev-21868_1_1796185334.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": false
-},
-{
-"date": "2026-12-16",
-"artist": "The Stylistics Japan Tour 2026",
-"title": "Billboard Live presents",
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-16",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-16"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21656/top/top_ev-21656_1_1788219547.jpg",
 "sources": [
 "ビルボードライブ"
 ],
