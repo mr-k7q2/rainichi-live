@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-18T05:49:12+09:00",
+"fetched_at": "2026-12-19T05:49:04+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -1446,7 +1446,20 @@
 "status": null,
 "kind": "単独",
 "url": "https://www.creativeman.co.jp/event/underscores27/",
-"tickets": [],
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/underscores/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/underscores2027/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/underscores/"
+}
+],
 "official": null,
 "image": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
 "sources": [
@@ -1505,7 +1518,20 @@
 "status": null,
 "kind": "単独",
 "url": "https://www.creativeman.co.jp/event/underscores27/",
-"tickets": [],
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/underscores/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/underscores2027/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/underscores/"
+}
+],
 "official": null,
 "image": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
 "sources": [

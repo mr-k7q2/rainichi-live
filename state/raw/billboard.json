@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-18T05:49:12+09:00",
+"fetched_at": "2026-12-19T05:49:04+09:00",
 "events": [
 {
 "date": "2026-12-19",
@@ -1455,33 +1455,6 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21868/top/top_ev-21868_1_1796185334.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": false
-},
-{
-"date": "2026-12-17",
-"artist": "The Stylistics Japan Tour 2026",
-"title": "Billboard Live presents",
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-17",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21656&date=2026-12-17"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21656/top/top_ev-21656_1_1788219547.jpg",
 "sources": [
 "ビルボードライブ"
 ],
