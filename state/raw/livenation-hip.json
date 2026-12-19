@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-19T05:49:04+09:00",
+"fetched_at": "2026-12-20T05:47:36+09:00",
 "events": [
-{
-"date": "2026-12-19",
-"artist": "JUBEE",
-"title": "JUBEE 3rd ALBUM TOUR 2026-2027 \"SUPER RAP ROCKERS\"",
-"venue": "club NEO",
-"city": "福島",
-"pref": "福島",
-"region": "北海道・東北",
-"code": null,
-"open": "17:30",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/jubee-tickets-ae1689568",
-"tickets": [
-{
-"label": "イープラス",
-"url": "https://eplus.jp/jubee/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/e/h/o/e0def1ba-0e61-4508-a9b3-76cdad3c8e57.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-20",
 "artist": "JUBEE",
@@ -948,6 +921,33 @@
 },
 {
 "date": "2027-01-30",
+"artist": "FUKUOKA MUSIC FES.",
+"title": "FUKUOKA MUSIC FES. 2027 supported by Trunk",
+"venue": "みずほPayPayドーム福岡",
+"city": "福岡",
+"pref": "福岡",
+"region": "九州・沖縄",
+"code": "FUK",
+"open": "09:00",
+"start": "10:20",
+"status": null,
+"kind": "フェス",
+"url": "https://www.livenationhip.co.jp/all-events/fukuoka-music-fes--tickets-ae1708045",
+"tickets": [
+{
+"label": "オフィシャルサイト",
+"url": "https://fukuokamusic-fes.com/2027/index.html"
+}
+],
+"official": null,
+"image": "https://dynamicmedia.livenationinternational.com/n/g/i/96220675-c57d-43d8-8fb4-ba226fd0aad7.jpg",
+"sources": [
+"ライブ・ネイション H.I.P."
+],
+"needs_xref": true
+},
+{
+"date": "2027-01-30",
 "artist": "Maroon 5",
 "title": "Maroon 5 Asia 2027",
 "venue": "東京ドーム",
@@ -999,33 +999,6 @@
 "ライブ・ネイション H.I.P."
 ],
 "needs_xref": false
-},
-{
-"date": "2027-01-30",
-"artist": "FUKUOKA MUSIC FES.",
-"title": "FUKUOKA MUSIC FES. 2027 supported by Trunk",
-"venue": "みずほPayPayドーム福岡",
-"city": "福岡",
-"pref": "福岡",
-"region": "九州・沖縄",
-"code": "FUK",
-"open": "09:00",
-"start": "10:20",
-"status": null,
-"kind": "フェス",
-"url": "https://www.livenationhip.co.jp/all-events/fukuoka-music-fes--tickets-ae1708045",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://fukuokamusic-fes.com/2027/index.html"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/g/i/96220675-c57d-43d8-8fb4-ba226fd0aad7.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
 },
 {
 "date": "2027-02-02",

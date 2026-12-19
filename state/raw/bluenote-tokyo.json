@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-19T05:49:04+09:00",
+"fetched_at": "2026-12-20T05:47:36+09:00",
 "events": [
 {
 "date": "2026-12-21",
@@ -337,7 +337,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
 "tickets": [
