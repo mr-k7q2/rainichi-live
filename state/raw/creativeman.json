@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-20T05:47:36+09:00",
+"fetched_at": "2026-12-21T05:49:13+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -1506,40 +1506,6 @@
 },
 {
 "date": "2027-02-16",
-"artist": "underscores",
-"title": "GALLERIA ASIAN CHAPTER",
-"venue": "恵比寿 ザ・ガーデンホール",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "18:00",
-"start": "19:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.creativeman.co.jp/event/underscores27/",
-"tickets": [
-{
-"label": "e+",
-"url": "https://eplus.jp/underscores/"
-},
-{
-"label": "チケットぴあ",
-"url": "https://w.pia.jp/t/underscores2027/"
-},
-{
-"label": "ローソンチケット",
-"url": "https://l-tike.com/underscores/"
-}
-],
-"official": null,
-"image": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
-"sources": [
-"クリエイティブマン"
-]
-},
-{
-"date": "2027-02-16",
 "artist": "FATHER OF PEACE",
 "title": "THE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR JAPAN 2027",
 "venue": "代官山SPACE ODD",
@@ -1568,6 +1534,40 @@
 ],
 "official": null,
 "image": "https://www.creativeman.co.jp/wp-content/uploads/2026/11/1300-3.jpg",
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-16",
+"artist": "underscores",
+"title": "GALLERIA ASIAN CHAPTER",
+"venue": "恵比寿 ザ・ガーデンホール",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/underscores27/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/underscores/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/underscores2027/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/underscores/"
+}
+],
+"official": null,
+"image": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
 "sources": [
 "クリエイティブマン"
 ]

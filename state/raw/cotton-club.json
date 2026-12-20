@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-20T05:47:36+09:00",
+"fetched_at": "2026-12-21T05:49:13+09:00",
 "events": [
-{
-"date": "2026-12-19",
-"artist": "JASON MORAN plays DUKE ELLINGTON",
-"title": "ジェイソン・モラン plays デューク・エリントン",
-"venue": "コットンクラブ",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "15:30",
-"start": "16:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/jason-moran-261218/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5767"
-}
-],
-"official": null,
-"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5767.jpg",
-"sources": [
-"コットンクラブ"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-21",
 "artist": "COREY KING \"Change the Wind\"",
@@ -67,7 +40,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/laura-anglade-261223/",
 "tickets": [
