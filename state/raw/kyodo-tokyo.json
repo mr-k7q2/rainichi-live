@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-21T05:49:13+09:00",
+"fetched_at": "2026-12-22T05:49:10+09:00",
 "events": [
 {
 "date": "2026-11-22",
@@ -206,6 +206,32 @@
 ],
 "official": null,
 "image": "https://kyodotokyo.com/assets_c/2026/10/b81de6d08da5cd825c33d0dbf53b68a53d80ae31-thumb-2000xauto-6067.jpg",
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2027-04-24",
+"artist": "BABYMONSTER",
+"title": "2027 BABYMONSTER WORLD TOUR [(CHOOM)] ENCORE IN JAPAN",
+"venue": null,
+"city": null,
+"pref": null,
+"region": null,
+"code": null,
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/babymonster2704",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/babymonster2704"
+}
+],
+"official": null,
+"image": "https://kyodotokyo.com/assets_c/2026/09/NO%20IMAGE-thumb-1200x720-5794.jpeg",
 "sources": [
 "キョードー東京"
 ]

@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-21T05:49:13+09:00",
+"fetched_at": "2026-12-22T05:49:10+09:00",
 "events": [
 {
 "date": "2026-12-21",
@@ -786,33 +786,6 @@
 "needs_xref": false
 },
 {
-"date": "2026-12-20",
-"artist": "s**t kingz",
-"title": "シットキングス",
-"venue": "ビルボードライブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21611&date=2026-12-20",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21611&date=2026-12-20"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21611/top/top_ev-21610_1_1784865981.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
-},
-{
 "date": "2026-12-26",
 "artist": "The Stylistics Japan Tour 2026",
 "title": "Billboard Live presents",
@@ -1405,33 +1378,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
-},
-{
-"date": "2026-12-20",
-"artist": "ISSA",
-"title": "Premium Live at Billboard Live 2026",
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "15:00",
-"start": "16:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21729/top/top_ev-21729_1_1790735875.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
 },
 {
 "date": "2026-12-21",
