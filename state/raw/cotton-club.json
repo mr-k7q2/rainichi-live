@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-23T05:49:17+09:00",
+"fetched_at": "2026-12-24T05:48:48+09:00",
 "events": [
 {
 "date": "2026-12-23",
@@ -67,7 +67,7 @@
 "code": "TYO",
 "open": "16:45",
 "start": "18:00",
-"status": null,
+"status": "SOLD OUT",
 "kind": "単独",
 "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/laura-anglade-261223/",
 "tickets": [
@@ -543,6 +543,33 @@
 "needs_xref": false
 },
 {
+"date": "2027-03-13",
+"artist": "K The Next Note",
+"title": "ケイ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:30",
+"start": "16:30",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/k-270313/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5817"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5817.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": true
+},
+{
 "date": "2027-03-18",
 "artist": "LIVE@マキタスポーツ 〜マキタスポーツ×ナイツ〜",
 "title": "MAKITA SPORTS × KNIGHTS",
@@ -618,6 +645,60 @@
 ],
 "official": null,
 "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5813.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-05-20",
+"artist": "NUBIYAN TWIST",
+"title": "ヌビヤン・ツイスト",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/nubiyan-twist-270520/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5814"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5814.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-05-21",
+"artist": "NUBIYAN TWIST",
+"title": "ヌビヤン・ツイスト",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/nubiyan-twist-270520/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5814"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5814.jpg",
 "sources": [
 "コットンクラブ"
 ],

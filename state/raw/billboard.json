@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-23T05:49:17+09:00",
+"fetched_at": "2026-12-24T05:48:48+09:00",
 "events": [
-{
-"date": "2026-12-22",
-"artist": "The Stylistics Japan Tour 2026",
-"title": "Billboard Live presents",
-"venue": "ビルボードライブ東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-26",
 "artist": "s**t kingz",
@@ -1378,33 +1351,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
-},
-{
-"date": "2026-12-22",
-"artist": "PUSHIM YEAR END PREMIUM LIVE 2026",
-"title": null,
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "16:30",
-"start": "17:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21740&date=2026-12-22",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21740&date=2026-12-22"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21740/top/top_ev-21740_1_1791526166.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
 },
 {
 "date": "2026-12-25",

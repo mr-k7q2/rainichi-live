@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-23T05:49:17+09:00",
+"fetched_at": "2026-12-24T05:48:48+09:00",
 "events": [
-{
-"date": "2026-12-23",
-"artist": "ONE N' ONLY",
-"title": "Merry XmaSWAG 2026 〜メガホリ〜",
-"venue": "グランキューブ大阪",
-"city": "大阪",
-"pref": "大阪",
-"region": "近畿",
-"code": "OSA",
-"open": "11:30",
-"start": "12:30",
-"status": null,
-"kind": "単独",
-"url": "https://www.livenationhip.co.jp/all-events/one-n-only-tickets-ae1663131",
-"tickets": [
-{
-"label": "オフィシャルサイト",
-"url": "https://one-n-only.jp/"
-}
-],
-"official": null,
-"image": "https://dynamicmedia.livenationinternational.com/n/g/i/2f223a27-9aa1-4650-ae03-9c42f3bb1bc2.jpg",
-"sources": [
-"ライブ・ネイション H.I.P."
-],
-"needs_xref": true
-},
 {
 "date": "2026-12-26",
 "artist": "Survive Said The Prophet",
