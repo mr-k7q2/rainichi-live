@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-24T05:48:48+09:00",
+"fetched_at": "2026-12-25T05:49:09+09:00",
 "events": [
 {
 "date": "2026-12-26",
@@ -564,6 +564,33 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21919/top/top_ev-21919_1_1797836091.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-21",
+"artist": "VK Blanka Power Trio",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ東京",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21925&date=2027-03-21",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21925&date=2027-03-21"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21925/top/top_ev-21924_1_1797858249.jpg",
 "sources": [
 "ビルボードライブ"
 ],
@@ -1158,6 +1185,33 @@
 ],
 "official": null,
 "image": "https://www.billboard-live.com/public/event_img/ev-21825/top/top_ev-21825_1_1794469122.jpg",
+"sources": [
+"ビルボードライブ"
+],
+"needs_xref": true
+},
+{
+"date": "2027-03-07",
+"artist": "VK Blanka Power Trio",
+"title": "Billboard Live presents",
+"venue": "ビルボードライブ大阪",
+"city": "大阪",
+"pref": "大阪",
+"region": "近畿",
+"code": "OSA",
+"open": "15:00",
+"start": "16:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21924&date=2027-03-07",
+"tickets": [
+{
+"label": "予約",
+"url": "https://www.billboard-live.com/osaka/show?event_id=ev-21924&date=2027-03-07"
+}
+],
+"official": null,
+"image": "https://www.billboard-live.com/public/event_img/ev-21924/top/top_ev-21924_1_1797858249.jpg",
 "sources": [
 "ビルボードライブ"
 ],

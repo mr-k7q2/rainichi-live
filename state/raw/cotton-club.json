@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-24T05:48:48+09:00",
+"fetched_at": "2026-12-25T05:49:09+09:00",
 "events": [
-{
-"date": "2026-12-23",
-"artist": "Special Christmas Evening with LAURA ANGLADE",
-"title": "ローラ・アングラード",
-"venue": "コットンクラブ",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "17:00",
-"start": "18:00",
-"status": "SOLD OUT",
-"kind": "単独",
-"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/laura-anglade-261223/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5768"
-}
-],
-"official": null,
-"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5768.jpg",
-"sources": [
-"コットンクラブ"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-24",
 "artist": "Special Christmas Evening with LAURA ANGLADE",
@@ -537,6 +510,33 @@
 ],
 "official": null,
 "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5800.jpg",
+"sources": [
+"コットンクラブ"
+],
+"needs_xref": false
+},
+{
+"date": "2027-02-24",
+"artist": "ALLEN HINDS Allen Hinds & Tokyo Urban Soul - Live at COTTON CLUB -",
+"title": "アレン・ハインズ",
+"venue": "コットンクラブ",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "17:00",
+"start": "18:00",
+"status": null,
+"kind": "単独",
+"url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/allenhinds-270224/",
+"tickets": [
+{
+"label": "予約",
+"url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5815"
+}
+],
+"official": null,
+"image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5815.jpg",
 "sources": [
 "コットンクラブ"
 ],
