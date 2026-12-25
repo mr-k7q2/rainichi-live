@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-25T05:49:09+09:00",
+"fetched_at": "2026-12-26T05:49:10+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -154,6 +154,32 @@
 ],
 "official": null,
 "image": "https://kyodotokyo.com/assets_c/2026/04/1354ac6df4579739e50f9fa5c9b38f36a1253a04-thumb-1200x1200-4617.png",
+"sources": [
+"キョードー東京"
+]
+},
+{
+"date": "2027-03-18",
+"artist": "HIATUS KAIYOTE",
+"title": "HIATUS KAIYOTE Live In Japan Presented by JNOJ",
+"venue": "豊洲PIT",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": null,
+"start": null,
+"status": null,
+"kind": "単独",
+"url": "https://tickets.kyodotokyo.com/hiatus-kaiyote",
+"tickets": [
+{
+"label": "キョードー東京",
+"url": "https://tickets.kyodotokyo.com/hiatus-kaiyote"
+}
+],
+"official": null,
+"image": "https://kyodotokyo.com/assets_c/2026/09/NO%20IMAGE-thumb-1200x720-5794.jpeg",
 "sources": [
 "キョードー東京"
 ]

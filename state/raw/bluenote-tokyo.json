@@ -1,34 +1,7 @@
 {
 "ok": true,
-"fetched_at": "2026-12-25T05:49:09+09:00",
+"fetched_at": "2026-12-26T05:49:10+09:00",
 "events": [
-{
-"date": "2026-12-24",
-"artist": "Christmas Evening with EMMET COHEN",
-"title": "Christmas Evening with エメット・コーエン",
-"venue": "ブルーノート東京",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "16:30",
-"start": "18:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
-"tickets": [
-{
-"label": "予約",
-"url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4019"
-}
-],
-"official": null,
-"image": "https://reserve.bluenote.co.jp/reserve/img/event/4019.jpg",
-"sources": [
-"ブルーノート東京"
-],
-"needs_xref": false
-},
 {
 "date": "2026-12-25",
 "artist": "Christmas Evening with EMMET COHEN",
@@ -229,7 +202,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
 "tickets": [
@@ -256,7 +229,7 @@
 "code": "TYO",
 "open": "17:00",
 "start": "18:00",
-"status": "SOLD OUT",
+"status": null,
 "kind": "単独",
 "url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
 "tickets": [

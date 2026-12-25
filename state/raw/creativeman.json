@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-25T05:49:09+09:00",
+"fetched_at": "2026-12-26T05:49:10+09:00",
 "events": [
 {
 "date": "2026-12-01",
@@ -1060,6 +1060,40 @@
 },
 {
 "date": "2027-02-02",
+"artist": "Ari Hicks",
+"title": null,
+"venue": "代官山 SPACE ODD",
+"city": "東京",
+"pref": "東京",
+"region": "関東",
+"code": "TYO",
+"open": "18:00",
+"start": "19:00",
+"status": "公演中止",
+"kind": "単独",
+"url": "https://www.creativeman.co.jp/event/ari-hicks26/",
+"tickets": [
+{
+"label": "e+",
+"url": "https://eplus.jp/arihicks/"
+},
+{
+"label": "チケットぴあ",
+"url": "https://w.pia.jp/t/ari-hicks-t/"
+},
+{
+"label": "ローソンチケット",
+"url": "https://l-tike.com/arihicks/"
+}
+],
+"official": null,
+"image": "https://www.creativeman.co.jp/wp-content/uploads/2026/06/ari-hicks261300.jpg",
+"sources": [
+"クリエイティブマン"
+]
+},
+{
+"date": "2027-02-02",
 "artist": "THE SNUTS",
 "title": "JAPAN TOUR 2027",
 "venue": "梅田 CLUB QUATTRO",
@@ -1088,40 +1122,6 @@
 ],
 "official": null,
 "image": "https://www.creativeman.co.jp/wp-content/uploads/2026/07/1300-9.jpg",
-"sources": [
-"クリエイティブマン"
-]
-},
-{
-"date": "2027-02-02",
-"artist": "Ari Hicks",
-"title": null,
-"venue": "代官山 SPACE ODD",
-"city": "東京",
-"pref": "東京",
-"region": "関東",
-"code": "TYO",
-"open": "18:00",
-"start": "19:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.creativeman.co.jp/event/ari-hicks26/",
-"tickets": [
-{
-"label": "e+",
-"url": "https://eplus.jp/arihicks/"
-},
-{
-"label": "チケットぴあ",
-"url": "https://w.pia.jp/t/ari-hicks-t/"
-},
-{
-"label": "ローソンチケット",
-"url": "https://l-tike.com/arihicks/"
-}
-],
-"official": null,
-"image": "https://www.creativeman.co.jp/wp-content/uploads/2026/06/ari-hicks261300.jpg",
 "sources": [
 "クリエイティブマン"
 ]
