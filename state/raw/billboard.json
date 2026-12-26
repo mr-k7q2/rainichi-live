@@ -1,6 +1,6 @@
 {
 "ok": true,
-"fetched_at": "2026-12-26T05:49:10+09:00",
+"fetched_at": "2026-12-27T05:49:03+09:00",
 "events": [
 {
 "date": "2026-12-26",
@@ -1405,33 +1405,6 @@
 "ビルボードライブ"
 ],
 "needs_xref": false
-},
-{
-"date": "2026-12-25",
-"artist": "Chage Billboard Live 68 to 69",
-"title": null,
-"venue": "ビルボードライブ横浜",
-"city": "横浜",
-"pref": "神奈川",
-"region": "関東",
-"code": "YOK",
-"open": "16:00",
-"start": "17:00",
-"status": null,
-"kind": "単独",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21745&date=2026-12-25",
-"tickets": [
-{
-"label": "予約",
-"url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21745&date=2026-12-25"
-}
-],
-"official": null,
-"image": "https://www.billboard-live.com/public/event_img/ev-21745/top/top_ev-21745_1_1792031702.jpg",
-"sources": [
-"ビルボードライブ"
-],
-"needs_xref": true
 },
 {
 "date": "2027-01-03",
